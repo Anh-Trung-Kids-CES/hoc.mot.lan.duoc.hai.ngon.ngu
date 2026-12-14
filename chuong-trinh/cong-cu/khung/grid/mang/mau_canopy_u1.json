@@ -1,0 +1,54 @@
+{
+ "T1": {
+  "loai": "Truyện khung",
+  "ten_en": "Is It Sunday?",
+  "ten_zh": "今天星期天吗？",
+  "khung_en": "It's ___ now.",
+  "khung_zh": "现在是___。",
+  "phan_ten": [
+   [
+    "Sunday? No, Monday!",
+    "星期天？不，星期一！"
+   ],
+   [
+    "Look at the Calendar",
+    "看日历"
+   ],
+   [
+    "What Time Is It?",
+    "几点了？"
+   ],
+   [
+    "Which Month Is It?",
+    "现在是几月？"
+   ],
+   [
+    "Time for Cake!",
+    "吃蛋糕的时间到了！"
+   ]
+  ],
+  "en": [
+   "\"It's Sunday now, Puppy! We can play all day!\" Mommy comes in. \"Bông, it isn't Sunday now. It's Monday now, and it's a school day!\" \"Is it Monday? Oh no! Where is my school bag?\" \"It's behind the door.\" But where are Bông's shoes? Puppy is under the bed with one shoe in his mouth!",
+   "\"My shoe, Puppy!\" Puppy runs. \"Look at the calendar on the wall, Bông,\" says Mommy. It's between the window and the clock. \"There are seven days in a week. What day is it now?\" \"Is it Saturday now? Is it Tuesday now?\" \"No, it isn't.\" \"Oh, it's Monday now!\" \"Yes! Well done!\" Then Bông looks at the clock. \"Oh no!\"",
+   "\"What time is it now? Is it one o'clock? Is it two o'clock?\" asks Bông. \"No, it isn't. Look at the clock. It's seven o'clock now,\" says Mommy. \"Oh no! School starts at eight o'clock! Let's go!\" Bông eats her bread. Then Puppy comes with the shoe. Leo and Xiaomei are at school. \"It's eight o'clock now. Where is Anna?\"",
+   "Mrs Lan asks, \"Which month is it now?\" \"Is it January now?\" asks Leo. \"Is it March now?\" asks Xiaomei. \"No, it isn't. There are twelve months in a year, and it's October now.\" Anna comes in with a box. \"Sorry, Mrs Lan! Is it your birthday today?\" \"Yes, it is!\" \"My birthday is in June. This is for you!\"",
+   "It's a cake! \"Can we eat it now?\" asks Leo. \"We eat it at twelve o'clock,\" says Mrs Lan. The children read and paint. Five minutes, ten minutes... \"What time is it now?\" \"It's twelve o'clock! It's time for cake!\" On Saturday, Bông goes to the pool. \"It's the weekend!\" And you, ___? What day is it now?"
+  ],
+  "zh": [
+   "“小狗，现在是星期天！我们可以玩一天！”妈妈来了：“Bông，现在不是星期天。现在是星期一，今天要上学！”“是星期一吗？哎呀！我的书包呢？”“在门后面。”可是Bông的鞋在哪儿？小狗在床下面，它嘴里有一只鞋！",
+   "“小狗，我的鞋！”小狗跑了。妈妈说：“Bông，看墙上的日历。”日历在窗户和钟中间。“一个星期有七天。现在是星期几？”“是星期六吗？是星期二吗？”“不对。”“哦，现在是星期一！”“对！真棒！”Bông看了看钟。“哎呀！”",
+   "Bông说：“现在几点了？是一点吗？是两点吗？”妈妈说：“不对。你看钟，现在七点了。”“哎呀！八点上学！我们快走！”Bông吃面包。小狗来了，它嘴里有那只鞋。Leo和Xiaomei在学校。“现在八点了。Anna在哪儿？”",
+   "Lan老师说：“现在是几月？”Leo说：“是一月吗？”Xiaomei说：“是三月吗？”“不对。一年有十二个月，现在是十月。”Anna来了，她手里有一个盒子。“对不起，Lan老师！今天是您的生日吗？”“对！”“我的生日在六月。这是给您的！”",
+   "是蛋糕！Leo说：“现在可以吃吗？”Lan老师说：“我们十二点吃。”小朋友们看书，画画。五分钟，十分钟……“现在几点了？”“十二点了！吃蛋糕的时间到了！”星期六，Bông去游泳池。“今天是周末！”___，你呢？现在是星期几？"
+  ],
+  "pinyin": [
+   "“Xiǎogǒu, xiànzài shì xīngqītiān! Wǒmen kěyǐ wán yì tiān!” Māma lái le: “Bông, xiànzài bú shì xīngqītiān. Xiànzài shì xīngqīyī, jīntiān yào shàngxué!” “Shì xīngqīyī ma? Āiyā! Wǒ de shūbāo ne?” “Zài mén hòumiàn.” Kěshì Bông de xié zài nǎr? Xiǎogǒu zài chuáng xiàmiàn, tā zuǐ li yǒu yì zhī xié!",
+   "“Xiǎogǒu, wǒ de xié!” Xiǎogǒu pǎo le. Māma shuō: “Bông, kàn qiáng shàng de rìlì.” Rìlì zài chuānghu hé zhōng zhōngjiān. “Yí gè xīngqī yǒu qī tiān. Xiànzài shì xīngqī jǐ?” “Shì xīngqīliù ma? Shì xīngqī'èr ma?” “Bú duì.” “Ò, xiànzài shì xīngqīyī!” “Duì! Zhēn bàng!” Bông kàn le kàn zhōng. “Āiyā!”",
+   "Bông shuō: “Xiànzài jǐ diǎn le? Shì yì diǎn ma? Shì liǎng diǎn ma?” Māma shuō: “Bú duì. Nǐ kàn zhōng, xiànzài qī diǎn le.” “Āiyā! Bā diǎn shàngxué! Wǒmen kuài zǒu!” Bông chī miànbāo. Xiǎogǒu lái le, tā zuǐ li yǒu nà zhī xié. Leo hé Xiaomei zài xuéxiào. “Xiànzài bā diǎn le. Anna zài nǎr?”",
+   "Lan lǎoshī shuō: “Xiànzài shì jǐ yuè?” Leo shuō: “Shì yīyuè ma?” Xiaomei shuō: “Shì sānyuè ma?” “Bú duì. Yì nián yǒu shí'èr gè yuè, xiànzài shì shíyuè.” Anna lái le, tā shǒu li yǒu yí gè hézi. “Duìbuqǐ, Lan lǎoshī! Jīntiān shì nín de shēngrì ma?” “Duì!” “Wǒ de shēngrì zài liùyuè. Zhè shì gěi nín de!”",
+   "Shì dàngāo! Leo shuō: “Xiànzài kěyǐ chī ma?” Lan lǎoshī shuō: “Wǒmen shí'èr diǎn chī.” Xiǎopéngyoumen kàn shū, huà huà. Wǔ fēnzhōng, shí fēnzhōng... “Xiànzài jǐ diǎn le?” “Shí'èr diǎn le! Chī dàngāo de shíjiān dào le!” Xīngqīliù, Bông qù yóuyǒngchí. “Jīntiān shì zhōumò!” ___, nǐ ne? Xiànzài shì xīngqī jǐ?"
+  ],
+  "trang_thai": "bản mẫu 14/12/2026 – chờ chị duyệt; tiếng Trung đã qua một lượt rà (agent vai GV bản ngữ)",
+  "ghi_chu": "Đầu vào: con học xong Seedling 48. Ngoại lệ mức YCT: 给您的 (YCT3, cụm tặng quà), 中间 (YCT4, đi với between – cấu trúc đề), 后面 (behind). Từ bù trong truyện: paint."
+ }
+}
