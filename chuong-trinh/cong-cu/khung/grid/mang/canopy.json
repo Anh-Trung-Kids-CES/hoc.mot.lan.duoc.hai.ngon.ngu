@@ -7208,7 +7208,7 @@
   "cau_cua_mieng": [
    {
     "en": "Let's go!",
-    "zh": "走吧！"
+    "zh": "走！"
    },
    {
     "en": "Where are you going?",
@@ -7668,7 +7668,7 @@
     "first"
    ],
    "poster_cau_cua_mieng": [
-    "Let's go! / 走吧！",
+    "Let's go! / 走！",
     "Where are you going? / 你去哪儿？",
     "First…, then… / 先……，然后……",
     "See you! / 再见！"
@@ -9817,7 +9817,7 @@
    },
    {
     "en": "Let's go!",
-    "zh": "走吧！"
+    "zh": "走！"
    }
   ],
   "van_ban": [
@@ -10244,7 +10244,7 @@
     "And you? / 你呢？",
     "You're welcome! / 不客气！",
     "It's easy! / 很容易！",
-    "Let's go! / 走吧！"
+    "Let's go! / 走！"
    ],
    "mo_khoa": "mở khi con học tới unit này; đồ unit cũ giữ nguyên (ng.t. 56)"
   },
@@ -16650,7 +16650,7 @@
    },
    {
     "tu": "得",
-    "nghia": "tranh: eat and have fun · 吃得很开心",
+    "nghia": "tranh: eat and have fun · 很开心",
     "nhan": "Vòng ngoài",
     "ly_do": "37b khung câu mang được (cụm, 1 ngày)",
     "ngoai_le_40": "",
