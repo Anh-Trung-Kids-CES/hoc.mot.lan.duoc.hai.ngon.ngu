@@ -1,0 +1,5768 @@
+[
+ {
+  "ma": "C01",
+  "unit": "U1 · buổi 3",
+  "ten": "C01 - Thời gian - Bảy ngày trong tuần - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube (có trong slide U2 L3 Lingo Cub): What Day Is It Today? – Pinkfong – https://www.youtube.com/watch?v=ij0iWJB2uMo · A nhúng. Drive (slide U1 L4): What Day Is It Today-.mp4 (lingocub.media) – https://drive.google.com/file/d/1ibfrsuNuU6lFDrcuRUcTseofIV6MSvzl/view · cần xác nhận tự làm hay tải về",
+  "nguon_zh": "YouTube (slide U1 L1): 星期歌 The Days of the Week – Little Fox Chinese – https://www.youtube.com/watch?v=oWLT3XjDoNU · A. YouTube (slide U1 L2): 今天是星期几？ – Little Fox Chinese – https://www.youtube.com/watch?v=CQNMamzBUZo · A. Drive: Mr Sun Mandarin YCT1 bài 9 今天星期几？ (bản tải về; kênh YouTube Mr Sun Mandarin, cần lấy link)",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "Monday",
+    "zh": "星期一",
+    "py": "xīngqīyī"
+   },
+   {
+    "phan": "tu",
+    "en": "Tuesday",
+    "zh": "星期二",
+    "py": "xīngqī'èr"
+   },
+   {
+    "phan": "tu",
+    "en": "Wednesday",
+    "zh": "星期三",
+    "py": "xīngqīsān"
+   },
+   {
+    "phan": "tu",
+    "en": "Thursday",
+    "zh": "星期四",
+    "py": "xīngqīsì"
+   },
+   {
+    "phan": "tu",
+    "en": "Friday",
+    "zh": "星期五",
+    "py": "xīngqīwǔ"
+   },
+   {
+    "phan": "tu",
+    "en": "Saturday",
+    "zh": "星期六",
+    "py": "xīngqīliù"
+   },
+   {
+    "phan": "tu",
+    "en": "Sunday",
+    "zh": "星期天",
+    "py": "xīngqītiān"
+   },
+   {
+    "phan": "tu",
+    "en": "week",
+    "zh": "星期",
+    "py": "xīngqī"
+   },
+   {
+    "phan": "cum",
+    "en": "on Monday",
+    "zh": "星期一",
+    "py": "xīngqīyī"
+   },
+   {
+    "phan": "cum",
+    "en": "on Sunday",
+    "zh": "星期天",
+    "py": "xīngqītiān"
+   },
+   {
+    "phan": "cum",
+    "en": "seven days",
+    "zh": "七天",
+    "py": "qī tiān"
+   },
+   {
+    "phan": "cum",
+    "en": "this week",
+    "zh": "这个星期",
+    "py": "zhè ge xīngqī"
+   },
+   {
+    "phan": "cum",
+    "en": "the weekend",
+    "zh": "周末",
+    "py": "zhōumò"
+   },
+   {
+    "phan": "cum",
+    "en": "today",
+    "zh": "今天",
+    "py": "jīntiān"
+   },
+   {
+    "phan": "cau",
+    "en": "What day is it today?",
+    "zh": "今天星期几？",
+    "py": "Jīntiān xīngqī jǐ?"
+   },
+   {
+    "phan": "cau",
+    "en": "It's Monday now.",
+    "zh": "现在是星期一。",
+    "py": "Xiànzài shì xīngqīyī."
+   },
+   {
+    "phan": "cau",
+    "en": "Tomorrow is Tuesday.",
+    "zh": "明天是星期二。",
+    "py": "Míngtiān shì xīngqī'èr."
+   },
+   {
+    "phan": "cau",
+    "en": "There are seven days in a week.",
+    "zh": "一个星期有七天。",
+    "py": "Yí ge xīngqī yǒu qī tiān."
+   },
+   {
+    "phan": "cau",
+    "en": "Saturday and Sunday are the weekend.",
+    "zh": "星期六和星期天是周末。",
+    "py": "Xīngqīliù hé xīngqītiān shì zhōumò."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C02",
+  "unit": "U1 · buổi 4",
+  "ten": "C02 - Thời gian - Mười hai tháng - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: Months of the Year Song – The Learning Station – https://www.youtube.com/watch?v=lPeAo1hz8GA · A. (Slide U1 Lingo Cub không có video về tháng)",
+  "nguon_zh": "YouTube: 十二个月 Months Song – LiveandLearnCan – https://www.youtube.com/watch?v=zzPv3onyX6A · kênh nhỏ, cần chị xem. Kênh lớn (Little Fox, 碰碰狐): không có bài tháng",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "January",
+    "zh": "一月",
+    "py": "yí yuè"
+   },
+   {
+    "phan": "tu",
+    "en": "February",
+    "zh": "二月",
+    "py": "èryuè"
+   },
+   {
+    "phan": "tu",
+    "en": "March",
+    "zh": "三月",
+    "py": "sānyuè"
+   },
+   {
+    "phan": "tu",
+    "en": "June",
+    "zh": "六月",
+    "py": "liùyuè"
+   },
+   {
+    "phan": "tu",
+    "en": "December",
+    "zh": "十二月",
+    "py": "shí'èryuè"
+   },
+   {
+    "phan": "tu",
+    "en": "month",
+    "zh": "月",
+    "py": "yuè"
+   },
+   {
+    "phan": "tu",
+    "en": "calendar",
+    "zh": "日历",
+    "py": "rìlì"
+   },
+   {
+    "phan": "cum",
+    "en": "in January",
+    "zh": "一月",
+    "py": "yí yuè"
+   },
+   {
+    "phan": "cum",
+    "en": "in June",
+    "zh": "六月",
+    "py": "liùyuè"
+   },
+   {
+    "phan": "cum",
+    "en": "twelve months",
+    "zh": "十二个月",
+    "py": "shí'èr ge yuè"
+   },
+   {
+    "phan": "cum",
+    "en": "look at the calendar",
+    "zh": "看日历",
+    "py": "kàn rìlì"
+   },
+   {
+    "phan": "cum",
+    "en": "this month",
+    "zh": "这个月",
+    "py": "zhè ge yuè"
+   },
+   {
+    "phan": "cum",
+    "en": "next month",
+    "zh": "下个月",
+    "py": "xiàgèyuè"
+   },
+   {
+    "phan": "cau",
+    "en": "What month is it now?",
+    "zh": "现在是几月？",
+    "py": "Xiànzài shì jǐ yuè?"
+   },
+   {
+    "phan": "cau",
+    "en": "It's June now.",
+    "zh": "现在是六月。",
+    "py": "Xiànzài shì liùyuè."
+   },
+   {
+    "phan": "cau",
+    "en": "There are twelve months in a year.",
+    "zh": "一年有十二个月。",
+    "py": "Yì nián yǒu shí'èr ge yuè."
+   },
+   {
+    "phan": "cau",
+    "en": "Look at the calendar!",
+    "zh": "看日历！",
+    "py": "Kàn rìlì!"
+   },
+   {
+    "phan": "cau",
+    "en": "My birthday is in June.",
+    "zh": "我六月过生日。",
+    "py": "Wǒ liùyuè guò shēngrì."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C03",
+  "unit": "U1 · buổi 5",
+  "ten": "C03 - Thời gian - Mấy giờ rồi? - B",
+  "loai": "Video bài học",
+  "nguon_en": "Drive (slide U1 L3): What Time Is It-.mp4 (ngoctranguyen01, có vẻ bản tải về) – https://drive.google.com/file/d/1Jgnegfmr8TdbM9r6tq_saJZCwEGkDgiR/view · C? cần xác nhận nguồn. [CANOPY] Unit 1 - Lesson 3.mp4 (Lingo Cub, B)",
+  "nguon_zh": "YouTube (slide U1 L3): 现在几点了？ What Time Is It? – Little Fox Chinese – https://www.youtube.com/watch?v=rYDH8fEsqac · A. YouTube (slide U1 L4): 现在几点了? Telling Time – YEAH CHINESE – https://www.youtube.com/watch?v=-SpVzUBV164 · A. Drive: Mr Sun Mandarin YCT1 bài 10 现在几点",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "clock",
+    "zh": "钟",
+    "py": "zhōng"
+   },
+   {
+    "phan": "tu",
+    "en": "one o'clock",
+    "zh": "一点",
+    "py": "yì diǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "what time",
+    "zh": "几点",
+    "py": "jǐ diǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "now",
+    "zh": "现在",
+    "py": "xiànzài"
+   },
+   {
+    "phan": "tu",
+    "en": "minute",
+    "zh": "分钟",
+    "py": "fēnzhōng"
+   },
+   {
+    "phan": "cum",
+    "en": "seven o'clock",
+    "zh": "七点",
+    "py": "qī diǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "twelve o'clock",
+    "zh": "十二点",
+    "py": "shí'èr diǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "what time is it",
+    "zh": "几点了",
+    "py": "jǐ diǎn le"
+   },
+   {
+    "phan": "cum",
+    "en": "look at the clock",
+    "zh": "看钟",
+    "py": "kàn zhōng"
+   },
+   {
+    "phan": "cum",
+    "en": "five minutes",
+    "zh": "五分钟",
+    "py": "wǔ fēnzhōng"
+   },
+   {
+    "phan": "cum",
+    "en": "eight o'clock now",
+    "zh": "现在八点",
+    "py": "xiànzài bā diǎn"
+   },
+   {
+    "phan": "cau",
+    "en": "What time is it now?",
+    "zh": "现在几点？",
+    "py": "Xiànzài jǐ diǎn?"
+   },
+   {
+    "phan": "cau",
+    "en": "It's seven o'clock now.",
+    "zh": "现在七点。",
+    "py": "Xiànzài qī diǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "It's twelve o'clock now.",
+    "zh": "现在十二点。",
+    "py": "Xiànzài shí'èr diǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "Look at the clock.",
+    "zh": "看钟。",
+    "py": "Kàn zhōng."
+   },
+   {
+    "phan": "cau",
+    "en": "I go to school at seven o'clock.",
+    "zh": "我七点去学校。",
+    "py": "Wǒ qī diǎn qù xuéxiào."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C04",
+  "unit": "U1 · buổi 6",
+  "ten": "C04 - Thời gian - Hôm nay chủ nhật à? - B",
+  "loai": "Truyện",
+  "nguon_en": "Truyện khung U1 \"Is It Sunday?\" (CES tự viết, chờ duyệt)",
+  "nguon_zh": "Truyện khung U1 「今天星期天吗？」(CES tự viết, chờ duyệt)",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "Sunday",
+    "zh": "星期天",
+    "py": "xīngqītiān"
+   },
+   {
+    "phan": "tu",
+    "en": "Monday",
+    "zh": "星期一",
+    "py": "xīngqīyī"
+   },
+   {
+    "phan": "tu",
+    "en": "calendar",
+    "zh": "日历",
+    "py": "rìlì"
+   },
+   {
+    "phan": "tu",
+    "en": "clock",
+    "zh": "钟",
+    "py": "zhōng"
+   },
+   {
+    "phan": "tu",
+    "en": "month",
+    "zh": "月",
+    "py": "yuè"
+   },
+   {
+    "phan": "tu",
+    "en": "cake",
+    "zh": "蛋糕",
+    "py": "dàngāo"
+   },
+   {
+    "phan": "cum",
+    "en": "look at the calendar",
+    "zh": "看日历",
+    "py": "kàn rìlì"
+   },
+   {
+    "phan": "cum",
+    "en": "seven days",
+    "zh": "七天",
+    "py": "qī tiān"
+   },
+   {
+    "phan": "cum",
+    "en": "seven o'clock",
+    "zh": "七点",
+    "py": "qī diǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "twelve months",
+    "zh": "十二个月",
+    "py": "shí'èr ge yuè"
+   },
+   {
+    "phan": "cum",
+    "en": "eat cake",
+    "zh": "吃蛋糕",
+    "py": "chī dàngāo"
+   },
+   {
+    "phan": "cum",
+    "en": "the weekend",
+    "zh": "周末",
+    "py": "zhōumò"
+   },
+   {
+    "phan": "cau",
+    "en": "It isn't Sunday now. It's Monday now.",
+    "zh": "现在不是星期天。现在是星期一。",
+    "py": "Xiànzài bú shì xīngqītiān. Xiànzài shì xīngqīyī."
+   },
+   {
+    "phan": "cau",
+    "en": "There are seven days in a week.",
+    "zh": "一个星期有七天。",
+    "py": "Yí ge xīngqī yǒu qī tiān."
+   },
+   {
+    "phan": "cau",
+    "en": "Look at the clock. It's seven o'clock now.",
+    "zh": "你看钟，现在七点了。",
+    "py": "Nǐ kàn zhōng, xiànzài qī diǎn le."
+   },
+   {
+    "phan": "cau",
+    "en": "There are twelve months in a year.",
+    "zh": "一年有十二个月。",
+    "py": "Yì nián yǒu shí'èr ge yuè."
+   },
+   {
+    "phan": "cau",
+    "en": "It's twelve o'clock! It's time for cake!",
+    "zh": "十二点了！吃蛋糕的时间到了！",
+    "py": "Shí'èr diǎn le! Chī dàngāo de shíjiān dào le!"
+   }
+  ],
+  "nhom": "C"
+ },
+ {
+  "ma": "C05",
+  "unit": "U2 · buổi 7",
+  "ten": "C05 - Thời gian - Hôm qua, hôm nay, ngày mai - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: Yesterday, Today, Tomorrow! – Smartie the Alpaca – https://www.youtube.com/watch?v=tZhCU24A2FY · có thì quá khứ, tương lai, chỉ nghe làm quen; cần chị xem",
+  "nguon_zh": "YouTube: 昨天，今天，和明天 – Teach for Life – https://www.youtube.com/watch?v=mS9ZiXxw3BM · cần chị xem. YouTube (slide U2 L1): Cách viết chữ 号 – Mê Tiếng Trung – https://www.youtube.com/watch?v=rcHESb6k9Yc",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "yesterday",
+    "zh": "昨天",
+    "py": "zuótiān"
+   },
+   {
+    "phan": "tu",
+    "en": "today",
+    "zh": "今天",
+    "py": "jīntiān"
+   },
+   {
+    "phan": "tu",
+    "en": "tomorrow",
+    "zh": "明天",
+    "py": "míngtiān"
+   },
+   {
+    "phan": "tu",
+    "en": "what date",
+    "zh": "几号",
+    "py": "jǐ hào"
+   },
+   {
+    "phan": "tu",
+    "en": "day",
+    "zh": "天",
+    "py": "tiān"
+   },
+   {
+    "phan": "cum",
+    "en": "yesterday morning",
+    "zh": "昨天早上",
+    "py": "zuótiān zǎoshang"
+   },
+   {
+    "phan": "cum",
+    "en": "this morning",
+    "zh": "今天早上",
+    "py": "jīntiān zǎoshang"
+   },
+   {
+    "phan": "cum",
+    "en": "tomorrow afternoon",
+    "zh": "明天下午",
+    "py": "míngtiān xiàwǔ"
+   },
+   {
+    "phan": "cum",
+    "en": "what's the date",
+    "zh": "几月几号",
+    "py": "jǐ yuè jǐ hào"
+   },
+   {
+    "phan": "cum",
+    "en": "June the eighth",
+    "zh": "六月八号",
+    "py": "liùyuè bā hào"
+   },
+   {
+    "phan": "cum",
+    "en": "every day",
+    "zh": "每天",
+    "py": "měi tiān"
+   },
+   {
+    "phan": "cau",
+    "en": "What's the date today?",
+    "zh": "今天几月几号？",
+    "py": "Jīntiān jǐ yuè jǐ hào?"
+   },
+   {
+    "phan": "cau",
+    "en": "Today is June the eighth.",
+    "zh": "今天六月八号。",
+    "py": "Jīntiān liùyuè bā hào."
+   },
+   {
+    "phan": "cau",
+    "en": "Yesterday was Sunday.",
+    "zh": "昨天是星期天。",
+    "py": "Zuótiān shì xīngqītiān."
+   },
+   {
+    "phan": "cau",
+    "en": "Today is Monday.",
+    "zh": "今天是星期一。",
+    "py": "Jīntiān shì xīngqīyī."
+   },
+   {
+    "phan": "cau",
+    "en": "Tomorrow is Tuesday.",
+    "zh": "明天是星期二。",
+    "py": "Míngtiān shì xīngqī'èr."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C06",
+  "unit": "U2 · buổi 8",
+  "ten": "C06 - Văn hoá - Sinh nhật ở Trung Quốc - B",
+  "loai": "Truyện (CES viết)",
+  "nguon_en": "YouTube: Longevity noodles 长寿面 – Chinese Master – https://www.youtube.com/watch?v=jSv7AK6Abf4 · dành cho người lớn, chỉ tham khảo → CES viết truyện Xiaomei's Birthday (tab Kịch bản truyện CES)",
+  "nguon_zh": "YouTube (slide U2 L1, L2): 祝你生日快乐 Happy Birthday! – Little Fox Chinese – https://www.youtube.com/watch?v=oMEtryL1cLk · A. YouTube (slide U2 L1): 生日 Chinese Characters – Millie Mandarin – https://www.youtube.com/watch?v=e0g3jzYBmXA · A. Drive: Mr Sun Mandarin YCT3 bài 7 生日快乐！",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "birthday",
+    "zh": "生日",
+    "py": "shēngrì"
+   },
+   {
+    "phan": "tu",
+    "en": "cake",
+    "zh": "蛋糕",
+    "py": "dàngāo"
+   },
+   {
+    "phan": "tu",
+    "en": "long-life noodles",
+    "zh": "长寿面",
+    "py": "chángshòu miàn"
+   },
+   {
+    "phan": "tu",
+    "en": "China",
+    "zh": "中国",
+    "py": "zhōngguó"
+   },
+   {
+    "phan": "tu",
+    "en": "present",
+    "zh": "礼物",
+    "py": "lǐwù"
+   },
+   {
+    "phan": "cum",
+    "en": "have a birthday",
+    "zh": "过生日",
+    "py": "guò shēngrì"
+   },
+   {
+    "phan": "cum",
+    "en": "eat long noodles",
+    "zh": "吃长寿面",
+    "py": "chī chángshòu miàn"
+   },
+   {
+    "phan": "cum",
+    "en": "in China",
+    "zh": "在中国",
+    "py": "zài zhōngguó"
+   },
+   {
+    "phan": "cum",
+    "en": "a birthday cake",
+    "zh": "生日蛋糕",
+    "py": "shēngrì dàngāo"
+   },
+   {
+    "phan": "cum",
+    "en": "happy birthday",
+    "zh": "生日快乐",
+    "py": "shēngrìkuàilè"
+   },
+   {
+    "phan": "cum",
+    "en": "my grandma",
+    "zh": "我奶奶",
+    "py": "wǒ nǎinai"
+   },
+   {
+    "phan": "truyen",
+    "en": "Today is Xiaomei's birthday.",
+    "zh": "今天是Xiaomei的生日。",
+    "py": "Jīntiān shì Xiaomei de shēngrì.",
+    "tranh": "Grandma's kitchen; a birthday banner"
+   },
+   {
+    "phan": "truyen",
+    "en": "She is eight.",
+    "zh": "她八岁了。",
+    "py": "Tā bā suì le.",
+    "tranh": "Xiaomei holds up eight fingers"
+   },
+   {
+    "phan": "truyen",
+    "en": "In China, children eat long noodles on their birthday.",
+    "zh": "在中国，小朋友过生日吃长寿面。",
+    "py": "Zài Zhōngguó, xiǎopéngyou guò shēngrì chī chángshòumiàn.",
+    "tranh": "Map of China; children with noodle bowls"
+   },
+   {
+    "phan": "truyen",
+    "en": "Grandma makes long noodles.",
+    "zh": "奶奶做长寿面。",
+    "py": "Nǎinai zuò chángshòumiàn.",
+    "tranh": "Grandma makes noodles"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"The noodles are very long!\" says Leo.",
+    "zh": "Leo说：“面条很长！”",
+    "py": "Leo shuō: “Miàntiáo hěn cháng!”",
+    "tranh": "Leo lifts one very long noodle"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Eat the long noodles, Xiaomei!\" says Grandma.",
+    "zh": "奶奶说：“Xiaomei，吃长寿面！”",
+    "py": "Nǎinai shuō: “Xiaomei, chī chángshòumiàn!”",
+    "tranh": "Grandma gives Xiaomei a bowl"
+   },
+   {
+    "phan": "truyen",
+    "en": "Then they eat cake, too.",
+    "zh": "他们还吃蛋糕。",
+    "py": "Tāmen hái chī dàngāo.",
+    "tranh": "A cake with eight candles"
+   },
+   {
+    "phan": "truyen",
+    "en": "Anna gives Xiaomei a present.",
+    "zh": "Anna给Xiaomei一个礼物。",
+    "py": "Anna gěi Xiaomei yí ge lǐwù.",
+    "tranh": "Anna gives a wrapped box"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"What's your present?\" \"My present is a football!\"",
+    "zh": "“你的礼物是什么？”“我的礼物是一个足球！”",
+    "py": "“Nǐ de lǐwù shì shénme?” “Wǒ de lǐwù shì yí ge zúqiú!”",
+    "tranh": "Leo asks; Xiaomei opens the box"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Happy birthday, Xiaomei!\"",
+    "zh": "“Xiaomei，生日快乐！”",
+    "py": "“Xiaomei, shēngrì kuàilè!”",
+    "tranh": "Everyone claps"
+   }
+  ],
+  "nhom": "C"
+ },
+ {
+  "ma": "C07",
+  "unit": "U2 · buổi 9",
+  "ten": "C07 - Thời gian - Ngày tháng trên lịch - B",
+  "loai": "Truyện (CES viết)",
+  "nguon_en": "YouTube: When is your Birthday? – Verbland – https://www.youtube.com/watch?v=6FnFUUtvIFE · kênh nhỏ, cần chị xem → CES viết truyện When Is Your Birthday?",
+  "nguon_zh": "CHƯA TÌM THẤY sau khi quét lại (video 你的生日是几月几号 tìm được không xem được) → truyện CES",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "what date",
+    "zh": "几号",
+    "py": "jǐ hào"
+   },
+   {
+    "phan": "tu",
+    "en": "month",
+    "zh": "月",
+    "py": "yuè"
+   },
+   {
+    "phan": "tu",
+    "en": "calendar",
+    "zh": "日历",
+    "py": "rìlì"
+   },
+   {
+    "phan": "tu",
+    "en": "how many",
+    "zh": "多少",
+    "py": "duōshao"
+   },
+   {
+    "phan": "tu",
+    "en": "tell",
+    "zh": "告诉",
+    "py": "gàosu"
+   },
+   {
+    "phan": "cum",
+    "en": "on May the first",
+    "zh": "五月一号",
+    "py": "wǔyuè yí hào"
+   },
+   {
+    "phan": "cum",
+    "en": "on June the eighth",
+    "zh": "六月八号",
+    "py": "liùyuè bā hào"
+   },
+   {
+    "phan": "cum",
+    "en": "how many days",
+    "zh": "多少天",
+    "py": "duōshao tiān"
+   },
+   {
+    "phan": "cum",
+    "en": "tell me",
+    "zh": "告诉我",
+    "py": "gàosu wǒ"
+   },
+   {
+    "phan": "cum",
+    "en": "on the calendar",
+    "zh": "日历上",
+    "py": "rìlì shàng"
+   },
+   {
+    "phan": "cum",
+    "en": "thirty days",
+    "zh": "三十天",
+    "py": "sānshí tiān"
+   },
+   {
+    "phan": "truyen",
+    "en": "Mrs Lan has a big calendar.",
+    "zh": "Lan老师有一个大日历。",
+    "py": "Lan lǎoshī yǒu yí ge dà rìlì.",
+    "tranh": "Classroom; a big calendar on the wall"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"When is your birthday?\" she says.",
+    "zh": "她说：“你什么时候过生日？”",
+    "py": "Tā shuō: “Nǐ shénme shíhou guò shēngrì?”",
+    "tranh": "Mrs Lan points at the calendar"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"My birthday is on May the first,\" says Leo.",
+    "zh": "Leo说：“我的生日是五月一号。”",
+    "py": "Leo shuō: “Wǒ de shēngrì shì wǔyuè yí hào.”",
+    "tranh": "Leo points at May 1"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"My birthday is on June the eighth,\" says Anna.",
+    "zh": "Anna说：“我的生日是六月八号。”",
+    "py": "Anna shuō: “Wǒ de shēngrì shì liùyuè bā hào.”",
+    "tranh": "Anna points at June 8"
+   },
+   {
+    "phan": "truyen",
+    "en": "Bông looks at the calendar.",
+    "zh": "Bông看日历。",
+    "py": "Bông kàn rìlì.",
+    "tranh": "Bông looks closely at June"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"My birthday is on June the eighth, too!\"",
+    "zh": "“我的生日也是六月八号！”",
+    "py": "“Wǒ de shēngrì yě shì liùyuè bā hào!”",
+    "tranh": "Bông jumps up, happy"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"How many days are there in June?\"",
+    "zh": "“六月有多少天？”",
+    "py": "“Liùyuè yǒu duōshao tiān?”",
+    "tranh": "Leo counts the days in June"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"June has thirty days.\"",
+    "zh": "“六月有三十天。”",
+    "py": "“Liùyuè yǒu sānshí tiān.”",
+    "tranh": "Mrs Lan smiles"
+   },
+   {
+    "phan": "truyen",
+    "en": "Anna and Bông make a card together.",
+    "zh": "Anna和Bông一起做一张卡片。",
+    "py": "Anna hé Bông yìqǐ zuò yì zhāng kǎpiàn.",
+    "tranh": "Anna and Bông make one card together"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Happy birthday to us!\"",
+    "zh": "“祝我们生日快乐！”",
+    "py": "“Zhù wǒmen shēngrì kuàilè!”",
+    "tranh": "The card says Happy Birthday"
+   }
+  ],
+  "nhom": "D"
+ },
+ {
+  "ma": "C08",
+  "unit": "U2 · buổi 10",
+  "ten": "C08 - Thời gian - Sinh nhật của Anna - B",
+  "loai": "Truyện",
+  "nguon_en": "Canopy Unit 2 Lesson 4 English.mp4 (Lingo Cub, nhóm B) vẫn dùng thẳng; bản CES dựng từ truyện Anna's Birthday",
+  "nguon_zh": "Canopy Unit 2 Lesson 4 Chinese.mp4 (Lingo Cub, nhóm B) vẫn dùng thẳng",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "present",
+    "zh": "礼物",
+    "py": "lǐwù"
+   },
+   {
+    "phan": "tu",
+    "en": "card",
+    "zh": "卡片",
+    "py": "kǎpiàn"
+   },
+   {
+    "phan": "tu",
+    "en": "make",
+    "zh": "做",
+    "py": "zuò"
+   },
+   {
+    "phan": "tu",
+    "en": "football",
+    "zh": "足球",
+    "py": "zúqiú"
+   },
+   {
+    "phan": "tu",
+    "en": "kick",
+    "zh": "踢",
+    "py": "tī"
+   },
+   {
+    "phan": "tu",
+    "en": "birthday",
+    "zh": "生日",
+    "py": "shēngrì"
+   },
+   {
+    "phan": "cum",
+    "en": "make a card",
+    "zh": "做卡片",
+    "py": "zuò kǎpiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "my present",
+    "zh": "我的礼物",
+    "py": "wǒ de lǐwù"
+   },
+   {
+    "phan": "cum",
+    "en": "have a birthday",
+    "zh": "过生日",
+    "py": "guò shēngrì"
+   },
+   {
+    "phan": "cum",
+    "en": "kick the ball",
+    "zh": "踢球",
+    "py": "tī qiú"
+   },
+   {
+    "phan": "cum",
+    "en": "a football",
+    "zh": "足球",
+    "py": "zúqiú"
+   },
+   {
+    "phan": "cum",
+    "en": "happy birthday",
+    "zh": "生日快乐",
+    "py": "shēngrìkuàilè"
+   },
+   {
+    "phan": "cau",
+    "en": "What's your present?",
+    "zh": "你的礼物是什么？",
+    "py": "Nǐ de lǐwù shì shénme?"
+   },
+   {
+    "phan": "cau",
+    "en": "My present is a football.",
+    "zh": "我的礼物是一个足球。",
+    "py": "Wǒ de lǐwù shì yí ge zúqiú."
+   },
+   {
+    "phan": "cau",
+    "en": "I make a card for Anna.",
+    "zh": "我给Anna做卡片。",
+    "py": "Wǒ gěi Anna zuò kǎpiàn."
+   },
+   {
+    "phan": "cau",
+    "en": "Let's kick the ball together!",
+    "zh": "我们一起踢球！",
+    "py": "Wǒmen yìqǐ tī qiú!"
+   },
+   {
+    "phan": "cau",
+    "en": "Happy birthday, Anna!",
+    "zh": "Anna，生日快乐！",
+    "py": "Anna, shēngrì kuàilè!"
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C09",
+  "unit": "U3 · buổi 11",
+  "ten": "C09 - Hoạt động - Buổi sáng của em - B",
+  "loai": "Bài hát",
+  "nguon_en": "This Is the Way 2 – Little Fox",
+  "nguon_zh": "早晨洗漱歌 2 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "get up",
+    "zh": "起床",
+    "py": "qǐchuáng"
+   },
+   {
+    "phan": "tu",
+    "en": "wash my face",
+    "zh": "洗脸",
+    "py": "xǐliǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "brush my teeth",
+    "zh": "刷牙",
+    "py": "shuāyá"
+   },
+   {
+    "phan": "tu",
+    "en": "breakfast",
+    "zh": "早饭",
+    "py": "zǎofàn"
+   },
+   {
+    "phan": "tu",
+    "en": "morning",
+    "zh": "早上",
+    "py": "zǎoshang"
+   },
+   {
+    "phan": "tu",
+    "en": "every day",
+    "zh": "每天",
+    "py": "měi tiān"
+   },
+   {
+    "phan": "cum",
+    "en": "wash my face",
+    "zh": "洗脸",
+    "py": "xǐliǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "brush my teeth",
+    "zh": "刷牙",
+    "py": "shuāyá"
+   },
+   {
+    "phan": "cum",
+    "en": "eat breakfast",
+    "zh": "吃早饭",
+    "py": "chī zǎofàn"
+   },
+   {
+    "phan": "cum",
+    "en": "in the morning",
+    "zh": "早上",
+    "py": "zǎoshang"
+   },
+   {
+    "phan": "cum",
+    "en": "at seven o'clock",
+    "zh": "七点",
+    "py": "qī diǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "go to school",
+    "zh": "去上学",
+    "py": "qù shàngxué"
+   },
+   {
+    "phan": "cau",
+    "en": "I get up at seven o'clock every day.",
+    "zh": "我每天七点起床。",
+    "py": "Wǒ měi tiān qī diǎn qǐchuáng."
+   },
+   {
+    "phan": "cau",
+    "en": "I wash my face.",
+    "zh": "我洗脸。",
+    "py": "Wǒ xǐliǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "I brush my teeth.",
+    "zh": "我刷牙。",
+    "py": "Wǒ shuāyá."
+   },
+   {
+    "phan": "cau",
+    "en": "I eat breakfast.",
+    "zh": "我吃早饭。",
+    "py": "Wǒ chī zǎofàn."
+   },
+   {
+    "phan": "cau",
+    "en": "I go to school at eight o'clock.",
+    "zh": "我八点去上学。",
+    "py": "Wǒ bā diǎn qù shàngxué."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C10",
+  "unit": "U3 · buổi 12",
+  "ten": "C10 - Thời gian - Một ngày của em - B",
+  "loai": "Truyện",
+  "nguon_en": "Morning, Afternoon, Evening, Night (đang là kênh đăng lại)",
+  "nguon_zh": "My Day 我的一天 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "morning",
+    "zh": "早上",
+    "py": "zǎoshang"
+   },
+   {
+    "phan": "tu",
+    "en": "lunch",
+    "zh": "午饭",
+    "py": "wǔfàn"
+   },
+   {
+    "phan": "tu",
+    "en": "evening",
+    "zh": "晚上",
+    "py": "wǎnshang"
+   },
+   {
+    "phan": "tu",
+    "en": "dinner",
+    "zh": "晚饭",
+    "py": "wǎnfàn"
+   },
+   {
+    "phan": "tu",
+    "en": "sleep",
+    "zh": "睡觉",
+    "py": "shuìjiào"
+   },
+   {
+    "phan": "tu",
+    "en": "have a bath",
+    "zh": "洗澡",
+    "py": "xǐzǎo"
+   },
+   {
+    "phan": "cum",
+    "en": "in the morning",
+    "zh": "早上",
+    "py": "zǎoshang"
+   },
+   {
+    "phan": "cum",
+    "en": "eat lunch",
+    "zh": "吃午饭",
+    "py": "chī wǔfàn"
+   },
+   {
+    "phan": "cum",
+    "en": "in the evening",
+    "zh": "晚上",
+    "py": "wǎnshang"
+   },
+   {
+    "phan": "cum",
+    "en": "eat dinner",
+    "zh": "吃晚饭",
+    "py": "chī wǎnfàn"
+   },
+   {
+    "phan": "cum",
+    "en": "have a bath",
+    "zh": "洗澡",
+    "py": "xǐzǎo"
+   },
+   {
+    "phan": "cum",
+    "en": "go to sleep",
+    "zh": "睡觉",
+    "py": "shuìjiào"
+   },
+   {
+    "phan": "cau",
+    "en": "In the morning, I go to school.",
+    "zh": "早上，我去上学。",
+    "py": "Zǎoshang, wǒ qù shàngxué."
+   },
+   {
+    "phan": "cau",
+    "en": "At twelve o'clock, I eat lunch.",
+    "zh": "十二点，我吃午饭。",
+    "py": "Shí'èr diǎn, wǒ chī wǔfàn."
+   },
+   {
+    "phan": "cau",
+    "en": "In the evening, I eat dinner with Mom and Dad.",
+    "zh": "晚上，我和爸爸妈妈一起吃晚饭。",
+    "py": "Wǎnshang, wǒ hé bàba māma yìqǐ chī wǎnfàn."
+   },
+   {
+    "phan": "cau",
+    "en": "I have a bath.",
+    "zh": "我洗澡。",
+    "py": "Wǒ xǐzǎo."
+   },
+   {
+    "phan": "cau",
+    "en": "At nine o'clock, I go to sleep.",
+    "zh": "九点，我去睡觉。",
+    "py": "Jiǔ diǎn, wǒ qù shuìjiào."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C11",
+  "unit": "U3 · buổi 13",
+  "ten": "C11 - Hoạt động - Sáng thứ Bảy - B",
+  "loai": "Bài hát",
+  "nguon_en": "Potato Pals – In the morning",
+  "nguon_zh": "(chưa có bản Trung)",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "Saturday",
+    "zh": "星期六",
+    "py": "xīngqīliù"
+   },
+   {
+    "phan": "tu",
+    "en": "get up",
+    "zh": "起床",
+    "py": "qǐchuáng"
+   },
+   {
+    "phan": "tu",
+    "en": "talk",
+    "zh": "说话",
+    "py": "shuōhuà"
+   },
+   {
+    "phan": "tu",
+    "en": "breakfast",
+    "zh": "早饭",
+    "py": "zǎofàn"
+   },
+   {
+    "phan": "tu",
+    "en": "every day",
+    "zh": "每天",
+    "py": "měi tiān"
+   },
+   {
+    "phan": "cum",
+    "en": "Saturday morning",
+    "zh": "星期六早上",
+    "py": "xīngqīliù zǎoshang"
+   },
+   {
+    "phan": "cum",
+    "en": "every Saturday",
+    "zh": "每个星期六",
+    "py": "měi ge xīngqīliù"
+   },
+   {
+    "phan": "cum",
+    "en": "get up at nine",
+    "zh": "九点起床",
+    "py": "jiǔ diǎn qǐchuáng"
+   },
+   {
+    "phan": "cum",
+    "en": "talk to my friend",
+    "zh": "和朋友说话",
+    "py": "hé péngyou shuōhuà"
+   },
+   {
+    "phan": "cum",
+    "en": "brush my teeth",
+    "zh": "刷牙",
+    "py": "shuāyá"
+   },
+   {
+    "phan": "cum",
+    "en": "eat breakfast",
+    "zh": "吃早饭",
+    "py": "chī zǎofàn"
+   },
+   {
+    "phan": "cau",
+    "en": "On Saturday morning, I get up at nine o'clock.",
+    "zh": "星期六早上，我九点起床。",
+    "py": "Xīngqīliù zǎoshang, wǒ jiǔ diǎn qǐchuáng."
+   },
+   {
+    "phan": "cau",
+    "en": "I eat breakfast with Mom.",
+    "zh": "我和妈妈吃早饭。",
+    "py": "Wǒ hé māma chī zǎofàn."
+   },
+   {
+    "phan": "cau",
+    "en": "I talk to my friend.",
+    "zh": "我和朋友说话。",
+    "py": "Wǒ hé péngyou shuōhuà."
+   },
+   {
+    "phan": "cau",
+    "en": "I don't go to school.",
+    "zh": "我不上学。",
+    "py": "Wǒ bú shàngxué."
+   },
+   {
+    "phan": "cau",
+    "en": "It's the weekend!",
+    "zh": "今天是周末！",
+    "py": "Jīntiān shì zhōumò!"
+   }
+  ],
+  "nhom": "C"
+ },
+ {
+  "ma": "C12",
+  "unit": "U3 · buổi 14",
+  "ten": "C12 - Thời gian - Em dậy lúc sáu giờ rưỡi - B",
+  "loai": "Truyện",
+  "nguon_en": "I Get Up At Six Thirty – Little Fox (cần tìm bản Anh)",
+  "nguon_zh": "我在六点半起床 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "get up",
+    "zh": "起床",
+    "py": "qǐchuáng"
+   },
+   {
+    "phan": "tu",
+    "en": "wash my face",
+    "zh": "洗脸",
+    "py": "xǐliǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "breakfast",
+    "zh": "早饭",
+    "py": "zǎofàn"
+   },
+   {
+    "phan": "tu",
+    "en": "go to school",
+    "zh": "上学",
+    "py": "shàngxué"
+   },
+   {
+    "phan": "tu",
+    "en": "what time",
+    "zh": "几点",
+    "py": "jǐ diǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "half",
+    "zh": "半",
+    "py": "bàn"
+   },
+   {
+    "phan": "cum",
+    "en": "at six thirty",
+    "zh": "六点半",
+    "py": "liù diǎn bàn"
+   },
+   {
+    "phan": "cum",
+    "en": "at seven thirty",
+    "zh": "七点半",
+    "py": "qī diǎn bàn"
+   },
+   {
+    "phan": "cum",
+    "en": "at eight o'clock",
+    "zh": "八点",
+    "py": "bā diǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "wash my face",
+    "zh": "洗脸",
+    "py": "xǐliǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "eat breakfast",
+    "zh": "吃早饭",
+    "py": "chī zǎofàn"
+   },
+   {
+    "phan": "cum",
+    "en": "go to school",
+    "zh": "去上学",
+    "py": "qù shàngxué"
+   },
+   {
+    "phan": "cau",
+    "en": "What time do you get up?",
+    "zh": "你几点起床？",
+    "py": "Nǐ jǐ diǎn qǐchuáng?"
+   },
+   {
+    "phan": "cau",
+    "en": "I get up at six thirty.",
+    "zh": "我六点半起床。",
+    "py": "Wǒ liù diǎn bàn qǐchuáng."
+   },
+   {
+    "phan": "cau",
+    "en": "I wash my face and brush my teeth.",
+    "zh": "我洗脸，刷牙。",
+    "py": "Wǒ xǐliǎn, shuāyá."
+   },
+   {
+    "phan": "cau",
+    "en": "At seven o'clock, I eat breakfast.",
+    "zh": "七点，我吃早饭。",
+    "py": "Qī diǎn, wǒ chī zǎofàn."
+   },
+   {
+    "phan": "cau",
+    "en": "At seven thirty, I go to school.",
+    "zh": "七点半，我去上学。",
+    "py": "Qī diǎn bàn, wǒ qù shàngxué."
+   }
+  ],
+  "nhom": "C"
+ },
+ {
+  "ma": "C13",
+  "unit": "U4 · buổi 15",
+  "ten": "C13 - Sở thích - Sở thích của em là gì? - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: The Hobbies Song – Fun Kids English – https://www.youtube.com/watch?v=90LfcLAjLiI · A",
+  "nguon_zh": "YouTube: 兴趣爱好歌 Hobby Song – Melody Mandarin – https://www.youtube.com/watch?v=9f_KuB6eeqg · A. 我的爱好 – LingoAce Global – https://www.youtube.com/watch?v=PShV8yeTjzI · A. Drive của chị: 你喜欢什么？ – Little Fox Chinese (bản tải về) – https://drive.google.com/file/d/1k22zGkMGDWmrnojl2_xAlo2bfB3dFKyb/view",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "hobby",
+    "zh": "爱好",
+    "py": "àihào"
+   },
+   {
+    "phan": "tu",
+    "en": "read",
+    "zh": "看书",
+    "py": "kànshū"
+   },
+   {
+    "phan": "tu",
+    "en": "sing",
+    "zh": "唱歌",
+    "py": "chànggē"
+   },
+   {
+    "phan": "tu",
+    "en": "draw",
+    "zh": "画画",
+    "py": "huàhuà"
+   },
+   {
+    "phan": "tu",
+    "en": "watch TV",
+    "zh": "看电视",
+    "py": "kàn diànshì"
+   },
+   {
+    "phan": "tu",
+    "en": "music",
+    "zh": "音乐",
+    "py": "yīnyuè"
+   },
+   {
+    "phan": "tu",
+    "en": "games",
+    "zh": "游戏",
+    "py": "yóuxì"
+   },
+   {
+    "phan": "cum",
+    "en": "read books",
+    "zh": "看书",
+    "py": "kànshū"
+   },
+   {
+    "phan": "cum",
+    "en": "sing songs",
+    "zh": "唱歌",
+    "py": "chànggē"
+   },
+   {
+    "phan": "cum",
+    "en": "draw pictures",
+    "zh": "画画",
+    "py": "huàhuà"
+   },
+   {
+    "phan": "cum",
+    "en": "watch TV",
+    "zh": "看电视",
+    "py": "kàn diànshì"
+   },
+   {
+    "phan": "cum",
+    "en": "listen to music",
+    "zh": "听音乐",
+    "py": "tīng yīnyuè"
+   },
+   {
+    "phan": "cum",
+    "en": "play games",
+    "zh": "玩游戏",
+    "py": "wán yóuxì"
+   },
+   {
+    "phan": "cau",
+    "en": "What's your hobby?",
+    "zh": "你的爱好是什么？",
+    "py": "Nǐ de àihào shì shénme?"
+   },
+   {
+    "phan": "cau",
+    "en": "My hobby is reading.",
+    "zh": "我的爱好是看书。",
+    "py": "Wǒ de àihào shì kàn shū."
+   },
+   {
+    "phan": "cau",
+    "en": "I like singing.",
+    "zh": "我喜欢唱歌。",
+    "py": "Wǒ xǐhuan chànggē."
+   },
+   {
+    "phan": "cau",
+    "en": "Do you like drawing?",
+    "zh": "你喜欢画画吗？",
+    "py": "Nǐ xǐhuan huà huà ma?"
+   },
+   {
+    "phan": "cau",
+    "en": "Yes, I do.",
+    "zh": "喜欢。",
+    "py": "Xǐhuan."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C14",
+  "unit": "U4 · buổi 16",
+  "ten": "C14 - Sở thích - Bạn ấy thích gì? - B",
+  "loai": "Truyện (CES viết)",
+  "nguon_en": "CHƯA TÌM THẤY sau khi quét lại (he likes / she likes) → truyện CES What Does Leo Like?",
+  "nguon_zh": "CHƯA TÌM THẤY sau khi quét lại (他喜欢 / 她喜欢) → truyện CES",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "listen",
+    "zh": "听",
+    "py": "tīng"
+   },
+   {
+    "phan": "tu",
+    "en": "music",
+    "zh": "音乐",
+    "py": "yīnyuè"
+   },
+   {
+    "phan": "tu",
+    "en": "he",
+    "zh": "他",
+    "py": "tā"
+   },
+   {
+    "phan": "tu",
+    "en": "she",
+    "zh": "她",
+    "py": "tā"
+   },
+   {
+    "phan": "tu",
+    "en": "friend",
+    "zh": "朋友",
+    "py": "péngyou"
+   },
+   {
+    "phan": "tu",
+    "en": "think",
+    "zh": "觉得",
+    "py": "juéde"
+   },
+   {
+    "phan": "cum",
+    "en": "listen to music",
+    "zh": "听音乐",
+    "py": "tīng yīnyuè"
+   },
+   {
+    "phan": "cum",
+    "en": "my friend",
+    "zh": "我的朋友",
+    "py": "wǒ de péngyou"
+   },
+   {
+    "phan": "cum",
+    "en": "he likes music",
+    "zh": "他喜欢音乐",
+    "py": "tā xǐhuan yīnyuè"
+   },
+   {
+    "phan": "cum",
+    "en": "she likes singing",
+    "zh": "她喜欢唱歌",
+    "py": "tā xǐhuan chànggē"
+   },
+   {
+    "phan": "cum",
+    "en": "in the evening",
+    "zh": "晚上",
+    "py": "wǎnshang"
+   },
+   {
+    "phan": "cum",
+    "en": "every day",
+    "zh": "每天",
+    "py": "měi tiān"
+   },
+   {
+    "phan": "truyen",
+    "en": "This is Leo.",
+    "zh": "这是Leo。",
+    "py": "Zhè shì Leo.",
+    "tranh": "Leo waves"
+   },
+   {
+    "phan": "truyen",
+    "en": "He likes music.",
+    "zh": "他喜欢音乐。",
+    "py": "Tā xǐhuan yīnyuè.",
+    "tranh": "Leo with headphones"
+   },
+   {
+    "phan": "truyen",
+    "en": "Every day, he listens to music.",
+    "zh": "他每天听音乐。",
+    "py": "Tā měi tiān tīng yīnyuè.",
+    "tranh": "Leo listening, a clock and a calendar"
+   },
+   {
+    "phan": "truyen",
+    "en": "This is Anna.",
+    "zh": "这是Anna。",
+    "py": "Zhè shì Anna.",
+    "tranh": "Anna waves"
+   },
+   {
+    "phan": "truyen",
+    "en": "She likes reading.",
+    "zh": "她喜欢看书。",
+    "py": "Tā xǐhuan kàn shū.",
+    "tranh": "Anna with a book"
+   },
+   {
+    "phan": "truyen",
+    "en": "In the evening, she reads books.",
+    "zh": "晚上，她看书。",
+    "py": "Wǎnshang, tā kàn shū.",
+    "tranh": "Anna reading in bed, moon outside"
+   },
+   {
+    "phan": "truyen",
+    "en": "Xiaomei likes drawing.",
+    "zh": "Xiaomei喜欢画画。",
+    "py": "Xiaomei xǐhuan huà huà.",
+    "tranh": "Xiaomei drawing"
+   },
+   {
+    "phan": "truyen",
+    "en": "And Bông? Bông likes singing.",
+    "zh": "Bông呢？Bông喜欢唱歌。",
+    "py": "Bông ne? Bông xǐhuan chànggē.",
+    "tranh": "Bông with a microphone"
+   },
+   {
+    "phan": "truyen",
+    "en": "Leo plays music, and Bông sings.",
+    "zh": "Leo放音乐，Bông唱歌。",
+    "py": "Leo fàng yīnyuè, Bông chànggē.",
+    "tranh": "Leo plays music, Bông sings"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"I think it's very good!\" says Anna.",
+    "zh": "Anna说：“我觉得很好！”",
+    "py": "Anna shuō: “Wǒ juéde hěn hǎo!”",
+    "tranh": "Anna claps"
+   }
+  ],
+  "nhom": "D"
+ },
+ {
+  "ma": "C15",
+  "unit": "U4 · buổi 17",
+  "ten": "C15 - Hoạt động - Thứ Ba con làm gì? - B",
+  "loai": "Bài hát",
+  "nguon_en": "What Do You Do on Tuesdays? – Little Fox",
+  "nguon_zh": "你每个星期二做什么？– Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "hobby",
+    "zh": "爱好",
+    "py": "àihào"
+   },
+   {
+    "phan": "tu",
+    "en": "read",
+    "zh": "看书",
+    "py": "kànshū"
+   },
+   {
+    "phan": "tu",
+    "en": "sing",
+    "zh": "唱歌",
+    "py": "chànggē"
+   },
+   {
+    "phan": "tu",
+    "en": "draw",
+    "zh": "画画",
+    "py": "huàhuà"
+   },
+   {
+    "phan": "tu",
+    "en": "watch TV",
+    "zh": "看电视",
+    "py": "kàn diànshì"
+   },
+   {
+    "phan": "tu",
+    "en": "music",
+    "zh": "音乐",
+    "py": "yīnyuè"
+   },
+   {
+    "phan": "cum",
+    "en": "on Tuesdays",
+    "zh": "每个星期二",
+    "py": "měi ge xīngqī'èr"
+   },
+   {
+    "phan": "cum",
+    "en": "read books",
+    "zh": "看书",
+    "py": "kànshū"
+   },
+   {
+    "phan": "cum",
+    "en": "sing songs",
+    "zh": "唱歌",
+    "py": "chànggē"
+   },
+   {
+    "phan": "cum",
+    "en": "watch TV",
+    "zh": "看电视",
+    "py": "kàn diànshì"
+   },
+   {
+    "phan": "cum",
+    "en": "listen to music",
+    "zh": "听音乐",
+    "py": "tīng yīnyuè"
+   },
+   {
+    "phan": "cum",
+    "en": "ride a bike",
+    "zh": "骑自行车",
+    "py": "qí zìxíngchē"
+   },
+   {
+    "phan": "cau",
+    "en": "What do you do on Tuesdays?",
+    "zh": "你每个星期二做什么？",
+    "py": "Nǐ měi ge xīngqī'èr zuò shénme?"
+   },
+   {
+    "phan": "cau",
+    "en": "On Tuesdays, I read books.",
+    "zh": "每个星期二，我看书。",
+    "py": "Měi ge xīngqī'èr, wǒ kàn shū."
+   },
+   {
+    "phan": "cau",
+    "en": "I like singing.",
+    "zh": "我喜欢唱歌。",
+    "py": "Wǒ xǐhuan chànggē."
+   },
+   {
+    "phan": "cau",
+    "en": "On Saturdays, I watch TV.",
+    "zh": "每个星期六，我看电视。",
+    "py": "Měi ge xīngqīliù, wǒ kàn diànshì."
+   },
+   {
+    "phan": "cau",
+    "en": "On Sundays, I play games.",
+    "zh": "每个星期天，我玩游戏。",
+    "py": "Měi ge xīngqītiān, wǒ wán yóuxì."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C16",
+  "unit": "U4 · buổi 18",
+  "ten": "C16 - Sở thích - Ngày hội tài năng - B",
+  "loai": "Truyện",
+  "nguon_en": "YouTube (slide U8 cũ Lingo Cub): Can you swim – English Singsing – https://www.youtube.com/watch?v=x_maAPehJbk · A. Tham khảo Canopy Unit 4 Lesson 4 English.mp4 (Lingo Cub, B)",
+  "nguon_zh": "YouTube (slide U8 cũ): 我会跳 I Can Jump – Little Fox Chinese – https://www.youtube.com/watch?v=u0lTEAPVkbA · A. YouTube (slide U7): 我会走 I Can Walk – Little Fox Chinese – https://www.youtube.com/watch?v=I_GQPMqJR30 · A. Drive: Mr Sun Mandarin YCT2 bài 5 你会不会做饭",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "talent",
+    "zh": "才艺",
+    "py": "cáiyì"
+   },
+   {
+    "phan": "tu",
+    "en": "ride a bike",
+    "zh": "骑自行车",
+    "py": "qí zìxíngchē"
+   },
+   {
+    "phan": "tu",
+    "en": "catch the ball",
+    "zh": "接球",
+    "py": "jiēqiú"
+   },
+   {
+    "phan": "tu",
+    "en": "phone",
+    "zh": "电话",
+    "py": "diànhuà"
+   },
+   {
+    "phan": "tu",
+    "en": "take a photo",
+    "zh": "照相",
+    "py": "zhàoxiàng"
+   },
+   {
+    "phan": "cum",
+    "en": "talent day",
+    "zh": "才艺日",
+    "py": "cáiyì rì"
+   },
+   {
+    "phan": "cum",
+    "en": "ride a bike",
+    "zh": "骑自行车",
+    "py": "qí zìxíngchē"
+   },
+   {
+    "phan": "cum",
+    "en": "catch the ball",
+    "zh": "接球",
+    "py": "jiēqiú"
+   },
+   {
+    "phan": "cum",
+    "en": "take a photo",
+    "zh": "照相",
+    "py": "zhàoxiàng"
+   },
+   {
+    "phan": "cum",
+    "en": "talk on the phone",
+    "zh": "打电话",
+    "py": "dǎdiànhuà"
+   },
+   {
+    "phan": "cum",
+    "en": "I can ride a bike",
+    "zh": "我会骑自行车",
+    "py": "wǒ huì qí zìxíngchē"
+   },
+   {
+    "phan": "cau",
+    "en": "What's your talent?",
+    "zh": "你的才艺是什么？",
+    "py": "Nǐ de cáiyì shì shénme?"
+   },
+   {
+    "phan": "cau",
+    "en": "I can ride a bike.",
+    "zh": "我会骑自行车。",
+    "py": "Wǒ huì qí zìxíngchē."
+   },
+   {
+    "phan": "cau",
+    "en": "Can you catch the ball?",
+    "zh": "你会接球吗？",
+    "py": "Nǐ huì jiēqiú ma?"
+   },
+   {
+    "phan": "cau",
+    "en": "Yes, I can!",
+    "zh": "会！",
+    "py": "Huì!"
+   },
+   {
+    "phan": "cau",
+    "en": "Mom takes a photo of us.",
+    "zh": "妈妈给我们照相。",
+    "py": "Māma gěi wǒmen zhàoxiàng."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C17",
+  "unit": "U5 · buổi 21",
+  "ten": "C17 - Nơi chốn - Con ở đâu? - B",
+  "loai": "Bài hát",
+  "nguon_en": "Where Were You Yesterday? – Little Fox",
+  "nguon_zh": "你昨天在哪里？– Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "home",
+    "zh": "家",
+    "py": "jiā"
+   },
+   {
+    "phan": "tu",
+    "en": "park",
+    "zh": "公园",
+    "py": "gōngyuán"
+   },
+   {
+    "phan": "tu",
+    "en": "zoo",
+    "zh": "动物园",
+    "py": "dòngwùyuán"
+   },
+   {
+    "phan": "tu",
+    "en": "library",
+    "zh": "图书馆",
+    "py": "túshūguǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "restaurant",
+    "zh": "饭店",
+    "py": "fàndiàn"
+   },
+   {
+    "phan": "tu",
+    "en": "shop",
+    "zh": "商店",
+    "py": "shāngdiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "at home",
+    "zh": "在家",
+    "py": "zàijiā"
+   },
+   {
+    "phan": "cum",
+    "en": "at the park",
+    "zh": "在公园",
+    "py": "zài gōngyuán"
+   },
+   {
+    "phan": "cum",
+    "en": "at the zoo",
+    "zh": "在动物园",
+    "py": "zài dòngwùyuán"
+   },
+   {
+    "phan": "cum",
+    "en": "at the library",
+    "zh": "在图书馆",
+    "py": "zài túshūguǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "at the restaurant",
+    "zh": "在饭店",
+    "py": "zài fàndiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "at the shop",
+    "zh": "在商店",
+    "py": "zài shāngdiàn"
+   },
+   {
+    "phan": "cau",
+    "en": "Where are you?",
+    "zh": "你在哪儿？",
+    "py": "Nǐ zài nǎr?"
+   },
+   {
+    "phan": "cau",
+    "en": "I'm at the park.",
+    "zh": "我在公园。",
+    "py": "Wǒ zài gōngyuán."
+   },
+   {
+    "phan": "cau",
+    "en": "Where is Leo?",
+    "zh": "Leo在哪儿？",
+    "py": "Leo zài nǎr?"
+   },
+   {
+    "phan": "cau",
+    "en": "He's at the library.",
+    "zh": "他在图书馆。",
+    "py": "Tā zài túshūguǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "Yesterday, I was at the zoo.",
+    "zh": "昨天我在动物园。",
+    "py": "Zuótiān wǒ zài dòngwùyuán."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C18",
+  "unit": "U5 · buổi 22",
+  "ten": "C18 - Nơi chốn - Mình ở đâu? Chữ xanh - B",
+  "loai": "Truyện",
+  "nguon_en": "Where Am I? 1 – Little Fox (đang là kênh đăng lại)",
+  "nguon_zh": "我在哪里？1 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "library",
+    "zh": "图书馆",
+    "py": "túshūguǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "school",
+    "zh": "学校",
+    "py": "xuéxiào"
+   },
+   {
+    "phan": "tu",
+    "en": "park",
+    "zh": "公园",
+    "py": "gōngyuán"
+   },
+   {
+    "phan": "tu",
+    "en": "home",
+    "zh": "家",
+    "py": "jiā"
+   },
+   {
+    "phan": "tu",
+    "en": "study",
+    "zh": "学习",
+    "py": "xuéxí"
+   },
+   {
+    "phan": "tu",
+    "en": "see",
+    "zh": "看见",
+    "py": "kànjiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "blue letters",
+    "zh": "蓝色的字",
+    "py": "lánsè de zì"
+   },
+   {
+    "phan": "cum",
+    "en": "a lot of books",
+    "zh": "很多书",
+    "py": "hěn duō shū"
+   },
+   {
+    "phan": "cum",
+    "en": "in the library",
+    "zh": "在图书馆",
+    "py": "zài túshūguǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "at school",
+    "zh": "在学校",
+    "py": "zài xuéxiào"
+   },
+   {
+    "phan": "cum",
+    "en": "in the park",
+    "zh": "在公园",
+    "py": "zài gōngyuán"
+   },
+   {
+    "phan": "cum",
+    "en": "at home",
+    "zh": "在家",
+    "py": "zàijiā"
+   },
+   {
+    "phan": "cau",
+    "en": "Where am I?",
+    "zh": "我在哪儿？",
+    "py": "Wǒ zài nǎr?"
+   },
+   {
+    "phan": "cau",
+    "en": "I see a lot of books.",
+    "zh": "我看见很多书。",
+    "py": "Wǒ kànjiàn hěn duō shū."
+   },
+   {
+    "phan": "cau",
+    "en": "I'm in the library.",
+    "zh": "我在图书馆。",
+    "py": "Wǒ zài túshūguǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "I go to the library to study.",
+    "zh": "我去图书馆学习。",
+    "py": "Wǒ qù túshūguǎn xuéxí."
+   },
+   {
+    "phan": "cau",
+    "en": "Then I go home.",
+    "zh": "然后我回家。",
+    "py": "Ránhòu wǒ huíjiā."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C19",
+  "unit": "U5 · buổi 23",
+  "ten": "C19 - Nơi chốn - Mình ở đâu? Quả táo - B",
+  "loai": "Truyện",
+  "nguon_en": "Where Am I? 3 – Little Fox (đang là kênh đăng lại)",
+  "nguon_zh": "我在哪里？3 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "shop",
+    "zh": "商店",
+    "py": "shāngdiàn"
+   },
+   {
+    "phan": "tu",
+    "en": "buy",
+    "zh": "买",
+    "py": "mǎi"
+   },
+   {
+    "phan": "tu",
+    "en": "apple",
+    "zh": "苹果",
+    "py": "píngguǒ"
+   },
+   {
+    "phan": "tu",
+    "en": "park",
+    "zh": "公园",
+    "py": "gōngyuán"
+   },
+   {
+    "phan": "tu",
+    "en": "walk",
+    "zh": "散步",
+    "py": "sànbù"
+   },
+   {
+    "phan": "tu",
+    "en": "afternoon",
+    "zh": "下午",
+    "py": "xiàwǔ"
+   },
+   {
+    "phan": "cum",
+    "en": "red apples",
+    "zh": "红苹果",
+    "py": "hóng píngguǒ"
+   },
+   {
+    "phan": "cum",
+    "en": "buy apples",
+    "zh": "买苹果",
+    "py": "mǎi píngguǒ"
+   },
+   {
+    "phan": "cum",
+    "en": "at the shop",
+    "zh": "在商店",
+    "py": "zài shāngdiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "take a walk",
+    "zh": "散步",
+    "py": "sànbù"
+   },
+   {
+    "phan": "cum",
+    "en": "in the afternoon",
+    "zh": "下午",
+    "py": "xiàwǔ"
+   },
+   {
+    "phan": "cum",
+    "en": "go to the park",
+    "zh": "去公园",
+    "py": "qù gōngyuán"
+   },
+   {
+    "phan": "cau",
+    "en": "Where am I?",
+    "zh": "我在哪儿？",
+    "py": "Wǒ zài nǎr?"
+   },
+   {
+    "phan": "cau",
+    "en": "I see a lot of apples.",
+    "zh": "我看见很多苹果。",
+    "py": "Wǒ kànjiàn hěn duō píngguǒ."
+   },
+   {
+    "phan": "cau",
+    "en": "I'm at the shop.",
+    "zh": "我在商店。",
+    "py": "Wǒ zài shāngdiàn."
+   },
+   {
+    "phan": "cau",
+    "en": "I buy three apples.",
+    "zh": "我买三个苹果。",
+    "py": "Wǒ mǎi sān ge píngguǒ."
+   },
+   {
+    "phan": "cau",
+    "en": "In the afternoon, I go to the park.",
+    "zh": "下午，我去公园。",
+    "py": "Xiàwǔ, wǒ qù gōngyuán."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C20",
+  "unit": "U5 · buổi 24",
+  "ten": "C20 - Nơi chốn - Tuần của em - B",
+  "loai": "Truyện",
+  "nguon_en": "Im_Going_to_School_English.mp4 (CES, chờ xác nhận tự làm hay tải về); bản CES dựng từ truyện My week",
+  "nguon_zh": "Wo_Qu_Shang_Xue_Chinese.mp4 (CES, chờ xác nhận)",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "school",
+    "zh": "学校",
+    "py": "xuéxiào"
+   },
+   {
+    "phan": "tu",
+    "en": "library",
+    "zh": "图书馆",
+    "py": "túshūguǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "park",
+    "zh": "公园",
+    "py": "gōngyuán"
+   },
+   {
+    "phan": "tu",
+    "en": "cinema",
+    "zh": "电影院",
+    "py": "diànyǐngyuàn"
+   },
+   {
+    "phan": "tu",
+    "en": "hospital",
+    "zh": "医院",
+    "py": "yīyuàn"
+   },
+   {
+    "phan": "tu",
+    "en": "go",
+    "zh": "去",
+    "py": "qù"
+   },
+   {
+    "phan": "cum",
+    "en": "go to school",
+    "zh": "去上学",
+    "py": "qù shàngxué"
+   },
+   {
+    "phan": "cum",
+    "en": "go to the library",
+    "zh": "去图书馆",
+    "py": "qù túshūguǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "go to the cinema",
+    "zh": "去电影院",
+    "py": "qù diànyǐngyuàn"
+   },
+   {
+    "phan": "cum",
+    "en": "go to the park",
+    "zh": "去公园",
+    "py": "qù gōngyuán"
+   },
+   {
+    "phan": "cum",
+    "en": "on Monday",
+    "zh": "星期一",
+    "py": "xīngqīyī"
+   },
+   {
+    "phan": "cum",
+    "en": "with Mom",
+    "zh": "和妈妈",
+    "py": "hé māma"
+   },
+   {
+    "phan": "cau",
+    "en": "On Monday, I go to school.",
+    "zh": "星期一，我去上学。",
+    "py": "Xīngqīyī, wǒ qù shàngxué."
+   },
+   {
+    "phan": "cau",
+    "en": "On Wednesday, I go to the library.",
+    "zh": "星期三，我去图书馆。",
+    "py": "Xīngqīsān, wǒ qù túshūguǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "On Saturday, I go to the cinema with Mom.",
+    "zh": "星期六，我和妈妈去电影院。",
+    "py": "Xīngqīliù, wǒ hé māma qù diànyǐngyuàn."
+   },
+   {
+    "phan": "cau",
+    "en": "On Sunday, I go to the park.",
+    "zh": "星期天，我去公园。",
+    "py": "Xīngqītiān, wǒ qù gōngyuán."
+   },
+   {
+    "phan": "cau",
+    "en": "Where do you go on Sunday?",
+    "zh": "你星期天去哪儿？",
+    "py": "Nǐ xīngqītiān qù nǎr?"
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C21",
+  "unit": "U6 · buổi 25",
+  "ten": "C21 - Nghề nghiệp - Bố làm nghề gì? - B",
+  "loai": "Bài hát",
+  "nguon_en": "What Does He Do? – Little Fox (bản tải về)",
+  "nguon_zh": "他做什么工作？– Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "job",
+    "zh": "工作",
+    "py": "gōngzuò"
+   },
+   {
+    "phan": "tu",
+    "en": "doctor",
+    "zh": "医生",
+    "py": "yīshēng"
+   },
+   {
+    "phan": "tu",
+    "en": "nurse",
+    "zh": "护士",
+    "py": "hùshi"
+   },
+   {
+    "phan": "tu",
+    "en": "chef",
+    "zh": "厨师",
+    "py": "chúshī"
+   },
+   {
+    "phan": "tu",
+    "en": "dentist",
+    "zh": "牙医",
+    "py": "yáyī"
+   },
+   {
+    "phan": "tu",
+    "en": "student",
+    "zh": "学生",
+    "py": "xuésheng"
+   },
+   {
+    "phan": "cum",
+    "en": "my dad",
+    "zh": "我爸爸",
+    "py": "wǒ bàba"
+   },
+   {
+    "phan": "cum",
+    "en": "my mom",
+    "zh": "我妈妈",
+    "py": "wǒ māma"
+   },
+   {
+    "phan": "cum",
+    "en": "in a hospital",
+    "zh": "在医院",
+    "py": "zài yīyuàn"
+   },
+   {
+    "phan": "cum",
+    "en": "in a restaurant",
+    "zh": "在饭店",
+    "py": "zài fàndiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "a good doctor",
+    "zh": "好医生",
+    "py": "hǎo yīshēng"
+   },
+   {
+    "phan": "cum",
+    "en": "go to work",
+    "zh": "去上班",
+    "py": "qù shàngbān"
+   },
+   {
+    "phan": "cau",
+    "en": "What does he do?",
+    "zh": "他做什么工作？",
+    "py": "Tā zuò shénme gōngzuò?"
+   },
+   {
+    "phan": "cau",
+    "en": "He's a doctor.",
+    "zh": "他是医生。",
+    "py": "Tā shì yīshēng."
+   },
+   {
+    "phan": "cau",
+    "en": "What does she do?",
+    "zh": "她做什么工作？",
+    "py": "Tā zuò shénme gōngzuò?"
+   },
+   {
+    "phan": "cau",
+    "en": "She's a nurse.",
+    "zh": "她是护士。",
+    "py": "Tā shì hùshi."
+   },
+   {
+    "phan": "cau",
+    "en": "My dad works in a hospital.",
+    "zh": "我爸爸在医院工作。",
+    "py": "Wǒ bàba zài yīyuàn gōngzuò."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C22",
+  "unit": "U6 · buổi 26",
+  "ten": "C22 - Nghề nghiệp - Ai làm việc ở đâu? - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube (slide U6 Jobs Lingo Cub): Hello, What Do You Do? – Noodle & Pals – https://www.youtube.com/watch?v=w2ZkIlB8xDw · A",
+  "nguon_zh": "YouTube: 35种工作 35 Different Jobs – 包老师儿童华语 – https://www.youtube.com/watch?v=-ttehx7qUhk · A",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "doctor",
+    "zh": "医生",
+    "py": "yīshēng"
+   },
+   {
+    "phan": "tu",
+    "en": "nurse",
+    "zh": "护士",
+    "py": "hùshi"
+   },
+   {
+    "phan": "tu",
+    "en": "chef",
+    "zh": "厨师",
+    "py": "chúshī"
+   },
+   {
+    "phan": "tu",
+    "en": "teacher",
+    "zh": "老师",
+    "py": "lǎoshī"
+   },
+   {
+    "phan": "tu",
+    "en": "hospital",
+    "zh": "医院",
+    "py": "yīyuàn"
+   },
+   {
+    "phan": "tu",
+    "en": "work",
+    "zh": "工作",
+    "py": "gōngzuò"
+   },
+   {
+    "phan": "cum",
+    "en": "in a hospital",
+    "zh": "在医院",
+    "py": "zài yīyuàn"
+   },
+   {
+    "phan": "cum",
+    "en": "in a restaurant",
+    "zh": "在饭店",
+    "py": "zài fàndiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "at a school",
+    "zh": "在学校",
+    "py": "zài xuéxiào"
+   },
+   {
+    "phan": "cum",
+    "en": "in a shop",
+    "zh": "在商店",
+    "py": "zài shāngdiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "go to work",
+    "zh": "去上班",
+    "py": "qù shàngbān"
+   },
+   {
+    "phan": "cum",
+    "en": "work in a shop",
+    "zh": "在商店工作",
+    "py": "zài shāngdiàn gōngzuò"
+   },
+   {
+    "phan": "cau",
+    "en": "Where does a doctor work?",
+    "zh": "医生在哪儿工作？",
+    "py": "Yīshēng zài nǎr gōngzuò?"
+   },
+   {
+    "phan": "cau",
+    "en": "A doctor works in a hospital.",
+    "zh": "医生在医院工作。",
+    "py": "Yīshēng zài yīyuàn gōngzuò."
+   },
+   {
+    "phan": "cau",
+    "en": "A chef works in a restaurant.",
+    "zh": "厨师在饭店工作。",
+    "py": "Chúshī zài fàndiàn gōngzuò."
+   },
+   {
+    "phan": "cau",
+    "en": "A teacher works at a school.",
+    "zh": "老师在学校工作。",
+    "py": "Lǎoshī zài xuéxiào gōngzuò."
+   },
+   {
+    "phan": "cau",
+    "en": "A nurse works in a hospital, too.",
+    "zh": "护士也在医院工作。",
+    "py": "Hùshi yě zài yīyuàn gōngzuò."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C23",
+  "unit": "U6 · buổi 27",
+  "ten": "C23 - Nghề nghiệp - Lớp cô Kelly: nghề nghiệp - B",
+  "loai": "Truyện",
+  "nguon_en": "Mrs. Kelly's Class 35 – Little Fox (bản tải về)",
+  "nguon_zh": "凯丽老师的课堂 35 – Little Fox (bản tải về)",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "job",
+    "zh": "工作",
+    "py": "gōngzuò"
+   },
+   {
+    "phan": "tu",
+    "en": "student",
+    "zh": "学生",
+    "py": "xuésheng"
+   },
+   {
+    "phan": "tu",
+    "en": "chef",
+    "zh": "厨师",
+    "py": "chúshī"
+   },
+   {
+    "phan": "tu",
+    "en": "dentist",
+    "zh": "牙医",
+    "py": "yáyī"
+   },
+   {
+    "phan": "tu",
+    "en": "employee",
+    "zh": "员工",
+    "py": "yuángōng"
+   },
+   {
+    "phan": "tu",
+    "en": "everyone",
+    "zh": "大家",
+    "py": "dàjiā"
+   },
+   {
+    "phan": "cum",
+    "en": "a student",
+    "zh": "学生",
+    "py": "xuésheng"
+   },
+   {
+    "phan": "cum",
+    "en": "a chef",
+    "zh": "厨师",
+    "py": "chúshī"
+   },
+   {
+    "phan": "cum",
+    "en": "a dentist",
+    "zh": "牙医",
+    "py": "yáyī"
+   },
+   {
+    "phan": "cum",
+    "en": "a farmer",
+    "zh": "农民",
+    "py": "nóngmín"
+   },
+   {
+    "phan": "cum",
+    "en": "in the classroom",
+    "zh": "在教室里",
+    "py": "zài jiàoshì lǐ"
+   },
+   {
+    "phan": "cum",
+    "en": "don't worry",
+    "zh": "别担心",
+    "py": "bié dānxīn"
+   },
+   {
+    "phan": "cau",
+    "en": "What is your job?",
+    "zh": "你做什么工作？",
+    "py": "Nǐ zuò shénme gōngzuò?"
+   },
+   {
+    "phan": "cau",
+    "en": "I am a student.",
+    "zh": "我是学生。",
+    "py": "Wǒ shì xuésheng."
+   },
+   {
+    "phan": "cau",
+    "en": "My mom is a chef.",
+    "zh": "我妈妈是厨师。",
+    "py": "Wǒ māma shì chúshī."
+   },
+   {
+    "phan": "cau",
+    "en": "My dad is a dentist.",
+    "zh": "我爸爸是牙医。",
+    "py": "Wǒ bàba shì yáyī."
+   },
+   {
+    "phan": "cau",
+    "en": "Everyone has a job.",
+    "zh": "大家都有工作。",
+    "py": "Dàjiā dōu yǒu gōngzuò."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C24",
+  "unit": "U6 · buổi 28",
+  "ten": "C24 - Nghề nghiệp - Ngày hội nghề nghiệp - B",
+  "loai": "Video bài học",
+  "nguon_en": "CANOPY Unit 6 Lesson 4.mp4 (Lingo Cub, B, dùng thẳng). Dùng lại Hello, What Do You Do? – Noodle & Pals – https://www.youtube.com/watch?v=w2ZkIlB8xDw",
+  "nguon_zh": "Dùng lại 35种工作 – 包老师儿童华语 – https://www.youtube.com/watch?v=-ttehx7qUhk",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "job",
+    "zh": "工作",
+    "py": "gōngzuò"
+   },
+   {
+    "phan": "tu",
+    "en": "dentist",
+    "zh": "牙医",
+    "py": "yáyī"
+   },
+   {
+    "phan": "tu",
+    "en": "employee",
+    "zh": "员工",
+    "py": "yuángōng"
+   },
+   {
+    "phan": "tu",
+    "en": "student",
+    "zh": "学生",
+    "py": "xuésheng"
+   },
+   {
+    "phan": "tu",
+    "en": "everyone",
+    "zh": "大家",
+    "py": "dàjiā"
+   },
+   {
+    "phan": "cum",
+    "en": "my job",
+    "zh": "我的工作",
+    "py": "wǒ de gōngzuò"
+   },
+   {
+    "phan": "cum",
+    "en": "don't worry",
+    "zh": "别担心",
+    "py": "bié dānxīn"
+   },
+   {
+    "phan": "cum",
+    "en": "it's OK",
+    "zh": "没关系",
+    "py": "méi guān xi"
+   },
+   {
+    "phan": "cum",
+    "en": "everyone works",
+    "zh": "大家都工作",
+    "py": "dàjiā dōu gōngzuò"
+   },
+   {
+    "phan": "cum",
+    "en": "we are all students",
+    "zh": "我们都是学生",
+    "py": "wǒmen dōu shì xuésheng"
+   },
+   {
+    "phan": "cum",
+    "en": "taller than the nurse",
+    "zh": "比护士高",
+    "py": "bǐ hùshi gāo"
+   },
+   {
+    "phan": "cau",
+    "en": "What is your job?",
+    "zh": "你做什么工作？",
+    "py": "Nǐ zuò shénme gōngzuò?"
+   },
+   {
+    "phan": "cau",
+    "en": "I am a dentist. Don't worry!",
+    "zh": "我是牙医，别担心！",
+    "py": "Wǒ shì yáyī, bié dānxīn!"
+   },
+   {
+    "phan": "cau",
+    "en": "We are all students.",
+    "zh": "我们都是学生。",
+    "py": "Wǒmen dōu shì xuésheng."
+   },
+   {
+    "phan": "cau",
+    "en": "Everyone likes the chef.",
+    "zh": "大家都喜欢厨师。",
+    "py": "Dàjiā dōu xǐhuan chúshī."
+   },
+   {
+    "phan": "cau",
+    "en": "The doctor is taller than the nurse.",
+    "zh": "医生比护士高。",
+    "py": "Yīshēng bǐ hùshi gāo."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C25",
+  "unit": "U7 · buổi 29",
+  "ten": "C25 - Giao thông - Phương tiện giao thông - B",
+  "loai": "Bài hát",
+  "nguon_en": "Vehicles – Pinkfong",
+  "nguon_zh": "交通工具 – 碰碰狐 Pinkfong",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "car",
+    "zh": "汽车",
+    "py": "qìchē"
+   },
+   {
+    "phan": "tu",
+    "en": "bus",
+    "zh": "公共汽车",
+    "py": "gōnggòngqìchē"
+   },
+   {
+    "phan": "tu",
+    "en": "train",
+    "zh": "火车",
+    "py": "huǒchē"
+   },
+   {
+    "phan": "tu",
+    "en": "plane",
+    "zh": "飞机",
+    "py": "fēijī"
+   },
+   {
+    "phan": "tu",
+    "en": "taxi",
+    "zh": "出租车",
+    "py": "chūzūchē"
+   },
+   {
+    "phan": "tu",
+    "en": "ship",
+    "zh": "船",
+    "py": "chuán"
+   },
+   {
+    "phan": "cum",
+    "en": "by car",
+    "zh": "坐汽车",
+    "py": "zuò qìchē"
+   },
+   {
+    "phan": "cum",
+    "en": "by bus",
+    "zh": "坐公共汽车",
+    "py": "zuò gōnggòngqìchē"
+   },
+   {
+    "phan": "cum",
+    "en": "by train",
+    "zh": "坐火车",
+    "py": "zuò huǒchē"
+   },
+   {
+    "phan": "cum",
+    "en": "by plane",
+    "zh": "坐飞机",
+    "py": "zuò fēijī"
+   },
+   {
+    "phan": "cum",
+    "en": "by ship",
+    "zh": "坐船",
+    "py": "zuò chuán"
+   },
+   {
+    "phan": "cum",
+    "en": "drive a car",
+    "zh": "开车",
+    "py": "kāichē"
+   },
+   {
+    "phan": "cau",
+    "en": "This is a bus.",
+    "zh": "这是公共汽车。",
+    "py": "Zhè shì gōnggòngqìchē."
+   },
+   {
+    "phan": "cau",
+    "en": "The train is long.",
+    "zh": "火车很长。",
+    "py": "Huǒchē hěn cháng."
+   },
+   {
+    "phan": "cau",
+    "en": "The plane is in the sky.",
+    "zh": "飞机在天上。",
+    "py": "Fēijī zài tiānshàng."
+   },
+   {
+    "phan": "cau",
+    "en": "I go by car.",
+    "zh": "我坐汽车去。",
+    "py": "Wǒ zuò qìchē qù."
+   },
+   {
+    "phan": "cau",
+    "en": "Dad drives the car.",
+    "zh": "爸爸开车。",
+    "py": "Bàba kāichē."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C26",
+  "unit": "U7 · buổi 30",
+  "ten": "C26 - Giao thông - Ngồi, đạp, lái - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube (slide U7 Lingo Cub): Vehicles (交通工具) English x Chinese – Pinkfong – https://www.youtube.com/watch?v=i6rme13TCJM · A",
+  "nguon_zh": "YouTube (slide U7): 彩虹车 Rainbow Car – Little Fox Chinese – https://www.youtube.com/watch?v=Q2axe3Sxwv4 · A. 交通工具歌 – Giggling Panda – https://www.youtube.com/watch?v=5bUXLUlkIHw · A. 走吧，走吧 Go, Go, Go! – Little Fox Chinese – https://www.youtube.com/watch?v=WQOJxbe6mKI · A (có 吧, chỉ nghe)",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "ride",
+    "zh": "骑",
+    "py": "qí"
+   },
+   {
+    "phan": "tu",
+    "en": "drive",
+    "zh": "开",
+    "py": "kāi"
+   },
+   {
+    "phan": "tu",
+    "en": "take",
+    "zh": "坐",
+    "py": "zuò"
+   },
+   {
+    "phan": "tu",
+    "en": "bike",
+    "zh": "自行车",
+    "py": "zìxíngchē"
+   },
+   {
+    "phan": "tu",
+    "en": "car",
+    "zh": "汽车",
+    "py": "qìchē"
+   },
+   {
+    "phan": "tu",
+    "en": "bus",
+    "zh": "公共汽车",
+    "py": "gōnggòngqìchē"
+   },
+   {
+    "phan": "cum",
+    "en": "ride a bike",
+    "zh": "骑自行车",
+    "py": "qí zìxíngchē"
+   },
+   {
+    "phan": "cum",
+    "en": "drive a car",
+    "zh": "开车",
+    "py": "kāichē"
+   },
+   {
+    "phan": "cum",
+    "en": "take the bus",
+    "zh": "坐公共汽车",
+    "py": "zuò gōnggòngqìchē"
+   },
+   {
+    "phan": "cum",
+    "en": "by bike",
+    "zh": "骑自行车",
+    "py": "qí zìxíngchē"
+   },
+   {
+    "phan": "cum",
+    "en": "by bus",
+    "zh": "坐公共汽车",
+    "py": "zuò gōnggòngqìchē"
+   },
+   {
+    "phan": "cum",
+    "en": "go to work",
+    "zh": "去上班",
+    "py": "qù shàngbān"
+   },
+   {
+    "phan": "cau",
+    "en": "I go to school by bike.",
+    "zh": "我骑自行车去上学。",
+    "py": "Wǒ qí zìxíngchē qù shàngxué."
+   },
+   {
+    "phan": "cau",
+    "en": "Mom drives a car.",
+    "zh": "妈妈开车。",
+    "py": "Māma kāichē."
+   },
+   {
+    "phan": "cau",
+    "en": "I go by bus.",
+    "zh": "我坐公共汽车去。",
+    "py": "Wǒ zuò gōnggòngqìchē qù."
+   },
+   {
+    "phan": "cau",
+    "en": "Dad goes to work by car.",
+    "zh": "爸爸开车去上班。",
+    "py": "Bàba kāichē qù shàngbān."
+   },
+   {
+    "phan": "cau",
+    "en": "We go to the park by bike.",
+    "zh": "我们骑自行车去公园。",
+    "py": "Wǒmen qí zìxíngchē qù gōngyuán."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C27",
+  "unit": "U7 · buổi 31",
+  "ten": "C27 - Giao thông - Con đi đến đó bằng gì? - B",
+  "loai": "Bài hát",
+  "nguon_en": "How Are You Going There? – Little Fox (bản tải về)",
+  "nguon_zh": "你怎么去那里？– Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "how",
+    "zh": "怎么",
+    "py": "zěnme"
+   },
+   {
+    "phan": "tu",
+    "en": "bus",
+    "zh": "公共汽车",
+    "py": "gōnggòngqìchē"
+   },
+   {
+    "phan": "tu",
+    "en": "car",
+    "zh": "汽车",
+    "py": "qìchē"
+   },
+   {
+    "phan": "tu",
+    "en": "walk",
+    "zh": "走路",
+    "py": "zǒulù"
+   },
+   {
+    "phan": "tu",
+    "en": "Beijing",
+    "zh": "北京",
+    "py": "běijīng"
+   },
+   {
+    "phan": "tu",
+    "en": "Shanghai",
+    "zh": "上海",
+    "py": "shànghǎi"
+   },
+   {
+    "phan": "cum",
+    "en": "go to school",
+    "zh": "去上学",
+    "py": "qù shàngxué"
+   },
+   {
+    "phan": "cum",
+    "en": "go to work",
+    "zh": "去上班",
+    "py": "qù shàngbān"
+   },
+   {
+    "phan": "cum",
+    "en": "go to Beijing",
+    "zh": "去北京",
+    "py": "qù běijīng"
+   },
+   {
+    "phan": "cum",
+    "en": "go to Shanghai",
+    "zh": "去上海",
+    "py": "qù shànghǎi"
+   },
+   {
+    "phan": "cum",
+    "en": "walk to school",
+    "zh": "走路去学校",
+    "py": "zǒulù qù xuéxiào"
+   },
+   {
+    "phan": "cum",
+    "en": "by bus",
+    "zh": "坐公共汽车",
+    "py": "zuò gōnggòngqìchē"
+   },
+   {
+    "phan": "cau",
+    "en": "How do you go to school?",
+    "zh": "你怎么去上学？",
+    "py": "Nǐ zěnme qù shàngxué?"
+   },
+   {
+    "phan": "cau",
+    "en": "I go by bus.",
+    "zh": "我坐公共汽车去。",
+    "py": "Wǒ zuò gōnggòngqìchē qù."
+   },
+   {
+    "phan": "cau",
+    "en": "How does your dad go to work?",
+    "zh": "你爸爸怎么去上班？",
+    "py": "Nǐ bàba zěnme qù shàngbān?"
+   },
+   {
+    "phan": "cau",
+    "en": "He goes by car.",
+    "zh": "他坐汽车去。",
+    "py": "Tā zuò qìchē qù."
+   },
+   {
+    "phan": "cau",
+    "en": "I walk. It's near!",
+    "zh": "我走路去，很近！",
+    "py": "Wǒ zǒulù qù, hěn jìn!"
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C28",
+  "unit": "U7 · buổi 32",
+  "ten": "C28 - Giao thông - Cả nhà đi bằng gì? - B",
+  "loai": "Truyện",
+  "nguon_en": "U7_L4_English_story.mp4 (Lingo Cub, nhóm B) vẫn dùng thẳng; bản CES dựng từ truyện How does my family go?",
+  "nguon_zh": "U7_L4_Chinese_story.mp4 (Lingo Cub, nhóm B) vẫn dùng thẳng",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "how",
+    "zh": "怎么",
+    "py": "zěnme"
+   },
+   {
+    "phan": "tu",
+    "en": "train",
+    "zh": "火车",
+    "py": "huǒchē"
+   },
+   {
+    "phan": "tu",
+    "en": "plane",
+    "zh": "飞机",
+    "py": "fēijī"
+   },
+   {
+    "phan": "tu",
+    "en": "ship",
+    "zh": "船",
+    "py": "chuán"
+   },
+   {
+    "phan": "tu",
+    "en": "Beijing",
+    "zh": "北京",
+    "py": "běijīng"
+   },
+   {
+    "phan": "tu",
+    "en": "Shanghai",
+    "zh": "上海",
+    "py": "shànghǎi"
+   },
+   {
+    "phan": "cum",
+    "en": "go by train",
+    "zh": "坐火车去",
+    "py": "zuò huǒchē qù"
+   },
+   {
+    "phan": "cum",
+    "en": "go by plane",
+    "zh": "坐飞机去",
+    "py": "zuò fēijī qù"
+   },
+   {
+    "phan": "cum",
+    "en": "go by ship",
+    "zh": "坐船去",
+    "py": "zuò chuán qù"
+   },
+   {
+    "phan": "cum",
+    "en": "to Beijing",
+    "zh": "去北京",
+    "py": "qù běijīng"
+   },
+   {
+    "phan": "cum",
+    "en": "to Shanghai",
+    "zh": "去上海",
+    "py": "qù shànghǎi"
+   },
+   {
+    "phan": "cum",
+    "en": "and you",
+    "zh": "你呢",
+    "py": "nǐ ne"
+   },
+   {
+    "phan": "cau",
+    "en": "How does your family go to Beijing?",
+    "zh": "你们家怎么去北京？",
+    "py": "Nǐmen jiā zěnme qù běijīng?"
+   },
+   {
+    "phan": "cau",
+    "en": "We go by plane.",
+    "zh": "我们坐飞机去。",
+    "py": "Wǒmen zuò fēijī qù."
+   },
+   {
+    "phan": "cau",
+    "en": "Grandpa goes to Shanghai by train.",
+    "zh": "爷爷坐火车去上海。",
+    "py": "Yéye zuò huǒchē qù shànghǎi."
+   },
+   {
+    "phan": "cau",
+    "en": "I go by bus. And you?",
+    "zh": "我坐公共汽车去，你呢？",
+    "py": "Wǒ zuò gōnggòngqìchē qù, nǐ ne?"
+   },
+   {
+    "phan": "cau",
+    "en": "Thank you! You're welcome!",
+    "zh": "谢谢！不客气！",
+    "py": "Xièxie! Bú kèqi!"
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C29",
+  "unit": "U8 · buổi 33",
+  "ten": "C29 - Con vật - Ở sở thú có gì? - B",
+  "loai": "Video bài học",
+  "nguon_en": "Drive (slide U7 Lingo Cub): Unit 8 Lesson 3 Warm up.mp4 (Lingo Cub, B) – https://drive.google.com/file/d/1IkfUPtQ7liiVKgJBMCJX3uQM9ApQ3jAc/view. YouTube: Let's Go to the Zoo – Super Pandobi – https://www.youtube.com/watch?v=mQCA0SPhRng · A",
+  "nguon_zh": "YouTube (slide U5 Lingo Cub): Where Am I? 20: I See Monkeys 我看到猴子 – Little Fox Chinese – https://www.youtube.com/watch?v=Q_WAjoLtUcs · A",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "animal",
+    "zh": "动物",
+    "py": "dòngwù"
+   },
+   {
+    "phan": "tu",
+    "en": "elephant",
+    "zh": "大象",
+    "py": "dàxiàng"
+   },
+   {
+    "phan": "tu",
+    "en": "tiger",
+    "zh": "老虎",
+    "py": "lǎohǔ"
+   },
+   {
+    "phan": "tu",
+    "en": "giraffe",
+    "zh": "长颈鹿",
+    "py": "chángjǐnglù"
+   },
+   {
+    "phan": "tu",
+    "en": "snake",
+    "zh": "蛇",
+    "py": "shé"
+   },
+   {
+    "phan": "tu",
+    "en": "monkey",
+    "zh": "猴子",
+    "py": "hóuzi"
+   },
+   {
+    "phan": "tu",
+    "en": "panda",
+    "zh": "熊猫",
+    "py": "xióngmāo"
+   },
+   {
+    "phan": "cum",
+    "en": "at the zoo",
+    "zh": "在动物园",
+    "py": "zài dòngwùyuán"
+   },
+   {
+    "phan": "cum",
+    "en": "a lot of animals",
+    "zh": "很多动物",
+    "py": "hěn duō dòngwù"
+   },
+   {
+    "phan": "cum",
+    "en": "look at the panda",
+    "zh": "看熊猫",
+    "py": "kàn xióngmāo"
+   },
+   {
+    "phan": "cum",
+    "en": "a little monkey",
+    "zh": "小猴子",
+    "py": "xiǎo hóuzi"
+   },
+   {
+    "phan": "cum",
+    "en": "a big tiger",
+    "zh": "大老虎",
+    "py": "dà lǎohǔ"
+   },
+   {
+    "phan": "cum",
+    "en": "I like pandas",
+    "zh": "我喜欢熊猫",
+    "py": "wǒ xǐhuan xióngmāo"
+   },
+   {
+    "phan": "cau",
+    "en": "What animal is it?",
+    "zh": "这是什么动物？",
+    "py": "Zhè shì shénme dòngwù?"
+   },
+   {
+    "phan": "cau",
+    "en": "It's a tiger!",
+    "zh": "是老虎！",
+    "py": "Shì lǎohǔ!"
+   },
+   {
+    "phan": "cau",
+    "en": "Is it a panda?",
+    "zh": "是熊猫吗？",
+    "py": "Shì xióngmāo ma?"
+   },
+   {
+    "phan": "cau",
+    "en": "Yes, it is!",
+    "zh": "是！",
+    "py": "Shì!"
+   },
+   {
+    "phan": "cau",
+    "en": "I like monkeys.",
+    "zh": "我喜欢猴子。",
+    "py": "Wǒ xǐhuan hóuzi."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C30",
+  "unit": "U8 · buổi 34",
+  "ten": "C30 - Con vật - Cao, thấp, dài, ngắn - B",
+  "loai": "Truyện (CES viết)",
+  "nguon_en": "YouTube: Big & Small, Short & Tall! – WonderTunes – https://www.youtube.com/watch?v=SppAs-tUcHg · chỉ khớp một phần → truyện CES Tall or Short?",
+  "nguon_zh": "CHƯA TÌM THẤY sau khi quét lại → truyện CES",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "tall",
+    "zh": "高",
+    "py": "gāo"
+   },
+   {
+    "phan": "tu",
+    "en": "short",
+    "zh": "矮",
+    "py": "ǎi"
+   },
+   {
+    "phan": "tu",
+    "en": "long",
+    "zh": "长",
+    "py": "cháng"
+   },
+   {
+    "phan": "tu",
+    "en": "big",
+    "zh": "大",
+    "py": "dà"
+   },
+   {
+    "phan": "tu",
+    "en": "small",
+    "zh": "小",
+    "py": "xiǎo"
+   },
+   {
+    "phan": "tu",
+    "en": "neck",
+    "zh": "脖子",
+    "py": "bózi"
+   },
+   {
+    "phan": "tu",
+    "en": "tail",
+    "zh": "尾巴",
+    "py": "wěiba"
+   },
+   {
+    "phan": "tu",
+    "en": "legs",
+    "zh": "腿",
+    "py": "tuǐ"
+   },
+   {
+    "phan": "cum",
+    "en": "a long neck",
+    "zh": "长脖子",
+    "py": "cháng bózi"
+   },
+   {
+    "phan": "cum",
+    "en": "a short tail",
+    "zh": "短尾巴",
+    "py": "duǎn wěiba"
+   },
+   {
+    "phan": "cum",
+    "en": "long legs",
+    "zh": "长腿",
+    "py": "cháng tuǐ"
+   },
+   {
+    "phan": "cum",
+    "en": "very tall",
+    "zh": "很高",
+    "py": "hěn gāo"
+   },
+   {
+    "phan": "cum",
+    "en": "very short",
+    "zh": "很矮",
+    "py": "hěn ǎi"
+   },
+   {
+    "phan": "cum",
+    "en": "very big",
+    "zh": "很大",
+    "py": "hěn dà"
+   },
+   {
+    "phan": "truyen",
+    "en": "Leo and Bông are at the zoo.",
+    "zh": "Leo和Bông在动物园。",
+    "py": "Leo hé Bông zài dòngwùyuán.",
+    "tranh": "Leo and Bông at the zoo gate"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Look! The giraffe is very tall.\"",
+    "zh": "“看！长颈鹿很高。”",
+    "py": "“Kàn! Chángjǐnglù hěn gāo.”",
+    "tranh": "A very tall giraffe"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Its neck is long, and its legs are long, too.\"",
+    "zh": "“它的脖子很长，腿也很长。”",
+    "py": "“Tā de bózi hěn cháng, tuǐ yě hěn cháng.”",
+    "tranh": "Close-up of neck and legs"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Look at the panda. It is short.\"",
+    "zh": "“你看熊猫，它很矮。”",
+    "py": "“Nǐ kàn xióngmāo, tā hěn ǎi.”",
+    "tranh": "A panda sitting"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Its tail is short, too.\"",
+    "zh": "“它的尾巴也很短。”",
+    "py": "“Tā de wěiba yě hěn duǎn.”",
+    "tranh": "The panda's tail"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"The elephant is big, but the monkey is small.\"",
+    "zh": "“大象很大，可是猴子很小。”",
+    "py": "“Dàxiàng hěn dà, kěshì hóuzi hěn xiǎo.”",
+    "tranh": "An elephant next to a monkey"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"The monkey has got a long tail.\"",
+    "zh": "“猴子的尾巴很长。”",
+    "py": "“Hóuzi de wěiba hěn cháng.”",
+    "tranh": "The monkey hangs by its tail"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Is the snake long?\"",
+    "zh": "“蛇长不长？”",
+    "py": "“Shé cháng bù cháng?”",
+    "tranh": "A snake on a branch"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Yes, it's very long. But it hasn't got legs!\"",
+    "zh": "“对，它很长！可是它没有腿！”",
+    "py": "“Duì, tā hěn cháng! Kěshì tā méiyǒu tuǐ!”",
+    "tranh": "The whole snake, no legs"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"I'm short, and you're tall!\" says Bông.",
+    "zh": "Bông说：“我很矮，你很高！”",
+    "py": "Bông shuō: “Wǒ hěn ǎi, nǐ hěn gāo!”",
+    "tranh": "Bông stands next to Leo"
+   }
+  ],
+  "nhom": "D"
+ },
+ {
+  "ma": "C31",
+  "unit": "U8 · buổi 35",
+  "ten": "C31 - Con vật - Nhà mới - B",
+  "loai": "Truyện",
+  "nguon_en": "New Home – Little Fox",
+  "nguon_zh": "新家 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "animal",
+    "zh": "动物",
+    "py": "dòngwù"
+   },
+   {
+    "phan": "tu",
+    "en": "elephant",
+    "zh": "大象",
+    "py": "dàxiàng"
+   },
+   {
+    "phan": "tu",
+    "en": "tiger",
+    "zh": "老虎",
+    "py": "lǎohǔ"
+   },
+   {
+    "phan": "tu",
+    "en": "giraffe",
+    "zh": "长颈鹿",
+    "py": "chángjǐnglù"
+   },
+   {
+    "phan": "tu",
+    "en": "monkey",
+    "zh": "猴子",
+    "py": "hóuzi"
+   },
+   {
+    "phan": "tu",
+    "en": "panda",
+    "zh": "熊猫",
+    "py": "xióngmāo"
+   },
+   {
+    "phan": "cum",
+    "en": "a lot of animals",
+    "zh": "很多动物",
+    "py": "hěn duō dòngwù"
+   },
+   {
+    "phan": "cum",
+    "en": "at the zoo",
+    "zh": "在动物园",
+    "py": "zài dòngwùyuán"
+   },
+   {
+    "phan": "cum",
+    "en": "a new home",
+    "zh": "新家",
+    "py": "xīn jiā"
+   },
+   {
+    "phan": "cum",
+    "en": "a long neck",
+    "zh": "长脖子",
+    "py": "cháng bózi"
+   },
+   {
+    "phan": "cum",
+    "en": "a long tail",
+    "zh": "长尾巴",
+    "py": "cháng wěiba"
+   },
+   {
+    "phan": "cum",
+    "en": "very big",
+    "zh": "很大",
+    "py": "hěn dà"
+   },
+   {
+    "phan": "cau",
+    "en": "What animal is it?",
+    "zh": "这是什么动物？",
+    "py": "Zhè shì shénme dòngwù?"
+   },
+   {
+    "phan": "cau",
+    "en": "It's a panda!",
+    "zh": "是熊猫！",
+    "py": "Shì xióngmāo!"
+   },
+   {
+    "phan": "cau",
+    "en": "The giraffe has got a long neck.",
+    "zh": "长颈鹿的脖子很长。",
+    "py": "Chángjǐnglù de bózi hěn cháng."
+   },
+   {
+    "phan": "cau",
+    "en": "The monkey has got a long tail.",
+    "zh": "猴子的尾巴很长。",
+    "py": "Hóuzi de wěiba hěn cháng."
+   },
+   {
+    "phan": "cau",
+    "en": "The elephant is very big.",
+    "zh": "大象很大。",
+    "py": "Dàxiàng hěn dà."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C32",
+  "unit": "U8 · buổi 36",
+  "ten": "C32 - Con vật - Hướng dẫn viên sở thú - B",
+  "loai": "Truyện",
+  "nguon_en": "Drive (slide U8 cũ Lingo Cub): [Post] Unit 8 - Lesson 5 - Interactive quiz.mov (Lingo Cub, B) – https://drive.google.com/file/d/17rh1NbTrwlgMacVLUrbw8t25SBmjdkiw/view",
+  "nguon_zh": "u8l4_zh.mp4 (Lingo Cub, nhóm B) vẫn dùng thẳng",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "zoo",
+    "zh": "动物园",
+    "py": "dòngwùyuán"
+   },
+   {
+    "phan": "tu",
+    "en": "tiger",
+    "zh": "老虎",
+    "py": "lǎohǔ"
+   },
+   {
+    "phan": "tu",
+    "en": "panda",
+    "zh": "熊猫",
+    "py": "xióngmāo"
+   },
+   {
+    "phan": "tu",
+    "en": "snake",
+    "zh": "蛇",
+    "py": "shé"
+   },
+   {
+    "phan": "tu",
+    "en": "it",
+    "zh": "它",
+    "py": "tā"
+   },
+   {
+    "phan": "tu",
+    "en": "but",
+    "zh": "可是",
+    "py": "kěshì"
+   },
+   {
+    "phan": "cum",
+    "en": "this is a tiger",
+    "zh": "这是老虎",
+    "py": "zhè shì lǎohǔ"
+   },
+   {
+    "phan": "cum",
+    "en": "its tail",
+    "zh": "它的尾巴",
+    "py": "tā de wěiba"
+   },
+   {
+    "phan": "cum",
+    "en": "has got a long tail",
+    "zh": "有长尾巴",
+    "py": "yǒu cháng wěiba"
+   },
+   {
+    "phan": "cum",
+    "en": "hasn't got legs",
+    "zh": "没有腿",
+    "py": "méiyǒu tuǐ"
+   },
+   {
+    "phan": "cum",
+    "en": "everyone",
+    "zh": "大家",
+    "py": "dàjiā"
+   },
+   {
+    "phan": "cum",
+    "en": "at the zoo",
+    "zh": "在动物园",
+    "py": "zài dòngwùyuán"
+   },
+   {
+    "phan": "cau",
+    "en": "Hello, everyone! This is the zoo.",
+    "zh": "大家好！这是动物园。",
+    "py": "Dàjiā hǎo! Zhè shì dòngwùyuán."
+   },
+   {
+    "phan": "cau",
+    "en": "This is a tiger. It has got a long tail.",
+    "zh": "这是老虎，它有长尾巴。",
+    "py": "Zhè shì lǎohǔ, tā yǒu cháng wěiba."
+   },
+   {
+    "phan": "cau",
+    "en": "The panda has got a short tail.",
+    "zh": "熊猫的尾巴很短。",
+    "py": "Xióngmāo de wěiba hěn duǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "The snake is long, but it hasn't got legs.",
+    "zh": "蛇很长，可是它没有腿。",
+    "py": "Shé hěn cháng, kěshì tā méiyǒu tuǐ."
+   },
+   {
+    "phan": "cau",
+    "en": "What animal is it? It's a giraffe!",
+    "zh": "这是什么动物？是长颈鹿！",
+    "py": "Zhè shì shénme dòngwù? Shì chángjǐnglù!"
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C33",
+  "unit": "U9 · buổi 39",
+  "ten": "C33 - Con vật - Nông trại - B",
+  "loai": "Bài hát",
+  "nguon_en": "Old MacDonald Had a Farm – Little Fox",
+  "nguon_zh": "我有一个大农场 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "pig",
+    "zh": "猪",
+    "py": "zhū"
+   },
+   {
+    "phan": "tu",
+    "en": "chicken",
+    "zh": "鸡",
+    "py": "jī"
+   },
+   {
+    "phan": "tu",
+    "en": "cow",
+    "zh": "牛",
+    "py": "niú"
+   },
+   {
+    "phan": "tu",
+    "en": "sheep",
+    "zh": "羊",
+    "py": "yáng"
+   },
+   {
+    "phan": "tu",
+    "en": "horse",
+    "zh": "马",
+    "py": "mǎ"
+   },
+   {
+    "phan": "tu",
+    "en": "farm",
+    "zh": "农场",
+    "py": "nóngchǎng"
+   },
+   {
+    "phan": "cum",
+    "en": "on the farm",
+    "zh": "在农场",
+    "py": "zài nóngchǎng"
+   },
+   {
+    "phan": "cum",
+    "en": "a lot of chickens",
+    "zh": "很多鸡",
+    "py": "hěn duō jī"
+   },
+   {
+    "phan": "cum",
+    "en": "a fat pig",
+    "zh": "胖猪",
+    "py": "pàng zhū"
+   },
+   {
+    "phan": "cum",
+    "en": "an old horse",
+    "zh": "老马",
+    "py": "lǎo mǎ"
+   },
+   {
+    "phan": "cum",
+    "en": "next to the cow",
+    "zh": "在牛旁边",
+    "py": "zài niú pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "in the middle",
+    "zh": "在中间",
+    "py": "zài zhōngjiān"
+   },
+   {
+    "phan": "cau",
+    "en": "On the farm, there is a cow.",
+    "zh": "农场里有牛。",
+    "py": "Nóngchǎng lǐ yǒu niú."
+   },
+   {
+    "phan": "cau",
+    "en": "On the farm, there are a lot of chickens.",
+    "zh": "农场里有很多鸡。",
+    "py": "Nóngchǎng lǐ yǒu hěn duō jī."
+   },
+   {
+    "phan": "cau",
+    "en": "The pig is fat.",
+    "zh": "猪很胖。",
+    "py": "Zhū hěn pàng."
+   },
+   {
+    "phan": "cau",
+    "en": "The horse is next to the sheep.",
+    "zh": "马在羊旁边。",
+    "py": "Mǎ zài yáng pángbiān."
+   },
+   {
+    "phan": "cau",
+    "en": "The cow says moo!",
+    "zh": "牛说：“哞！”",
+    "py": "Niú shuō: “Mōu!”"
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C34",
+  "unit": "U9 · buổi 40",
+  "ten": "C34 - Con vật - Mình thấp - B",
+  "loai": "Bài hát",
+  "nguon_en": "I'm Short – Little Fox",
+  "nguon_zh": "我很矮 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "tall",
+    "zh": "高",
+    "py": "gāo"
+   },
+   {
+    "phan": "tu",
+    "en": "short",
+    "zh": "矮",
+    "py": "ǎi"
+   },
+   {
+    "phan": "tu",
+    "en": "fat",
+    "zh": "胖",
+    "py": "pàng"
+   },
+   {
+    "phan": "tu",
+    "en": "old",
+    "zh": "老",
+    "py": "lǎo"
+   },
+   {
+    "phan": "tu",
+    "en": "pretty",
+    "zh": "漂亮",
+    "py": "piàoliang"
+   },
+   {
+    "phan": "tu",
+    "en": "swan",
+    "zh": "天鹅",
+    "py": "tiān'é"
+   },
+   {
+    "phan": "cum",
+    "en": "I'm short",
+    "zh": "我很矮",
+    "py": "wǒ hěn ǎi"
+   },
+   {
+    "phan": "cum",
+    "en": "he's tall",
+    "zh": "他很高",
+    "py": "tā hěn gāo"
+   },
+   {
+    "phan": "cum",
+    "en": "a fat pig",
+    "zh": "胖猪",
+    "py": "pàng zhū"
+   },
+   {
+    "phan": "cum",
+    "en": "an old horse",
+    "zh": "老马",
+    "py": "lǎo mǎ"
+   },
+   {
+    "phan": "cum",
+    "en": "a pretty swan",
+    "zh": "漂亮的天鹅",
+    "py": "piàoliang de tiān'é"
+   },
+   {
+    "phan": "cum",
+    "en": "a little sheep",
+    "zh": "小羊",
+    "py": "xiǎoyáng"
+   },
+   {
+    "phan": "cau",
+    "en": "I'm short.",
+    "zh": "我很矮。",
+    "py": "Wǒ hěn ǎi."
+   },
+   {
+    "phan": "cau",
+    "en": "My brother is tall.",
+    "zh": "我哥哥很高。",
+    "py": "Wǒ gēge hěn gāo."
+   },
+   {
+    "phan": "cau",
+    "en": "The pig is fat.",
+    "zh": "猪很胖。",
+    "py": "Zhū hěn pàng."
+   },
+   {
+    "phan": "cau",
+    "en": "The horse is old.",
+    "zh": "马很老。",
+    "py": "Mǎ hěn lǎo."
+   },
+   {
+    "phan": "cau",
+    "en": "The swan is pretty.",
+    "zh": "天鹅很漂亮。",
+    "py": "Tiān'é hěn piàoliang."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C35",
+  "unit": "U9 · buổi 41",
+  "ten": "C35 - Truyện - Vịt con xấu xí - B",
+  "loai": "Truyện",
+  "nguon_en": "CHƯA TÌM THẤY bản kênh lớn sau khi quét lại → truyện CES The Little Grey Duck",
+  "nguon_zh": "YouTube: 丑小鸭 The Ugly Duckling in Chinese – Everyday Easy Chinese – https://www.youtube.com/watch?v=ir4k_EGvTgA · A (cần chị xem độ khó). Drive: 04 丑小鸭, 06 丑小鸭上, 07 丑小鸭下【木桶sc】(canhchinese, bản tải về) · C? không đưa lên web",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "duck",
+    "zh": "鸭子",
+    "py": "yāzi"
+   },
+   {
+    "phan": "tu",
+    "en": "swan",
+    "zh": "天鹅",
+    "py": "tiān'é"
+   },
+   {
+    "phan": "tu",
+    "en": "ugly",
+    "zh": "丑",
+    "py": "chǒu"
+   },
+   {
+    "phan": "tu",
+    "en": "pretty",
+    "zh": "漂亮",
+    "py": "piàoliang"
+   },
+   {
+    "phan": "tu",
+    "en": "grey",
+    "zh": "灰色",
+    "py": "huīsè"
+   },
+   {
+    "phan": "tu",
+    "en": "little",
+    "zh": "小",
+    "py": "xiǎo"
+   },
+   {
+    "phan": "cum",
+    "en": "the ugly duckling",
+    "zh": "丑小鸭",
+    "py": "chǒuxiǎoyā"
+   },
+   {
+    "phan": "cum",
+    "en": "a little grey duck",
+    "zh": "灰色的小鸭子",
+    "py": "huīsè de xiǎo yāzi"
+   },
+   {
+    "phan": "cum",
+    "en": "a pretty swan",
+    "zh": "漂亮的天鹅",
+    "py": "piàoliang de tiān'é"
+   },
+   {
+    "phan": "cum",
+    "en": "on the farm",
+    "zh": "在农场",
+    "py": "zài nóngchǎng"
+   },
+   {
+    "phan": "cum",
+    "en": "next to the wall",
+    "zh": "在墙旁边",
+    "py": "zài qiáng pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "in the middle",
+    "zh": "在中间",
+    "py": "zài zhōngjiān"
+   },
+   {
+    "phan": "truyen",
+    "en": "On the farm, there is a little grey duck.",
+    "zh": "农场里有一只灰色的小鸭子。",
+    "py": "Nóngchǎng lǐ yǒu yì zhī huīsè de xiǎo yāzi.",
+    "tranh": "A farm; one grey duckling among yellow chicks"
+   },
+   {
+    "phan": "truyen",
+    "en": "The chickens are yellow and pretty.",
+    "zh": "小鸡是黄色的，很漂亮。",
+    "py": "Xiǎojī shì huángsè de, hěn piàoliang.",
+    "tranh": "Yellow chicks"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"You are not pretty!\" say the chickens.",
+    "zh": "小鸡说：“你不漂亮！”",
+    "py": "Xiǎojī shuō: “Nǐ bú piàoliang!”",
+    "tranh": "The chicks point at the duck"
+   },
+   {
+    "phan": "truyen",
+    "en": "The little duck is sad.",
+    "zh": "小鸭子不高兴。",
+    "py": "Xiǎo yāzi bù gāoxìng.",
+    "tranh": "The duck looks down"
+   },
+   {
+    "phan": "truyen",
+    "en": "It goes to the river.",
+    "zh": "它去河边。",
+    "py": "Tā qù hébiān.",
+    "tranh": "The duck walks to a river"
+   },
+   {
+    "phan": "truyen",
+    "en": "Every day, it swims in the river.",
+    "zh": "它每天在河里游泳。",
+    "py": "Tā měi tiān zài hé lǐ yóuyǒng.",
+    "tranh": "The duck swimming, sun and moon passing"
+   },
+   {
+    "phan": "truyen",
+    "en": "One day, it sees some swans.",
+    "zh": "有一天，它看见几只天鹅。",
+    "py": "Yǒu yì tiān, tā kànjiàn jǐ zhī tiān'é.",
+    "tranh": "Three white swans fly down"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Come and play with us!\" say the swans.",
+    "zh": "天鹅说：“来和我们一起玩！”",
+    "py": "Tiān'é shuō: “Lái hé wǒmen yìqǐ wán!”",
+    "tranh": "Swans call the duck"
+   },
+   {
+    "phan": "truyen",
+    "en": "It looks in the water. Now it is a big white swan!",
+    "zh": "它看看水里。现在，它是一只白色的大天鹅！",
+    "py": "Tā kànkan shuǐ lǐ. Xiànzài, tā shì yì zhī báisè de dà tiān'é!",
+    "tranh": "Its reflection: a white swan"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"You are very pretty! Sorry!\" say the chickens.",
+    "zh": "小鸡说：“你很漂亮！对不起！”",
+    "py": "Xiǎojī shuō: “Nǐ hěn piàoliang! Duìbuqǐ!”",
+    "tranh": "The chicks look up"
+   }
+  ],
+  "nhom": "C"
+ },
+ {
+  "ma": "C36",
+  "unit": "U9 · buổi 42",
+  "ten": "C36 - Con vật - Dễ thương - B",
+  "loai": "Truyện",
+  "nguon_en": "Cute! – Little Fox (đang là kênh đăng lại)",
+  "nguon_zh": "可爱 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "chicken",
+    "zh": "鸡",
+    "py": "jī"
+   },
+   {
+    "phan": "tu",
+    "en": "swan",
+    "zh": "天鹅",
+    "py": "tiān'é"
+   },
+   {
+    "phan": "tu",
+    "en": "sheep",
+    "zh": "羊",
+    "py": "yáng"
+   },
+   {
+    "phan": "tu",
+    "en": "horse",
+    "zh": "马",
+    "py": "mǎ"
+   },
+   {
+    "phan": "tu",
+    "en": "sorry",
+    "zh": "对不起",
+    "py": "duìbuqǐ"
+   },
+   {
+    "phan": "tu",
+    "en": "first",
+    "zh": "第一",
+    "py": "dìyī"
+   },
+   {
+    "phan": "cum",
+    "en": "so cute",
+    "zh": "真可爱",
+    "py": "zhēn kě'ài"
+   },
+   {
+    "phan": "cum",
+    "en": "a little chicken",
+    "zh": "小鸡",
+    "py": "xiǎojī"
+   },
+   {
+    "phan": "cum",
+    "en": "a pretty swan",
+    "zh": "漂亮的天鹅",
+    "py": "piàoliang de tiān'é"
+   },
+   {
+    "phan": "cum",
+    "en": "a grey horse",
+    "zh": "灰色的马",
+    "py": "huīsè de mǎ"
+   },
+   {
+    "phan": "cum",
+    "en": "a little sheep",
+    "zh": "小羊",
+    "py": "xiǎoyáng"
+   },
+   {
+    "phan": "cum",
+    "en": "who is first",
+    "zh": "谁是第一",
+    "py": "shéi shì dìyī"
+   },
+   {
+    "phan": "cau",
+    "en": "The little chicken is so cute!",
+    "zh": "小鸡真可爱！",
+    "py": "Xiǎojī zhēn kě'ài!"
+   },
+   {
+    "phan": "cau",
+    "en": "The swan is very pretty.",
+    "zh": "天鹅很漂亮。",
+    "py": "Tiān'é hěn piàoliang."
+   },
+   {
+    "phan": "cau",
+    "en": "Who is first?",
+    "zh": "谁是第一？",
+    "py": "Shéi shì dìyī?"
+   },
+   {
+    "phan": "cau",
+    "en": "Sorry!",
+    "zh": "对不起！",
+    "py": "Duìbuqǐ!"
+   },
+   {
+    "phan": "cau",
+    "en": "It's OK!",
+    "zh": "没关系！",
+    "py": "Méi guān xi!"
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C37",
+  "unit": "U10 · buổi 43",
+  "ten": "C37 - Thiên nhiên - Mình nhìn thấy - B",
+  "loai": "Truyện",
+  "nguon_en": "I See – Little Fox",
+  "nguon_zh": "我看到 – Little Fox",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "tree",
+    "zh": "树",
+    "py": "shù"
+   },
+   {
+    "phan": "tu",
+    "en": "flower",
+    "zh": "花",
+    "py": "huā"
+   },
+   {
+    "phan": "tu",
+    "en": "river",
+    "zh": "河",
+    "py": "hé"
+   },
+   {
+    "phan": "tu",
+    "en": "mountain",
+    "zh": "山",
+    "py": "shān"
+   },
+   {
+    "phan": "tu",
+    "en": "see",
+    "zh": "看见",
+    "py": "kànjiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "a big tree",
+    "zh": "大树",
+    "py": "dàshù"
+   },
+   {
+    "phan": "cum",
+    "en": "red flowers",
+    "zh": "红花",
+    "py": "hónghuā"
+   },
+   {
+    "phan": "cum",
+    "en": "a river",
+    "zh": "一条河",
+    "py": "yì tiáo hé"
+   },
+   {
+    "phan": "cum",
+    "en": "a big mountain",
+    "zh": "大山",
+    "py": "dàshān"
+   },
+   {
+    "phan": "cum",
+    "en": "I can see",
+    "zh": "我看见",
+    "py": "wǒ kànjiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "a river, too",
+    "zh": "还有一条河",
+    "py": "hái yǒu yì tiáo hé"
+   },
+   {
+    "phan": "cau",
+    "en": "What can you see?",
+    "zh": "你看见了什么？",
+    "py": "Nǐ kànjiàn le shénme?"
+   },
+   {
+    "phan": "cau",
+    "en": "I can see a big tree.",
+    "zh": "我看见大树。",
+    "py": "Wǒ kànjiàn dàshù."
+   },
+   {
+    "phan": "cau",
+    "en": "I can see red flowers.",
+    "zh": "我看见红花。",
+    "py": "Wǒ kànjiàn hónghuā."
+   },
+   {
+    "phan": "cau",
+    "en": "I can see a river, too.",
+    "zh": "我还看见一条河。",
+    "py": "Wǒ hái kànjiàn yì tiáo hé."
+   },
+   {
+    "phan": "cau",
+    "en": "The mountain is very big.",
+    "zh": "山很大。",
+    "py": "Shān hěn dà."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C38",
+  "unit": "U10 · buổi 44",
+  "ten": "C38 - Thiên nhiên - Bầu trời ngày và đêm - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: Sun Moon Stars Song 太阳月亮星星儿童歌 – Civil Engineering Visualized (kênh nhỏ) – https://www.youtube.com/watch?v=7asS5Cy5noI · cần chị xem chất lượng",
+  "nguon_zh": "YouTube: Day And Night 白天夜晚 – We Love Bilingualism – https://www.youtube.com/watch?v=BmePENn-ONc · cần chị xem. Drive: 04 太阳和月亮【木桶sc】(bản tải về) · C? không đưa lên web",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "sun",
+    "zh": "太阳",
+    "py": "tài yang"
+   },
+   {
+    "phan": "tu",
+    "en": "moon",
+    "zh": "月亮",
+    "py": "yuèliang"
+   },
+   {
+    "phan": "tu",
+    "en": "star",
+    "zh": "星星",
+    "py": "xīngxing"
+   },
+   {
+    "phan": "tu",
+    "en": "sky",
+    "zh": "天空",
+    "py": "tiānkōng"
+   },
+   {
+    "phan": "tu",
+    "en": "in the day",
+    "zh": "白天",
+    "py": "báitiān"
+   },
+   {
+    "phan": "tu",
+    "en": "at night",
+    "zh": "晚上",
+    "py": "wǎnshang"
+   },
+   {
+    "phan": "cum",
+    "en": "in the day",
+    "zh": "白天",
+    "py": "báitiān"
+   },
+   {
+    "phan": "cum",
+    "en": "at night",
+    "zh": "晚上",
+    "py": "wǎnshang"
+   },
+   {
+    "phan": "cum",
+    "en": "in the sky",
+    "zh": "在天空中",
+    "py": "zài tiānkōng zhōng"
+   },
+   {
+    "phan": "cum",
+    "en": "the sun",
+    "zh": "太阳",
+    "py": "tài yang"
+   },
+   {
+    "phan": "cum",
+    "en": "the moon",
+    "zh": "月亮",
+    "py": "yuèliang"
+   },
+   {
+    "phan": "cum",
+    "en": "a lot of stars",
+    "zh": "很多星星",
+    "py": "hěn duō xīngxing"
+   },
+   {
+    "phan": "cau",
+    "en": "In the day, I can see the sun.",
+    "zh": "白天，我看见太阳。",
+    "py": "Báitiān, wǒ kànjiàn tài yang."
+   },
+   {
+    "phan": "cau",
+    "en": "At night, I can see the moon.",
+    "zh": "晚上，我看见月亮。",
+    "py": "Wǎnshang, wǒ kànjiàn yuèliang."
+   },
+   {
+    "phan": "cau",
+    "en": "There are a lot of stars in the sky.",
+    "zh": "天空中有很多星星。",
+    "py": "Tiānkōng zhōng yǒu hěn duō xīngxing."
+   },
+   {
+    "phan": "cau",
+    "en": "Can you see the stars?",
+    "zh": "你看见星星了吗？",
+    "py": "Nǐ kànjiàn xīngxing le ma?"
+   },
+   {
+    "phan": "cau",
+    "en": "Yes, I can!",
+    "zh": "看见了！",
+    "py": "Kànjiàn le!"
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C39",
+  "unit": "U10 · buổi 45",
+  "ten": "C39 - Thiên nhiên - Đêm cắm trại - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: Twinkle Twinkle Little Star – Super Simple Songs – https://www.youtube.com/watch?v=yCjJyiqpAuU · A",
+  "nguon_zh": "YouTube: 小星星 – 碰碰狐 Pinkfong (kênh chính thức) – https://www.youtube.com/watch?v=10Q81snRnzQ · A",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "night",
+    "zh": "晚上",
+    "py": "wǎnshang"
+   },
+   {
+    "phan": "tu",
+    "en": "star",
+    "zh": "星星",
+    "py": "xīngxing"
+   },
+   {
+    "phan": "tu",
+    "en": "moon",
+    "zh": "月亮",
+    "py": "yuèliang"
+   },
+   {
+    "phan": "tu",
+    "en": "tree",
+    "zh": "树",
+    "py": "shù"
+   },
+   {
+    "phan": "tu",
+    "en": "river",
+    "zh": "河",
+    "py": "hé"
+   },
+   {
+    "phan": "tu",
+    "en": "can",
+    "zh": "可以",
+    "py": "kěyǐ"
+   },
+   {
+    "phan": "cum",
+    "en": "at night",
+    "zh": "晚上",
+    "py": "wǎnshang"
+   },
+   {
+    "phan": "cum",
+    "en": "next to the river",
+    "zh": "在河旁边",
+    "py": "zài hé pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "next to the tree",
+    "zh": "在树旁边",
+    "py": "zài shù pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "look at the stars",
+    "zh": "看星星",
+    "py": "kàn xīngxing"
+   },
+   {
+    "phan": "cum",
+    "en": "we can look at the moon",
+    "zh": "我们可以看月亮",
+    "py": "wǒmen kěyǐ kàn yuèliang"
+   },
+   {
+    "phan": "cum",
+    "en": "go to sleep",
+    "zh": "睡觉",
+    "py": "shuìjiào"
+   },
+   {
+    "phan": "cau",
+    "en": "At night, we are next to the river.",
+    "zh": "晚上，我们在河旁边。",
+    "py": "Wǎnshang, wǒmen zài hé pángbiān."
+   },
+   {
+    "phan": "cau",
+    "en": "Look! I can see a lot of stars.",
+    "zh": "看！我看见很多星星。",
+    "py": "Kàn! Wǒ kànjiàn hěn duō xīngxing."
+   },
+   {
+    "phan": "cau",
+    "en": "Can we look at the moon?",
+    "zh": "我们可以看月亮吗？",
+    "py": "Wǒmen kěyǐ kàn yuèliang ma?"
+   },
+   {
+    "phan": "cau",
+    "en": "Yes, you can!",
+    "zh": "可以！",
+    "py": "Kěyǐ!"
+   },
+   {
+    "phan": "cau",
+    "en": "Now we go to sleep.",
+    "zh": "现在我们去睡觉。",
+    "py": "Xiànzài wǒmen qù shuìjiào."
+   }
+  ],
+  "nhom": "A"
+ },
+ {
+  "ma": "C40",
+  "unit": "U10 · buổi 46",
+  "ten": "C40 - Thiên nhiên - Trên núi, ngoài biển - B",
+  "loai": "Truyện",
+  "nguon_en": "CHƯA TÌM THẤY sau khi quét lại (mountain, beach) → truyện CES On the Mountain",
+  "nguon_zh": "YouTube: 我喜欢大山 I Love the Mountains – Little Fox Chinese – https://www.youtube.com/watch?v=x2htiTFH_Bc · A. The Nature Song 大自然 – Cool Panda Chinese Learning – https://www.youtube.com/watch?v=H2L43Sb7VSY · A",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "mountain",
+    "zh": "山",
+    "py": "shān"
+   },
+   {
+    "phan": "tu",
+    "en": "beach",
+    "zh": "海边",
+    "py": "hǎibiān"
+   },
+   {
+    "phan": "tu",
+    "en": "jellyfish",
+    "zh": "水母",
+    "py": "shuǐmǔ"
+   },
+   {
+    "phan": "tu",
+    "en": "sky",
+    "zh": "天空",
+    "py": "tiānkōng"
+   },
+   {
+    "phan": "tu",
+    "en": "river",
+    "zh": "河",
+    "py": "hé"
+   },
+   {
+    "phan": "cum",
+    "en": "on the mountain",
+    "zh": "在山上",
+    "py": "zài shānshàng"
+   },
+   {
+    "phan": "cum",
+    "en": "at the beach",
+    "zh": "在海边",
+    "py": "zài hǎibiān"
+   },
+   {
+    "phan": "cum",
+    "en": "a jellyfish",
+    "zh": "水母",
+    "py": "shuǐmǔ"
+   },
+   {
+    "phan": "cum",
+    "en": "the blue sky",
+    "zh": "蓝色的天空",
+    "py": "lánsè de tiānkōng"
+   },
+   {
+    "phan": "cum",
+    "en": "a river",
+    "zh": "一条河",
+    "py": "yì tiáo hé"
+   },
+   {
+    "phan": "cum",
+    "en": "we go to the beach",
+    "zh": "我们去海边",
+    "py": "wǒmen qù hǎibiān"
+   },
+   {
+    "phan": "truyen",
+    "en": "On Saturday, Leo's family goes to the mountain.",
+    "zh": "星期六，Leo一家去山上。",
+    "py": "Xīngqīliù, Leo yì jiā qù shān shàng.",
+    "tranh": "Leo's family with bags"
+   },
+   {
+    "phan": "truyen",
+    "en": "They go by car.",
+    "zh": "他们坐汽车去。",
+    "py": "Tāmen zuò qìchē qù.",
+    "tranh": "A car on a road"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"I can see a big tree!\" says Leo.",
+    "zh": "Leo说：“我看见大树了！”",
+    "py": "Leo shuō: “Wǒ kànjiàn dà shù le!”",
+    "tranh": "A big tree"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"I can see red flowers, too.\"",
+    "zh": "“我还看见红色的花了！”",
+    "py": "“Wǒ hái kànjiàn hóngsè de huā le!”",
+    "tranh": "Red flowers"
+   },
+   {
+    "phan": "truyen",
+    "en": "There is a river. The river is long.",
+    "zh": "那儿有一条河，河很长。",
+    "py": "Nàr yǒu yì tiáo hé, hé hěn cháng.",
+    "tranh": "A long river"
+   },
+   {
+    "phan": "truyen",
+    "en": "On Sunday, they go to the beach.",
+    "zh": "星期天，他们去海边。",
+    "py": "Xīngqītiān, tāmen qù hǎibiān.",
+    "tranh": "A beach"
+   },
+   {
+    "phan": "truyen",
+    "en": "The sky is blue. The sea is blue, too.",
+    "zh": "天空是蓝色的，海也是蓝色的。",
+    "py": "Tiānkōng shì lánsè de, hǎi yě shì lánsè de.",
+    "tranh": "Blue sky and blue sea"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Look! A jellyfish!\"",
+    "zh": "“看！水母！”",
+    "py": "“Kàn! Shuǐmǔ!”",
+    "tranh": "A jellyfish on the sand"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Don't play with it!\" says Mom.",
+    "zh": "妈妈说：“不要玩它！”",
+    "py": "Māma shuō: “Bú yào wán tā!”",
+    "tranh": "Mom holds Leo's hand"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"I like the mountain, and I like the beach!\"",
+    "zh": "“我喜欢山上，也喜欢海边！”",
+    "py": "“Wǒ xǐhuan shān shàng, yě xǐhuan hǎibiān!”",
+    "tranh": "Leo smiles at sunset"
+   }
+  ],
+  "nhom": "C"
+ },
+ {
+  "ma": "C41",
+  "unit": "U11 · buổi 47",
+  "ten": "C41 - Vị trí - Gấu bông ở đâu? - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: In Front Of, Behind, Between – Maple Leaf Learning – https://www.youtube.com/watch?v=xERTESWbqhU · A",
+  "nguon_zh": "YouTube (slide U8 cũ Lingo Cub): 小猫在哪里？ Where is Kitty? – Little Fox Chinese – https://www.youtube.com/watch?v=5YhTKZsYOsw · A",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "box",
+    "zh": "盒子",
+    "py": "hézi"
+   },
+   {
+    "phan": "tu",
+    "en": "teddy",
+    "zh": "小熊",
+    "py": "xiǎo xióng"
+   },
+   {
+    "phan": "tu",
+    "en": "top",
+    "zh": "上面",
+    "py": "shàngmiàn"
+   },
+   {
+    "phan": "tu",
+    "en": "front",
+    "zh": "前面",
+    "py": "qiánmiàn"
+   },
+   {
+    "phan": "tu",
+    "en": "behind",
+    "zh": "后面",
+    "py": "hòumian"
+   },
+   {
+    "phan": "tu",
+    "en": "next to",
+    "zh": "旁边",
+    "py": "pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "in the box",
+    "zh": "在盒子里面",
+    "py": "zài hézi lǐmiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "on top of the box",
+    "zh": "在盒子上面",
+    "py": "zài hézi shàngmiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "in front of the box",
+    "zh": "在盒子前面",
+    "py": "zài hézi qiánmiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "behind the box",
+    "zh": "在盒子后面",
+    "py": "zài hézi hòumian"
+   },
+   {
+    "phan": "cum",
+    "en": "next to the box",
+    "zh": "在盒子旁边",
+    "py": "zài hézi pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "between the box and the chair",
+    "zh": "在盒子和椅子中间",
+    "py": "zài hézi hé yǐzi zhōngjiān"
+   },
+   {
+    "phan": "cau",
+    "en": "Where is the teddy?",
+    "zh": "小熊在哪儿？",
+    "py": "Xiǎo xióng zài nǎr?"
+   },
+   {
+    "phan": "cau",
+    "en": "The teddy is in the box.",
+    "zh": "小熊在盒子里面。",
+    "py": "Xiǎo xióng zài hézi lǐmiàn."
+   },
+   {
+    "phan": "cau",
+    "en": "The teddy is behind the box.",
+    "zh": "小熊在盒子后面。",
+    "py": "Xiǎo xióng zài hézi hòumiàn."
+   },
+   {
+    "phan": "cau",
+    "en": "The teddy is next to the box.",
+    "zh": "小熊在盒子旁边。",
+    "py": "Xiǎo xióng zài hézi pángbiān."
+   },
+   {
+    "phan": "cau",
+    "en": "The ball is between the box and the chair.",
+    "zh": "球在盒子和椅子中间。",
+    "py": "Qiú zài hézi hé yǐzi zhōngjiān."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C42",
+  "unit": "U11 · buổi 48",
+  "ten": "C42 - Vị trí - Trên cây có gì? - B",
+  "loai": "Video bài học",
+  "nguon_en": "Dùng lại In Front Of, Behind, Between – Maple Leaf Learning – https://www.youtube.com/watch?v=xERTESWbqhU",
+  "nguon_zh": "Dùng lại 小猫在哪里？ – Little Fox Chinese – https://www.youtube.com/watch?v=5YhTKZsYOsw",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "in the tree",
+    "zh": "树上",
+    "py": "shù shàng"
+   },
+   {
+    "phan": "tu",
+    "en": "home",
+    "zh": "家",
+    "py": "jiā"
+   },
+   {
+    "phan": "tu",
+    "en": "bird",
+    "zh": "鸟",
+    "py": "niǎo"
+   },
+   {
+    "phan": "tu",
+    "en": "cat",
+    "zh": "猫",
+    "py": "māo"
+   },
+   {
+    "phan": "tu",
+    "en": "dog",
+    "zh": "狗",
+    "py": "gǒu"
+   },
+   {
+    "phan": "tu",
+    "en": "in front of",
+    "zh": "前面",
+    "py": "qiánmiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "in the tree",
+    "zh": "在树上",
+    "py": "zài shù shàng"
+   },
+   {
+    "phan": "cum",
+    "en": "in front of my house",
+    "zh": "在我家前面",
+    "py": "zài wǒ jiā qiánmiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "behind my house",
+    "zh": "在我家后面",
+    "py": "zài wǒ jiā hòumian"
+   },
+   {
+    "phan": "cum",
+    "en": "next to the door",
+    "zh": "在门旁边",
+    "py": "zài mén pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "a little bird",
+    "zh": "小鸟",
+    "py": "xiǎoniǎo"
+   },
+   {
+    "phan": "cum",
+    "en": "a big dog",
+    "zh": "大狗",
+    "py": "dà gǒu"
+   },
+   {
+    "phan": "cau",
+    "en": "Where is the cat?",
+    "zh": "猫在哪儿？",
+    "py": "Māo zài nǎr?"
+   },
+   {
+    "phan": "cau",
+    "en": "The cat is in the tree.",
+    "zh": "猫在树上。",
+    "py": "Māo zài shù shàng."
+   },
+   {
+    "phan": "cau",
+    "en": "The bird is in the tree, too.",
+    "zh": "鸟也在树上。",
+    "py": "Niǎo yě zài shù shàng."
+   },
+   {
+    "phan": "cau",
+    "en": "The dog is in front of my house.",
+    "zh": "狗在我家前面。",
+    "py": "Gǒu zài wǒ jiā qiánmiàn."
+   },
+   {
+    "phan": "cau",
+    "en": "There is a tree behind my house.",
+    "zh": "我家后面有树。",
+    "py": "Wǒ jiā hòumiàn yǒu shù."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C43",
+  "unit": "U11 · buổi 49",
+  "ten": "C43 - Vị trí - Gần nhà, xa nhà - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: Near and Far – Blue Opossum – https://www.youtube.com/watch?v=FfdZJBxn0Wk · A",
+  "nguon_zh": "YouTube: 近和远 Near and Far (Chinese) – Teach for Life – https://www.youtube.com/watch?v=lo_YVgIylC8 · cần chị xem",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "near",
+    "zh": "近",
+    "py": "jìn"
+   },
+   {
+    "phan": "tu",
+    "en": "far",
+    "zh": "远",
+    "py": "yuǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "put",
+    "zh": "放",
+    "py": "fàng"
+   },
+   {
+    "phan": "tu",
+    "en": "stand",
+    "zh": "站",
+    "py": "zhàn"
+   },
+   {
+    "phan": "tu",
+    "en": "stop",
+    "zh": "停",
+    "py": "tíng"
+   },
+   {
+    "phan": "tu",
+    "en": "busy",
+    "zh": "忙",
+    "py": "máng"
+   },
+   {
+    "phan": "cum",
+    "en": "very near",
+    "zh": "很近",
+    "py": "hěn jìn"
+   },
+   {
+    "phan": "cum",
+    "en": "very far",
+    "zh": "很远",
+    "py": "hěn yuǎn"
+   },
+   {
+    "phan": "cum",
+    "en": "put it here",
+    "zh": "放在这儿",
+    "py": "fàng zài zhèr"
+   },
+   {
+    "phan": "cum",
+    "en": "stand here",
+    "zh": "站在这儿",
+    "py": "zhàn zài zhèr"
+   },
+   {
+    "phan": "cum",
+    "en": "stop the car",
+    "zh": "停车",
+    "py": "tíngchē"
+   },
+   {
+    "phan": "cum",
+    "en": "I'm busy",
+    "zh": "我很忙",
+    "py": "wǒ hěn máng"
+   },
+   {
+    "phan": "cau",
+    "en": "The tree is near.",
+    "zh": "树很近。",
+    "py": "Shù hěn jìn."
+   },
+   {
+    "phan": "cau",
+    "en": "The school is far.",
+    "zh": "学校很远。",
+    "py": "Xuéxiào hěn yuǎn."
+   },
+   {
+    "phan": "cau",
+    "en": "Put the teddy in the box.",
+    "zh": "小熊放在盒子里面。",
+    "py": "Xiǎo xióng fàng zài hézi lǐmiàn."
+   },
+   {
+    "phan": "cau",
+    "en": "Stand next to me!",
+    "zh": "站在我旁边！",
+    "py": "Zhàn zài wǒ pángbiān!"
+   },
+   {
+    "phan": "cau",
+    "en": "The bus stops in front of the shop.",
+    "zh": "公共汽车停在商店前面。",
+    "py": "Gōnggòngqìchē tíng zài shāngdiàn qiánmiàn."
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C44",
+  "unit": "U11 · buổi 50",
+  "ten": "C44 - Vị trí - Mèo đâu rồi? - B",
+  "loai": "Truyện",
+  "nguon_en": "CHƯA TÌM THẤY bản Anh khớp (Where Is Kitty? của MelodiQids là trò ú òa, khác nội dung) → truyện CES Where Is the Cat?",
+  "nguon_zh": "小猫在哪里？ Where is Kitty? – Little Fox Chinese – https://www.youtube.com/watch?v=5YhTKZsYOsw · A (khớp truyện tìm mèo)",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "cat",
+    "zh": "猫",
+    "py": "māo"
+   },
+   {
+    "phan": "tu",
+    "en": "in the tree",
+    "zh": "树上",
+    "py": "shù shàng"
+   },
+   {
+    "phan": "tu",
+    "en": "box",
+    "zh": "盒子",
+    "py": "hézi"
+   },
+   {
+    "phan": "tu",
+    "en": "home",
+    "zh": "家",
+    "py": "jiā"
+   },
+   {
+    "phan": "tu",
+    "en": "near",
+    "zh": "近",
+    "py": "jìn"
+   },
+   {
+    "phan": "tu",
+    "en": "between",
+    "zh": "中间",
+    "py": "zhōngjiān"
+   },
+   {
+    "phan": "cum",
+    "en": "where is the cat",
+    "zh": "猫在哪儿",
+    "py": "māo zài nǎr"
+   },
+   {
+    "phan": "cum",
+    "en": "in the box",
+    "zh": "在盒子里面",
+    "py": "zài hézi lǐmiàn"
+   },
+   {
+    "phan": "cum",
+    "en": "behind the door",
+    "zh": "在门后面",
+    "py": "zài mén hòumian"
+   },
+   {
+    "phan": "cum",
+    "en": "in the tree",
+    "zh": "在树上",
+    "py": "zài shù shàng"
+   },
+   {
+    "phan": "cum",
+    "en": "next to my house",
+    "zh": "在我家旁边",
+    "py": "zài wǒ jiā pángbiān"
+   },
+   {
+    "phan": "cum",
+    "en": "between Bông and Puppy",
+    "zh": "在Bông和小狗中间",
+    "py": "zài Bông hé xiǎogǒu zhōngjiān"
+   },
+   {
+    "phan": "truyen",
+    "en": "Bông has a little cat.",
+    "zh": "Bông有一只小猫。",
+    "py": "Bông yǒu yì zhī xiǎo māo.",
+    "tranh": "Bông holds a little cat"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Where is my cat?\"",
+    "zh": "“我的猫在哪儿？”",
+    "py": "“Wǒ de māo zài nǎr?”",
+    "tranh": "Bông looks around the room"
+   },
+   {
+    "phan": "truyen",
+    "en": "Is it in the box? No!",
+    "zh": "在盒子里面吗？不在！",
+    "py": "Zài hézi lǐmiàn ma? Bú zài!",
+    "tranh": "Bông opens a box"
+   },
+   {
+    "phan": "truyen",
+    "en": "Is it behind the door? No!",
+    "zh": "在门后面吗？不在！",
+    "py": "Zài mén hòumiàn ma? Bú zài!",
+    "tranh": "Bông looks behind the door"
+   },
+   {
+    "phan": "truyen",
+    "en": "Is it under the bed? No!",
+    "zh": "在床下面吗？不在！",
+    "py": "Zài chuáng xiàmiàn ma? Bú zài!",
+    "tranh": "Bông looks under the bed"
+   },
+   {
+    "phan": "truyen",
+    "en": "Puppy goes to the tree.",
+    "zh": "小狗去树那儿。",
+    "py": "Xiǎogǒu qù shù nàr.",
+    "tranh": "Puppy goes outside to a tree"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Look! The cat is in the tree!\"",
+    "zh": "“看！猫在树上！”",
+    "py": "“Kàn! Māo zài shù shàng!”",
+    "tranh": "The cat on a branch"
+   },
+   {
+    "phan": "truyen",
+    "en": "The tree is near Bông's house.",
+    "zh": "树在Bông家旁边。",
+    "py": "Shù zài Bông jiā pángbiān.",
+    "tranh": "The tree next to the house"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Come down, little cat!\"",
+    "zh": "“小猫，下来！”",
+    "py": "“Xiǎo māo, xiàlái!”",
+    "tranh": "Bông holds out her arms"
+   },
+   {
+    "phan": "truyen",
+    "en": "Now the cat is between Bông and Puppy.",
+    "zh": "现在小猫在Bông和小狗中间。",
+    "py": "Xiànzài xiǎo māo zài Bông hé Xiǎogǒu zhōngjiān.",
+    "tranh": "The cat sits between Bông and Puppy"
+   }
+  ],
+  "nhom": "C"
+ },
+ {
+  "ma": "C45",
+  "unit": "U12 · buổi 51",
+  "ten": "C45 - Đồ ăn - Gọi món ăn - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: What Do You Want To Eat? – Dream English Kids – https://www.youtube.com/watch?v=yUw3-im44qY · A",
+  "nguon_zh": "YouTube: The Big Green Forest 14: I Want to Eat 我想吃东西 – Little Fox Chinese – https://www.youtube.com/watch?v=BGJKvUdQx5U · A. Drive: Mr Sun Mandarin YCT1 bài 11 你吃什么？",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "dumplings",
+    "zh": "饺子",
+    "py": "jiǎozi"
+   },
+   {
+    "phan": "tu",
+    "en": "soup",
+    "zh": "汤",
+    "py": "tāng"
+   },
+   {
+    "phan": "tu",
+    "en": "meat",
+    "zh": "肉",
+    "py": "ròu"
+   },
+   {
+    "phan": "tu",
+    "en": "chicken",
+    "zh": "鸡肉",
+    "py": "jīròu"
+   },
+   {
+    "phan": "tu",
+    "en": "rice",
+    "zh": "米饭",
+    "py": "mǐfàn"
+   },
+   {
+    "phan": "tu",
+    "en": "noodles",
+    "zh": "面条",
+    "py": "miàntiáo"
+   },
+   {
+    "phan": "cum",
+    "en": "a bowl of soup",
+    "zh": "一碗汤",
+    "py": "yì wǎn tāng"
+   },
+   {
+    "phan": "cum",
+    "en": "chicken soup",
+    "zh": "鸡汤",
+    "py": "jītāng"
+   },
+   {
+    "phan": "cum",
+    "en": "meat and rice",
+    "zh": "肉和米饭",
+    "py": "ròu hé mǐfàn"
+   },
+   {
+    "phan": "cum",
+    "en": "I would like dumplings",
+    "zh": "我想要饺子",
+    "py": "wǒ xiǎng yào jiǎozi"
+   },
+   {
+    "phan": "cum",
+    "en": "what would you like",
+    "zh": "你想吃什么",
+    "py": "nǐ xiǎng chī shénme"
+   },
+   {
+    "phan": "cum",
+    "en": "dumplings",
+    "zh": "饺子",
+    "py": "jiǎozi"
+   },
+   {
+    "phan": "cau",
+    "en": "What would you like?",
+    "zh": "你想吃什么？",
+    "py": "Nǐ xiǎng chī shénme?"
+   },
+   {
+    "phan": "cau",
+    "en": "I would like dumplings, please.",
+    "zh": "我想要饺子，谢谢。",
+    "py": "Wǒ xiǎng yào jiǎozi, xièxie."
+   },
+   {
+    "phan": "cau",
+    "en": "I would like chicken soup.",
+    "zh": "我想要鸡汤。",
+    "py": "Wǒ xiǎng yào jītāng."
+   },
+   {
+    "phan": "cau",
+    "en": "Do you like meat?",
+    "zh": "你喜欢吃肉吗？",
+    "py": "Nǐ xǐhuan chī ròu ma?"
+   },
+   {
+    "phan": "cau",
+    "en": "Yes, I do!",
+    "zh": "喜欢！",
+    "py": "Xǐhuan!"
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C46",
+  "unit": "U12 · buổi 52",
+  "ten": "C46 - Đồ ăn - Gọi đồ uống - B",
+  "loai": "Video bài học",
+  "nguon_en": "YouTube: What Do You Want To Drink? – Dream English Kids – https://www.youtube.com/watch?v=8kBbNmd8i-s · A",
+  "nguon_zh": "YouTube: Food & Drink Song 食物饮料歌 – Giggling Panda – https://www.youtube.com/watch?v=Qcv9YZ2cv8g · A",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "juice",
+    "zh": "果汁",
+    "py": "guǒzhī"
+   },
+   {
+    "phan": "tu",
+    "en": "tea",
+    "zh": "茶",
+    "py": "chá"
+   },
+   {
+    "phan": "tu",
+    "en": "water",
+    "zh": "水",
+    "py": "shuǐ"
+   },
+   {
+    "phan": "tu",
+    "en": "milk",
+    "zh": "牛奶",
+    "py": "niúnǎi"
+   },
+   {
+    "phan": "tu",
+    "en": "give",
+    "zh": "给",
+    "py": "gěi"
+   },
+   {
+    "phan": "tu",
+    "en": "please",
+    "zh": "请",
+    "py": "qǐng"
+   },
+   {
+    "phan": "cum",
+    "en": "a cup of tea",
+    "zh": "一杯茶",
+    "py": "yì bēi chá"
+   },
+   {
+    "phan": "cum",
+    "en": "a glass of water",
+    "zh": "一杯水",
+    "py": "yì bēi shuǐ"
+   },
+   {
+    "phan": "cum",
+    "en": "some juice",
+    "zh": "一点儿果汁",
+    "py": "yì diǎnr guǒzhī"
+   },
+   {
+    "phan": "cum",
+    "en": "give me",
+    "zh": "给我",
+    "py": "gěi wǒ"
+   },
+   {
+    "phan": "cum",
+    "en": "here you are",
+    "zh": "给你",
+    "py": "gěi nǐ"
+   },
+   {
+    "phan": "cum",
+    "en": "thank you",
+    "zh": "谢谢",
+    "py": "xièxie"
+   },
+   {
+    "phan": "cau",
+    "en": "What would you like to drink?",
+    "zh": "你想喝什么？",
+    "py": "Nǐ xiǎng hē shénme?"
+   },
+   {
+    "phan": "cau",
+    "en": "I would like juice, please.",
+    "zh": "我想要果汁，谢谢。",
+    "py": "Wǒ xiǎng yào guǒzhī, xièxie."
+   },
+   {
+    "phan": "cau",
+    "en": "Mom would like a cup of tea.",
+    "zh": "妈妈想要一杯茶。",
+    "py": "Māma xiǎng yào yì bēi chá."
+   },
+   {
+    "phan": "cau",
+    "en": "Here you are.",
+    "zh": "给你。",
+    "py": "Gěi nǐ."
+   },
+   {
+    "phan": "cau",
+    "en": "Thank you very much!",
+    "zh": "太谢谢你了！",
+    "py": "Tài xièxie nǐ le!"
+   }
+  ],
+  "nhom": "B"
+ },
+ {
+  "ma": "C47",
+  "unit": "U12 · buổi 53",
+  "ten": "C47 - Văn hoá - Dùng đũa trên bàn ăn - B",
+  "loai": "Truyện (CES viết)",
+  "nguon_en": "YouTube: Click Clack Sticks – Happy Melody Town – https://www.youtube.com/watch?v=TpAE0G5tTXQ · kênh nhỏ, cần chị xem → truyện CES Chopsticks at Grandpa's",
+  "nguon_zh": "CHƯA TÌM THẤY sau khi quét lại → truyện CES",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "chopsticks",
+    "zh": "筷子",
+    "py": "kuàizi"
+   },
+   {
+    "phan": "tu",
+    "en": "use",
+    "zh": "用",
+    "py": "yòng"
+   },
+   {
+    "phan": "tu",
+    "en": "bowl",
+    "zh": "碗",
+    "py": "wǎn"
+   },
+   {
+    "phan": "tu",
+    "en": "rice",
+    "zh": "米饭",
+    "py": "mǐfàn"
+   },
+   {
+    "phan": "tu",
+    "en": "eat",
+    "zh": "吃",
+    "py": "chī"
+   },
+   {
+    "phan": "tu",
+    "en": "come",
+    "zh": "来",
+    "py": "lái"
+   },
+   {
+    "phan": "cum",
+    "en": "use chopsticks",
+    "zh": "用筷子",
+    "py": "yòng kuàizi"
+   },
+   {
+    "phan": "cum",
+    "en": "a bowl of rice",
+    "zh": "一碗米饭",
+    "py": "yì wǎn mǐfàn"
+   },
+   {
+    "phan": "cum",
+    "en": "come and eat",
+    "zh": "来吃饭",
+    "py": "lái chīfàn"
+   },
+   {
+    "phan": "cum",
+    "en": "with Grandpa",
+    "zh": "和爷爷",
+    "py": "hé yéye"
+   },
+   {
+    "phan": "cum",
+    "en": "eat together",
+    "zh": "一起吃",
+    "py": "yì qǐ chī"
+   },
+   {
+    "phan": "cum",
+    "en": "please eat",
+    "zh": "请吃饭",
+    "py": "qǐng chīfàn"
+   },
+   {
+    "phan": "truyen",
+    "en": "Today, we eat at Grandpa's house.",
+    "zh": "今天，我们在爷爷家吃饭。",
+    "py": "Jīntiān, wǒmen zài yéye jiā chīfàn.",
+    "tranh": "Grandpa's house, a round table"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Come and eat!\" says Grandma.",
+    "zh": "奶奶说：“来吃饭！”",
+    "py": "Nǎinai shuō: “Lái chīfàn!”",
+    "tranh": "Grandma calls from the kitchen"
+   },
+   {
+    "phan": "truyen",
+    "en": "There is rice, meat and soup.",
+    "zh": "有米饭、肉和汤。",
+    "py": "Yǒu mǐfàn, ròu hé tāng.",
+    "tranh": "Rice, meat and soup on the table"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Can you use chopsticks?\" says Grandpa.",
+    "zh": "爷爷说：“你会用筷子吗？”",
+    "py": "Yéye shuō: “Nǐ huì yòng kuàizi ma?”",
+    "tranh": "Grandpa holds chopsticks"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Yes, I can!\" says Leo.",
+    "zh": "Leo说：“我会！”",
+    "py": "Leo shuō: “Wǒ huì!”",
+    "tranh": "Leo holds chopsticks well"
+   },
+   {
+    "phan": "truyen",
+    "en": "Leo gives Grandpa a bowl of rice.",
+    "zh": "Leo给爷爷一碗米饭。",
+    "py": "Leo gěi yéye yì wǎn mǐfàn.",
+    "tranh": "Leo gives Grandpa a bowl with two hands"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Grandpa, please eat!\"",
+    "zh": "“爷爷，请吃饭！”",
+    "py": "“Yéye, qǐng chīfàn!”",
+    "tranh": "Leo waits for Grandpa"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Thank you! You are so kind!\"",
+    "zh": "“谢谢！你真好！”",
+    "py": "“Xièxie! Nǐ zhēn hǎo!”",
+    "tranh": "Grandpa smiles"
+   },
+   {
+    "phan": "truyen",
+    "en": "We eat together.",
+    "zh": "我们一起吃饭。",
+    "py": "Wǒmen yìqǐ chīfàn.",
+    "tranh": "The family eats"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"It's very good!\"",
+    "zh": "“很好吃！”",
+    "py": "“Hěn hǎochī!”",
+    "tranh": "Leo with a thumbs up"
+   }
+  ],
+  "nhom": "D"
+ },
+ {
+  "ma": "C48",
+  "unit": "U12 · buổi 54",
+  "ten": "C48 - Đồ ăn - Nhà hàng hai thứ tiếng - B",
+  "loai": "Truyện (CES viết)",
+  "nguon_en": "YouTube: May I take your order? – English Singsing – https://www.youtube.com/watch?v=49QFHWIky-k · A",
+  "nguon_zh": "CHƯA TÌM THẤY bài cho trẻ (chỉ có bài cho người lớn; Mr Sun YCT5 bài 11 vượt YCT2) → truyện CES At the Restaurant",
+  "items": [
+   {
+    "phan": "tu",
+    "en": "menu",
+    "zh": "菜单",
+    "py": "càidān"
+   },
+   {
+    "phan": "tu",
+    "en": "waiter",
+    "zh": "服务员",
+    "py": "fúwùyuán"
+   },
+   {
+    "phan": "tu",
+    "en": "want",
+    "zh": "想",
+    "py": "xiǎng"
+   },
+   {
+    "phan": "tu",
+    "en": "ask",
+    "zh": "问",
+    "py": "wèn"
+   },
+   {
+    "phan": "tu",
+    "en": "please",
+    "zh": "请",
+    "py": "qǐng"
+   },
+   {
+    "phan": "cum",
+    "en": "the menu, please",
+    "zh": "请给我菜单",
+    "py": "qǐng gěi wǒ càidān"
+   },
+   {
+    "phan": "cum",
+    "en": "ask the waiter",
+    "zh": "问服务员",
+    "py": "wèn fúwùyuán"
+   },
+   {
+    "phan": "cum",
+    "en": "a bowl of noodles",
+    "zh": "一碗面条",
+    "py": "yì wǎn miàntiáo"
+   },
+   {
+    "phan": "cum",
+    "en": "what would you like",
+    "zh": "你想要什么",
+    "py": "nǐ xiǎng yào shénme"
+   },
+   {
+    "phan": "cum",
+    "en": "help me",
+    "zh": "帮我",
+    "py": "bāng wǒ"
+   },
+   {
+    "phan": "cum",
+    "en": "thank you",
+    "zh": "谢谢",
+    "py": "xièxie"
+   },
+   {
+    "phan": "truyen",
+    "en": "Anna and Xiaomei go to a restaurant.",
+    "zh": "Anna和Xiaomei去饭店。",
+    "py": "Anna hé Xiaomei qù fàndiàn.",
+    "tranh": "Anna and Xiaomei walk into a restaurant"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Waiter, the menu, please.\"",
+    "zh": "“服务员，请给我们菜单。”",
+    "py": "“Fúwùyuán, qǐng gěi wǒmen càidān.”",
+    "tranh": "Anna raises her hand"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Here you are.\"",
+    "zh": "“给你们。”",
+    "py": "“Gěi nǐmen.”",
+    "tranh": "The waiter gives a menu"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"What would you like?\"",
+    "zh": "“你们想吃什么？”",
+    "py": "“Nǐmen xiǎng chī shénme?”",
+    "tranh": "The waiter with a notepad"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"I would like dumplings, please,\" says Anna.",
+    "zh": "Anna说：“我想要饺子。”",
+    "py": "Anna shuō: “Wǒ xiǎng yào jiǎozi.”",
+    "tranh": "Anna points at dumplings"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"I would like noodles,\" says Xiaomei.",
+    "zh": "Xiaomei说：“我想要面条。”",
+    "py": "Xiaomei shuō: “Wǒ xiǎng yào miàntiáo.”",
+    "tranh": "Xiaomei points at noodles"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Dumplings and one bowl of noodles, please!\"",
+    "zh": "“饺子和一碗面条！”",
+    "py": "“Jiǎozi hé yì wǎn miàntiáo!”",
+    "tranh": "The waiter calls to the kitchen"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"What would you like to drink?\"",
+    "zh": "“你们想喝什么？”",
+    "py": "“Nǐmen xiǎng hē shénme?”",
+    "tranh": "The waiter asks again"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"We would like juice, please!\"",
+    "zh": "“我们要果汁，谢谢！”",
+    "py": "“Wǒmen yào guǒzhī, xièxie!”",
+    "tranh": "Two glasses of juice"
+   },
+   {
+    "phan": "truyen",
+    "en": "\"Thank you very much!\"",
+    "zh": "“太谢谢你了！”",
+    "py": "“Tài xièxie nǐ le!”",
+    "tranh": "The girls wave to the waiter"
+   }
+  ],
+  "nhom": "D"
+ }
+]
