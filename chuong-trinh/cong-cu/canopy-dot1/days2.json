@@ -1,0 +1,17759 @@
+[
+{
+"ngay": 1,
+"unit": "",
+"label": "Ngày 1. Mở khóa · Ôn quét Seedling U1–3: chào hỏi, tên tuổi, gia đình",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"Mr"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"Miss"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"end"
+],
+[
+"Ôn",
+"nice"
+],
+[
+"Ôn",
+"baby"
+],
+[
+"Ôn",
+"hello"
+],
+[
+"Ôn",
+"goodbye"
+],
+[
+"Ôn",
+"teacher"
+],
+[
+"Ôn",
+"friend"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"name"
+],
+[
+"Ôn",
+"how old"
+],
+[
+"Ôn",
+"mother"
+],
+[
+"Ôn",
+"aunt"
+],
+[
+"Ôn",
+"uncle"
+],
+[
+"Ôn",
+"photo"
+]
+],
+"cum": [
+"good morning",
+"see you tomorrow",
+"my name is",
+"six years old",
+"my family",
+"take a photo"
+],
+"cau": [
+"Hello, teacher! Good morning!",
+"What's your name? My name is Anna.",
+"How old are you? I'm six years old.",
+"Who is she? She is my mother.",
+"I love my family.",
+"Good morning, Mr Hugo! Good morning, Miss Eva!",
+"It's the end of the lesson. Goodbye!"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"您好"
+],
+[
+"Ôn",
+"认识"
+],
+[
+"Ôn",
+"宝宝"
+],
+[
+"Ôn",
+"你好"
+],
+[
+"Ôn",
+"老师"
+],
+[
+"Ôn",
+"再见"
+],
+[
+"Ôn",
+"朋友"
+],
+[
+"Ôn",
+"名字"
+],
+[
+"Ôn",
+"岁"
+],
+[
+"Ôn",
+"高兴"
+],
+[
+"Ôn",
+"妈妈"
+],
+[
+"Ôn",
+"照片"
+]
+],
+"cum": [
+"老师好",
+"明天见",
+"我叫",
+"几岁",
+"我的家人"
+],
+"cau": [
+"你几岁？我六岁。",
+"老师好！",
+"你叫什么名字？我叫Anna。",
+"你几岁？我六岁。",
+"她是谁？她是我妈妈。",
+"我爱我的家人。"
+]
+}
+},
+{
+"ngay": 2,
+"unit": "",
+"label": "Ngày 2. Mở khóa · Ôn quét Seedling U4–6: cơ thể, cảm xúc, đồ dùng học tập",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"finger"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"arm"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"leg"
+],
+[
+"Ôn",
+"hair"
+],
+[
+"Ôn",
+"hungry"
+],
+[
+"Ôn",
+"tired"
+],
+[
+"Ôn",
+"happy"
+],
+[
+"Ôn",
+"sad"
+],
+[
+"Ôn",
+"pencil"
+],
+[
+"Ôn",
+"crayon"
+],
+[
+"Ôn",
+"book"
+],
+[
+"Ôn",
+"board"
+],
+[
+"Ôn",
+"ruler"
+],
+[
+"Ôn",
+"Mr"
+],
+[
+"Ôn",
+"Miss"
+],
+[
+"Ôn",
+"end"
+]
+],
+"cum": [
+"clap your hands",
+"touch your ears",
+"open your book",
+"close your book",
+"how do you feel"
+],
+"cau": [
+"Clap your hands! Touch your ears!",
+"How do you feel? I'm happy.",
+"Are you hungry? Yes, I am.",
+"What is this? This is a pencil.",
+"Open your book, please."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"头发"
+],
+[
+"Ôn",
+"手指"
+],
+[
+"Ôn",
+"累"
+],
+[
+"Ôn",
+"饿"
+],
+[
+"Ôn",
+"尺子"
+],
+[
+"Ôn",
+"手"
+],
+[
+"Ôn",
+"开心"
+],
+[
+"Ôn",
+"难过"
+],
+[
+"Ôn",
+"铅笔"
+],
+[
+"Ôn",
+"书"
+],
+[
+"Ôn",
+"打开"
+]
+],
+"cum": [
+"拍拍手",
+"摸摸耳朵",
+"我很开心",
+"这是什么",
+"打开书"
+],
+"cau": [
+"我很开心。",
+"拍拍手！",
+"你感觉怎么样？我很开心。",
+"你饿吗？饿。",
+"这是什么？这是铅笔。",
+"请打开书。",
+"请打开书。"
+]
+}
+},
+{
+"ngay": 3,
+"unit": "",
+"label": "Ngày 3. Mở khóa · Ôn quét Seedling U7–9: ngôi nhà, con vật, đồ ăn",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"understand"
+],
+[
+"Ôn",
+"lamp"
+],
+[
+"Ôn",
+"bread"
+],
+[
+"Ôn",
+"fruit"
+],
+[
+"Ôn",
+"door"
+],
+[
+"Ôn",
+"window"
+],
+[
+"Ôn",
+"bed"
+],
+[
+"Ôn",
+"table"
+],
+[
+"Ôn",
+"duck"
+],
+[
+"Ôn",
+"frog"
+],
+[
+"Ôn",
+"fish"
+],
+[
+"Ôn",
+"bird"
+],
+[
+"Ôn",
+"juice"
+],
+[
+"Ôn",
+"noodles"
+],
+[
+"Ôn",
+"finger"
+],
+[
+"Ôn",
+"arm"
+],
+[
+"Ôn",
+"leg"
+]
+],
+"cum": [
+"on the table",
+"under the bed",
+"can swim",
+"can fly",
+"like eating",
+"want to drink"
+],
+"cau": [
+"Where is the cat? The cat is on the bed.",
+"Birds can fly. Fish can't run.",
+"I like eating bread.",
+"I don't like eating bananas.",
+"I want to drink juice.",
+"Do you understand?",
+"Yes, I understand."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"门"
+],
+[
+"Ôn",
+"桌子"
+],
+[
+"Ôn",
+"床"
+],
+[
+"Ôn",
+"灯"
+],
+[
+"Ôn",
+"猫"
+],
+[
+"Ôn",
+"鸭子"
+],
+[
+"Ôn",
+"鱼"
+],
+[
+"Ôn",
+"鸟"
+],
+[
+"Ôn",
+"面包"
+],
+[
+"Ôn",
+"水果"
+],
+[
+"Ôn",
+"果汁"
+],
+[
+"Ôn",
+"面条"
+]
+],
+"cum": [
+"在桌子上",
+"在床下面",
+"会游泳",
+"会飞",
+"喜欢吃",
+"想喝果汁"
+],
+"cau": [
+"猫在床上。",
+"猫在哪儿？猫在床上。",
+"鸟会飞。鱼不会跑。",
+"我喜欢吃面包。",
+"我不喜欢吃香蕉。",
+"我想喝果汁。"
+]
+}
+},
+{
+"ngay": 4,
+"unit": "",
+"label": "Ngày 4. Mở khóa · Ôn quét Seedling U10–12: thời tiết, màu sắc, số – giờ – ngày",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"paint"
+],
+[
+"Ôn",
+"rainy"
+],
+[
+"Ôn",
+"coat"
+],
+[
+"Ôn",
+"umbrella"
+],
+[
+"Ôn",
+"sunny"
+],
+[
+"Ôn",
+"red"
+],
+[
+"Ôn",
+"blue"
+],
+[
+"Ôn",
+"brown"
+],
+[
+"Ôn",
+"count"
+],
+[
+"Ôn",
+"how many"
+],
+[
+"Ôn",
+"today"
+],
+[
+"Ôn",
+"eight o'clock"
+],
+[
+"Ôn",
+"hooray"
+],
+[
+"Ôn",
+"Mr"
+],
+[
+"Ôn",
+"Miss"
+],
+[
+"Ôn",
+"end"
+]
+],
+"cum": [
+"it's sunny",
+"a red apple",
+"how many",
+"let's count",
+"what colour"
+],
+"cau": [
+"How's the weather today? It's sunny.",
+"What colour is it? It's red.",
+"How many apples are there? There are two apples.",
+"What time is it? It's eight o'clock.",
+"Let's count! One, two, three, hooray!",
+"Let's paint a picture!"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"天气"
+],
+[
+"Ôn",
+"下雨"
+],
+[
+"Ôn",
+"外套"
+],
+[
+"Ôn",
+"雨伞"
+],
+[
+"Ôn",
+"晴天"
+],
+[
+"Ôn",
+"颜色"
+],
+[
+"Ôn",
+"红"
+],
+[
+"Ôn",
+"蓝"
+],
+[
+"Ôn",
+"棕色"
+],
+[
+"Ôn",
+"几个"
+],
+[
+"Ôn",
+"两"
+],
+[
+"Ôn",
+"今天"
+],
+[
+"Ôn",
+"点"
+],
+[
+"Ôn",
+"太好了"
+]
+],
+"cum": [
+"今天是晴天",
+"红色的苹果",
+"有几个",
+"我们数一数",
+"什么颜色",
+"现在几点"
+],
+"cau": [
+"有几个苹果？有两个苹果。",
+"今天天气怎么样？今天是晴天。",
+"这是什么颜色？是红色。",
+"有几个苹果？有两个苹果。",
+"现在几点？现在八点。",
+"我们数一数！一、二、三，太好了！",
+"现在八点。"
+]
+}
+},
+{
+"ngay": 5,
+"unit": 1,
+"label": "Ngày 5. Unit 1 · Time & Date 1 · Thứ trong tuần (1): Monday – Thursday",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"Monday"
+],
+[
+"Mới · lõi",
+"week"
+],
+[
+"Mới · vòng ngoài",
+"Tuesday"
+],
+[
+"Mới · vòng ngoài",
+"Wednesday"
+],
+[
+"Mới · vòng ngoài",
+"Thursday"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"start"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"question"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"find"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"painting"
+],
+[
+"Ôn",
+"day"
+],
+[
+"Ôn",
+"hello"
+],
+[
+"Ôn",
+"friend"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"class"
+],
+[
+"Ôn",
+"finger"
+],
+[
+"Ôn",
+"arm"
+],
+[
+"Ôn",
+"leg"
+]
+],
+"cum": [
+"on Monday",
+"on Tuesday",
+"what day",
+"this week",
+"good morning",
+"see you"
+],
+"cau": [
+"What day is it today? It's Monday.",
+"On Tuesday, I see my friend.",
+"There are seven days in a week.",
+"Let's start! I've got a question: what day is it today?",
+"Our class starts at eight o'clock on Monday.",
+"On Wednesday, I've got a painting lesson."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"星期一"
+],
+[
+"Mới · lõi",
+"星期几"
+],
+[
+"Mới · vòng ngoài",
+"星期二"
+],
+[
+"Mới · vòng ngoài",
+"星期三"
+],
+[
+"Mới · vòng ngoài",
+"星期四"
+],
+[
+"Ôn",
+"星期"
+],
+[
+"Ôn",
+"老师"
+],
+[
+"Ôn",
+"大家"
+]
+],
+"cum": [
+"今天星期几",
+"今天星期一",
+"星期二见",
+"老师好"
+],
+"cau": [
+"今天星期一。",
+"今天星期几？",
+"今天星期一。",
+"一个星期有七天。",
+"星期一，我们八点上课。",
+"星期三，我有画画课。"
+]
+}
+},
+{
+"ngay": 6,
+"unit": 1,
+"label": "Ngày 6. Unit 1 · Time & Date 1 · Thứ trong tuần (2): Friday – Sunday, cuối tuần",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"Sunday"
+],
+[
+"Mới · vòng ngoài",
+"Friday"
+],
+[
+"Mới · vòng ngoài",
+"Saturday"
+],
+[
+"Mới · vòng ngoài",
+"weekend"
+],
+[
+"Mới · vòng ngoài",
+"pool"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"kid"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"lesson"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"beach"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"sand"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"shell"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"enjoy"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Wednesday"
+],
+[
+"Ôn",
+"week"
+],
+[
+"Ôn",
+"paint"
+]
+],
+"cum": [
+"at the weekend",
+"on Sunday",
+"by the pool",
+"play by the pool",
+"on Monday",
+"what day"
+],
+"cau": [
+"It's Saturday. It's the weekend!",
+"On Sunday, I play by the pool.",
+"At the weekend, there are no lessons.",
+"At the weekend, I play on the beach. I find shells in the sand.",
+"I enjoy the weekend!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"星期天"
+],
+[
+"Mới · vòng ngoài",
+"星期五"
+],
+[
+"Mới · vòng ngoài",
+"星期六"
+],
+[
+"Mới · vòng ngoài",
+"星期日"
+],
+[
+"Mới · vòng ngoài",
+"周末"
+],
+[
+"Ôn",
+"星期一"
+],
+[
+"Ôn",
+"星期三"
+],
+[
+"Ôn",
+"星期"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"沙滩"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"贝壳"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"游泳池"
+]
+],
+"cum": [
+"星期六和星期天",
+"在游泳池边玩",
+"星期天见",
+"是周末",
+"今天星期几"
+],
+"cau": [
+"今天星期六。",
+"今天星期六。",
+"周末，我们不上课。",
+"星期天，我在游泳池边玩。",
+"我们在沙滩上找贝壳。",
+"星期六和星期天是周末。",
+"星期天，我在游泳池边玩。"
+]
+}
+},
+{
+"ngay": 7,
+"unit": 1,
+"label": "Ngày 7. Unit 1 · Time & Date 1 · Tháng trong năm",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"June"
+],
+[
+"Mới · lõi",
+"October"
+],
+[
+"Mới · vòng ngoài",
+"January"
+],
+[
+"Mới · vòng ngoài",
+"March"
+],
+[
+"Mới · vòng ngoài",
+"December"
+],
+[
+"Mới · vòng ngoài",
+"month"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"enjoy"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"enjoy"
+],
+[
+"Ôn",
+"count"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Friday"
+],
+[
+"Ôn",
+"weekend"
+],
+[
+"Ôn",
+"how many"
+],
+[
+"Ôn",
+"find"
+],
+[
+"Ôn",
+"kid"
+],
+[
+"Ôn",
+"lesson"
+],
+[
+"Ôn",
+"paint"
+]
+],
+"cum": [
+"in June",
+"in October",
+"which month",
+"twelve months",
+"at the weekend",
+"let's count"
+],
+"cau": [
+"What month is it? It's October.",
+"My birthday is in June.",
+"There are twelve months in a year.",
+"Which month is it? It's December.",
+"Find June on the calendar.",
+"Which month do you enjoy? I enjoy June. It's my birthday month!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"六月"
+],
+[
+"Mới · lõi",
+"十月"
+],
+[
+"Mới · lõi",
+"年"
+],
+[
+"Mới · vòng ngoài",
+"一月"
+],
+[
+"Mới · vòng ngoài",
+"三月"
+],
+[
+"Mới · vòng ngoài",
+"十二月"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"多少"
+],
+[
+"Ôn",
+"数一数"
+],
+[
+"Ôn",
+"月"
+],
+[
+"Ôn",
+"星期一"
+],
+[
+"Ôn",
+"星期五"
+],
+[
+"Ôn",
+"周末"
+]
+],
+"cum": [
+"几月",
+"哪个月",
+"十二个月",
+"一年",
+"星期天"
+],
+"cau": [
+"现在是几月？现在十月。",
+"现在是几月？",
+"现在十月。",
+"一年有十二个月：一月到十二月。",
+"我的生日是六月。",
+"你看日历，找一找六月。"
+]
+}
+},
+{
+"ngay": 8,
+"unit": 1,
+"label": "Ngày 8. Unit 1 · Time & Date 1 · Xem lịch, đồng hồ: bây giờ là…",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"calendar"
+],
+[
+"Mới · lõi",
+"clock"
+],
+[
+"Mới · lõi",
+"now"
+],
+[
+"Mới · lõi",
+"which"
+],
+[
+"Mới · lõi",
+"look at"
+],
+[
+"Mới · lõi",
+"well done"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"mine"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"yours"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"complete"
+],
+[
+"Ôn",
+"right"
+],
+[
+"Ôn",
+"June"
+],
+[
+"Ôn",
+"October"
+],
+[
+"Ôn",
+"month"
+],
+[
+"Ôn",
+"sad"
+],
+[
+"Ôn",
+"see"
+],
+[
+"Ôn",
+"enjoy"
+],
+[
+"Ôn",
+"Mr"
+],
+[
+"Ôn",
+"Miss"
+]
+],
+"cum": [
+"look at the calendar",
+"look at the clock",
+"it's October now",
+"well done",
+"which month",
+"in June"
+],
+"cau": [
+"Look at the calendar. It's Monday now.",
+"This calendar is mine.",
+"Look at the clock, Bông!",
+"Is it Monday? Yes, that's right!",
+"I know! Well done!",
+"Which clock is yours? The red clock is mine.",
+"It's Monday. It's time for class!",
+"Find the calendar. It's on the table."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"日历"
+],
+[
+"Mới · lõi",
+"对"
+],
+[
+"Mới · lõi",
+"不对"
+],
+[
+"Mới · lõi",
+"钟"
+],
+[
+"Mới · lõi",
+"时间"
+],
+[
+"Ôn",
+"现在"
+],
+[
+"Ôn",
+"十月"
+],
+[
+"Ôn",
+"星期一"
+],
+[
+"Ôn",
+"六月"
+],
+[
+"Ôn",
+"我的"
+],
+[
+"Nghe làm quen",
+"知道"
+]
+],
+"cum": [
+"看日历",
+"不对",
+"对",
+"很好",
+"现在十月",
+"看钟",
+"上课的时间",
+"现在是几月",
+"我知道了"
+],
+"cau": [
+"你看日历。",
+"你看日历。",
+"不对，今天星期一。",
+"今天星期一吗？对！",
+"我知道了！很好！",
+"Bông，你看钟！",
+"这个日历是我的。",
+"今天星期一，上课的时间到了！",
+"哪个钟是你的？红色的钟是我的。"
+]
+}
+},
+{
+"ngay": 9,
+"unit": 1,
+"label": "Ngày 9. Unit 1 · Time & Date 1 · Giờ chẵn: What time is it?",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"o'clock"
+],
+[
+"Mới · lõi",
+"at"
+],
+[
+"Mới · lõi",
+"seven o'clock"
+],
+[
+"Mới · lõi",
+"twelve o'clock"
+],
+[
+"Mới · vòng ngoài",
+"one o'clock"
+],
+[
+"Mới · vòng ngoài",
+"two o'clock"
+],
+[
+"Ôn",
+"clock"
+],
+[
+"Ôn",
+"now"
+],
+[
+"Ôn",
+"look at"
+],
+[
+"Ôn",
+"cake"
+],
+[
+"Ôn",
+"egg"
+],
+[
+"Ôn",
+"finger"
+],
+[
+"Ôn",
+"arm"
+],
+[
+"Ôn",
+"end"
+]
+],
+"cum": [
+"what time",
+"at seven o'clock",
+"at twelve o'clock",
+"five minutes",
+"look at the clock"
+],
+"cau": [
+"What time is it? It's seven o'clock.",
+"At twelve o'clock, I eat some cake.",
+"It's two o'clock now.",
+"No, it's one o'clock.",
+"The lesson starts at nine o'clock.",
+"Teacher: Any questions? Leo: Yes! What time is it now?"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"七点"
+],
+[
+"Mới · lõi",
+"十二点"
+],
+[
+"Mới · lõi",
+"几点"
+],
+[
+"Mới · lõi",
+"分钟"
+],
+[
+"Mới · vòng ngoài",
+"一点"
+],
+[
+"Mới · vòng ngoài",
+"两点"
+],
+[
+"Ôn",
+"点"
+],
+[
+"Ôn",
+"两"
+],
+[
+"Ôn",
+"钟"
+],
+[
+"Ôn",
+"蛋糕"
+]
+],
+"cum": [
+"现在几点",
+"现在七点",
+"五分钟",
+"十二点吃蛋糕",
+"看钟"
+],
+"cau": [
+"十二点，我们吃蛋糕。",
+"现在几点？",
+"现在七点。",
+"现在两点。",
+"不对，现在一点。",
+"还有五分钟。",
+"我们九点上课。",
+"有问题吗？有！现在几点？",
+"现在七点。"
+]
+}
+},
+{
+"ngay": 10,
+"unit": 1,
+"label": "Ngày 10. Unit 1 · Time & Date 1 · Ôn không tranh vòng Từ vựng: thứ trong tuần · Luyện đề Starters Nghe phần 2 · YCT2 Nghe phần 1",
+"en": {
+"tu": [
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Tuesday"
+],
+[
+"Ôn",
+"Wednesday"
+],
+[
+"Ôn",
+"Thursday"
+],
+[
+"Ôn",
+"Friday"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"week"
+],
+[
+"Ôn",
+"weekend"
+],
+[
+"Ôn",
+"pool"
+],
+[
+"Ôn",
+"monkey"
+],
+[
+"Ôn",
+"red"
+],
+[
+"Ôn",
+"kid"
+],
+[
+"Ôn",
+"lesson"
+],
+[
+"Ôn",
+"enjoy"
+]
+],
+"cum": [
+"on Monday",
+"on Sunday",
+"at the weekend",
+"play by the pool",
+"what day"
+],
+"cau": [
+"It's Friday today.",
+"It's not Sunday today.",
+"It's not the weekend. It's Wednesday."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"星期一"
+],
+[
+"Ôn",
+"星期二"
+],
+[
+"Ôn",
+"星期三"
+],
+[
+"Ôn",
+"星期四"
+],
+[
+"Ôn",
+"星期五"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"星期日"
+],
+[
+"Ôn",
+"猴子"
+],
+[
+"Ôn",
+"多少"
+]
+],
+"cum": [
+"今天星期几",
+"星期六和星期天",
+"一个星期有七天"
+],
+"cau": [
+"今天不是星期天。",
+"今天星期五。",
+"今天不是星期天。",
+"今天不是周末，是星期三。",
+"星期六和星期天",
+"星期一",
+"星期五",
+"周末",
+"去学校"
+]
+}
+},
+{
+"ngay": 11,
+"unit": 1,
+"label": "Ngày 11. Unit 1 · Time & Date 1 · Ôn vòng Câu + nghe: tháng; truyện 1 · Luyện đề Starters Đọc – viết phần 3 · YCT口试 第一部分",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"shell"
+],
+[
+"Ôn",
+"egg"
+],
+[
+"Ôn",
+"January"
+],
+[
+"Ôn",
+"March"
+],
+[
+"Ôn",
+"June"
+],
+[
+"Ôn",
+"October"
+],
+[
+"Ôn",
+"December"
+],
+[
+"Ôn",
+"month"
+],
+[
+"Ôn",
+"calendar"
+],
+[
+"Ôn",
+"now"
+],
+[
+"Ôn",
+"which"
+],
+[
+"Ôn",
+"paint"
+]
+],
+"cum": [
+"in June",
+"in October",
+"which month",
+"look at the calendar",
+"well done"
+],
+"cau": [
+"Is it June now? No, it's October.",
+"Is it Sunday today? No, it's Monday.",
+"Look at the calendar."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"鸡蛋"
+],
+[
+"Ôn",
+"一月"
+],
+[
+"Ôn",
+"三月"
+],
+[
+"Ôn",
+"六月"
+],
+[
+"Ôn",
+"十月"
+],
+[
+"Ôn",
+"十二月"
+],
+[
+"Ôn",
+"月"
+],
+[
+"Ôn",
+"现在"
+],
+[
+"Ôn",
+"日历"
+]
+],
+"cum": [
+"现在是几月",
+"看日历",
+"不对"
+],
+"cau": [
+"现在是六月吗？",
+"现在是六月吗？",
+"不对，现在十月。",
+"今天是星期天吗？",
+"今天星期一。",
+"现在七点。",
+"一个星期有七天。",
+"今天不是星期天。",
+"现在是十月。"
+]
+}
+},
+{
+"ngay": 12,
+"unit": 1,
+"label": "Ngày 12. Unit 1 · Time & Date 1 · Ôn vòng Phản xạ: giờ, cả unit; truyện 2; Phiên dịch nhí · Luyện đề Starters Đọc – viết phần 2",
+"en": {
+"tu": [
+[
+"Ôn",
+"one o'clock"
+],
+[
+"Ôn",
+"two o'clock"
+],
+[
+"Ôn",
+"o'clock"
+],
+[
+"Ôn",
+"at"
+],
+[
+"Ôn",
+"seven o'clock"
+],
+[
+"Ôn",
+"twelve o'clock"
+],
+[
+"Ôn",
+"clock"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"goodbye"
+]
+],
+"cum": [
+"at seven o'clock on Monday",
+"at twelve o'clock on Sunday",
+"look at the calendar",
+"what time"
+],
+"cau": [
+"Today is Monday. It's seven o'clock.",
+"It's not two o'clock. It's one o'clock.",
+"What day is it today?"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"一点"
+],
+[
+"Ôn",
+"两点"
+],
+[
+"Ôn",
+"七点"
+],
+[
+"Ôn",
+"十二点"
+],
+[
+"Ôn",
+"几点"
+],
+[
+"Ôn",
+"星期一"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"钟"
+],
+[
+"Ôn",
+"再见"
+]
+],
+"cum": [
+"星期一七点",
+"星期天十二点",
+"看日历"
+],
+"cau": [
+"现在不是两点，是一点。",
+"今天星期一，现在七点。",
+"现在不是两点，是一点。",
+"现在几点？"
+]
+}
+},
+{
+"ngay": 13,
+"unit": 2,
+"label": "Ngày 13. Unit 2 · Time & Date 2 · Hôm qua, hôm nay, ngày mai; ngày mấy",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"yesterday"
+],
+[
+"Mới · vòng ngoài",
+"1st"
+],
+[
+"Mới · vòng ngoài",
+"2nd"
+],
+[
+"Mới · vòng ngoài",
+"3rd"
+],
+[
+"Mới · vòng ngoài",
+"8th"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"whose"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"from"
+],
+[
+"Ôn",
+"really"
+],
+[
+"Ôn",
+"today"
+],
+[
+"Ôn",
+"tomorrow"
+],
+[
+"Ôn",
+"number"
+],
+[
+"Ôn",
+"again"
+],
+[
+"Ôn",
+"find"
+],
+[
+"Ôn",
+"lesson"
+]
+],
+"cum": [
+"what's the date",
+"the 3rd",
+"the 8th",
+"yesterday was",
+"tomorrow is",
+"what day"
+],
+"cau": [
+"What's the date today? It's the 3rd today.",
+"Yesterday was the 2nd.",
+"Tomorrow is the 4th.",
+"Whose birthday is it tomorrow? It's Anna's.",
+"This card is from Leo.",
+"Find the 3rd on the calendar."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"昨天"
+],
+[
+"Mới · lõi",
+"日"
+],
+[
+"Mới · lõi",
+"几号"
+],
+[
+"Mới · vòng ngoài",
+"三号"
+],
+[
+"Mới · vòng ngoài",
+"八号"
+],
+[
+"Ôn",
+"今天"
+],
+[
+"Ôn",
+"明天"
+],
+[
+"Ôn",
+"号"
+],
+[
+"Ôn",
+"生日"
+]
+],
+"cum": [
+"今天几号",
+"昨天二号",
+"明天四号",
+"三日",
+"今天星期几"
+],
+"cau": [
+"今天三号。",
+"今天几号？",
+"今天三号。",
+"昨天二号，明天四号。",
+"明天是谁的生日？是Anna的生日。",
+"你在日历上找一找三号。"
+]
+}
+},
+{
+"ngay": 14,
+"unit": 2,
+"label": "Ngày 14. Unit 2 · Time & Date 2 · Hỏi ngày, hỏi khi nào: When…?",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"when"
+],
+[
+"Mới · lõi",
+"say"
+],
+[
+"Mới · vòng ngoài",
+"4th"
+],
+[
+"Mới · vòng ngoài",
+"5th"
+],
+[
+"Mới · vòng ngoài",
+"31st"
+],
+[
+"Ôn",
+"yesterday"
+],
+[
+"Ôn",
+"tomorrow"
+],
+[
+"Ôn",
+"month"
+],
+[
+"Ôn",
+"how old"
+],
+[
+"Ôn",
+"name"
+],
+[
+"Ôn",
+"question"
+],
+[
+"Ôn",
+"mine"
+],
+[
+"Ôn",
+"yours"
+],
+[
+"Ôn",
+"complete"
+],
+[
+"Ôn",
+"kid"
+],
+[
+"Ôn",
+"enjoy"
+]
+],
+"cum": [
+"what's the date",
+"say the date",
+"when is",
+"thirty-one days",
+"the 3rd",
+"tomorrow is"
+],
+"cau": [
+"When is your birthday?",
+"Say the date, please: December 4th.",
+"How many days are there in June? Thirty days.",
+"Teacher: I've got a question. When is your birthday?",
+"Is this card yours? Yes, it's mine."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"多少"
+],
+[
+"Mới · lõi",
+"告诉"
+],
+[
+"Mới · lõi",
+"什么时候"
+],
+[
+"Mới · lõi",
+"几月几号"
+],
+[
+"Ôn",
+"昨天"
+],
+[
+"Ôn",
+"号"
+],
+[
+"Ôn",
+"名字"
+],
+[
+"Ôn",
+"岁"
+]
+],
+"cum": [
+"什么时候",
+"告诉我",
+"多少天",
+"三十一天",
+"今天几号"
+],
+"cau": [
+"你的生日是什么时候？",
+"你的生日是什么时候？",
+"告诉我今天几月几号。",
+"十二月有多少天？三十一天。",
+"六月有多少天？三十天。",
+"我有一个问题。你的生日是什么时候？",
+"这是你的吗？对，是我的。",
+"十二月有三十一天。"
+]
+}
+},
+{
+"ngay": 15,
+"unit": 2,
+"label": "Ngày 15. Unit 2 · Time & Date 2 · Sinh nhật (1): thiệp, quà, nến",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"card"
+],
+[
+"Mới · lõi",
+"present"
+],
+[
+"Mới · lõi",
+"candle"
+],
+[
+"Mới · lõi",
+"kite"
+],
+[
+"Mới · vòng ngoài",
+"robot"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"balloon"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"coconut"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"woman"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"add"
+],
+[
+"Ôn",
+"December"
+],
+[
+"Ôn",
+"June"
+],
+[
+"Ôn",
+"which"
+],
+[
+"Ôn",
+"calendar"
+],
+[
+"Ôn",
+"birthday"
+],
+[
+"Ôn",
+"cake"
+],
+[
+"Ôn",
+"handbag"
+],
+[
+"Ôn",
+"whose"
+]
+],
+"cum": [
+"make a card",
+"a birthday present",
+"six candles",
+"a kite for Leo",
+"a robot for Bông",
+"Happy birthday!",
+"which month"
+],
+"cau": [
+"Bông makes a card for Anna.",
+"There are six candles on the cake.",
+"My present is a kite.",
+"Which month is your birthday? It's June.",
+"Whose present is this? It's mine!",
+"Is the kite yours?",
+"There are ten balloons and a coconut cake.",
+"Let's add six candles to the cake!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"卡片"
+],
+[
+"Mới · lõi",
+"做"
+],
+[
+"Mới · lõi",
+"礼物"
+],
+[
+"Mới · vòng ngoài",
+"蜡烛"
+],
+[
+"Mới · vòng ngoài",
+"风筝"
+],
+[
+"Mới · vòng ngoài",
+"机器人"
+],
+[
+"Ôn",
+"十二月"
+],
+[
+"Ôn",
+"六月"
+],
+[
+"Ôn",
+"日历"
+],
+[
+"Ôn",
+"生日"
+],
+[
+"Ôn",
+"蛋糕"
+],
+[
+"Ôn",
+"快乐"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"气球"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"椰子"
+]
+],
+"cum": [
+"做卡片",
+"一张卡片",
+"生日礼物",
+"六根蜡烛",
+"一个风筝",
+"一个机器人",
+"生日快乐"
+],
+"cau": [
+"蛋糕上有六根蜡烛。",
+"Bông做卡片。",
+"蛋糕上有六根蜡烛。",
+"我的礼物是一个风筝。",
+"你的生日是几月？六月。",
+"这是谁的礼物？是我的！",
+"有十个气球和一个椰子蛋糕。",
+"我们在蛋糕上加六根蜡烛！"
+]
+}
+},
+{
+"ngay": 16,
+"unit": 2,
+"label": "Ngày 16. Unit 2 · Time & Date 2 · Sinh nhật (2): sinh nhật ở Trung Quốc, mì trường thọ",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"China"
+],
+[
+"Mới · lõi",
+"long"
+],
+[
+"Mới · lõi",
+"guitar"
+],
+[
+"Mới · lõi",
+"football"
+],
+[
+"Mới · vòng ngoài",
+"soccer"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"pear"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"lime"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"sweets"
+],
+[
+"Ôn",
+"Tuesday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"October"
+],
+[
+"Ôn",
+"o'clock"
+],
+[
+"Ôn",
+"noodles"
+],
+[
+"Ôn",
+"Miss"
+],
+[
+"Ôn",
+"end"
+]
+],
+"cum": [
+"long noodles",
+"in China",
+"play football",
+"a guitar present",
+"we eat",
+"at seven o'clock",
+"on Sunday"
+],
+"cau": [
+"In China, we eat long noodles on birthdays.",
+"Leo's present is a football.",
+"On Sunday, we play football at four o'clock.",
+"At the party, we eat pears and drink lime juice.",
+"Would you like some sweets?",
+"Yes, please!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"中国"
+],
+[
+"Mới · lõi",
+"长寿面"
+],
+[
+"Mới · lõi",
+"过生日"
+],
+[
+"Mới · lõi",
+"足球"
+],
+[
+"Mới · vòng ngoài",
+"吉他"
+],
+[
+"Ôn",
+"四点"
+],
+[
+"Ôn",
+"星期二"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"十月"
+],
+[
+"Ôn",
+"十二点"
+],
+[
+"Ôn",
+"面条"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"梨"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"青柠汁"
+]
+],
+"cum": [
+"在中国",
+"吃长寿面",
+"过生日的时候",
+"踢足球",
+"一把吉他",
+"星期天十二点"
+],
+"cau": [
+"在中国，过生日的时候我们吃长寿面。",
+"在中国，过生日的时候我们吃长寿面。",
+"长寿面很长。",
+"Leo的礼物是一个足球。",
+"星期天四点，我们踢足球。",
+"过生日的时候，我们吃梨，喝青柠汁。",
+"Anna有一把吉他。"
+]
+}
+},
+{
+"ngay": 17,
+"unit": 2,
+"label": "Ngày 17. Unit 2 · Time & Date 2 · Nhóm 3 nối Unit 1: ngày đầy đủ, quà và thể thao",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"skateboard"
+],
+[
+"Mới · lõi",
+"hockey"
+],
+[
+"Mới · lõi",
+"kick"
+],
+[
+"Mới · lõi",
+"hit"
+],
+[
+"Mới · vòng ngoài",
+"sport"
+],
+[
+"Mới · vòng ngoài",
+"fishing"
+],
+[
+"Ôn",
+"women"
+],
+[
+"Ôn",
+"Tuesday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"June"
+],
+[
+"Ôn",
+"December"
+],
+[
+"Ôn",
+"calendar"
+],
+[
+"Ôn",
+"which"
+],
+[
+"Ôn",
+"week"
+],
+[
+"Ôn",
+"coconut"
+],
+[
+"Ôn",
+"pear"
+],
+[
+"Ôn",
+"yours"
+],
+[
+"Ôn",
+"finger"
+],
+[
+"Ôn",
+"sweets"
+]
+],
+"cum": [
+"Tuesday, December 3rd",
+"June 8th",
+"kick a football",
+"hit the ball",
+"go fishing",
+"on Sunday",
+"which month"
+],
+"cau": [
+"What day and date is it today?",
+"Today is Tuesday, December 3rd.",
+"Tomorrow is Anna's birthday.",
+"Leo likes skateboarding. Hockey is my sport.",
+"Two women bring a coconut cake and some pears.",
+"Is this skateboard yours? No, it isn't. It's Leo's."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"踢"
+],
+[
+"Mới · vòng ngoài",
+"滑板"
+],
+[
+"Mới · vòng ngoài",
+"运动"
+],
+[
+"Ôn",
+"椰子"
+],
+[
+"Ôn",
+"星期二"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"六月"
+],
+[
+"Ôn",
+"十二月"
+],
+[
+"Ôn",
+"日历"
+],
+[
+"Ôn",
+"星期"
+],
+[
+"Ôn",
+"你的"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"曲棍球"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"钓鱼"
+]
+],
+"cum": [
+"星期几，几月几号",
+"星期二，十二月三号",
+"六月八号",
+"明天是",
+"踢足球",
+"玩滑板",
+"看日历"
+],
+"cau": [
+"今天星期二，十二月三号。",
+"今天星期几？几月几号？",
+"今天星期二，十二月三号。",
+"明天是Anna的生日。",
+"Leo喜欢玩滑板。我喜欢曲棍球。",
+"两个阿姨带来了一个椰子蛋糕和一些梨。",
+"这个滑板是你的吗？不是，是Leo的。",
+"Anna会踢足球。"
+]
+}
+},
+{
+"ngay": 18,
+"unit": 2,
+"label": "Ngày 18. Unit 2 · Time & Date 2 · Ôn không tranh vòng Từ vựng: ngày, hôm qua, ngày mai · Luyện đề Starters Nghe phần 1 · YCT2 Nghe phần 2",
+"en": {
+"tu": [
+[
+"Ôn",
+"1st"
+],
+[
+"Ôn",
+"2nd"
+],
+[
+"Ôn",
+"shoe"
+],
+[
+"Ôn",
+"sock"
+],
+[
+"Ôn",
+"yesterday"
+],
+[
+"Ôn",
+"today"
+],
+[
+"Ôn",
+"tomorrow"
+],
+[
+"Ôn",
+"3rd"
+],
+[
+"Ôn",
+"8th"
+],
+[
+"Ôn",
+"when"
+],
+[
+"Ôn",
+"say"
+]
+],
+"cum": [
+"what's the date",
+"the 3rd",
+"yesterday was",
+"tomorrow is",
+"say the date"
+],
+"cau": [
+"Yesterday was the 2nd.",
+"Tomorrow is the 4th.",
+"Yesterday was Monday. Today is Tuesday."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"袜子"
+],
+[
+"Ôn",
+"昨天"
+],
+[
+"Ôn",
+"今天"
+],
+[
+"Ôn",
+"明天"
+],
+[
+"Ôn",
+"日"
+],
+[
+"Ôn",
+"几号"
+],
+[
+"Ôn",
+"三号"
+],
+[
+"Ôn",
+"八号"
+],
+[
+"Ôn",
+"什么时候"
+],
+[
+"Ôn",
+"告诉"
+],
+[
+"Ôn",
+"鞋"
+]
+],
+"cum": [
+"今天几号",
+"昨天二号",
+"明天四号",
+"什么时候"
+],
+"cau": [
+"昨天星期一，今天星期二。",
+"昨天二号。",
+"明天四号。",
+"昨天星期一，今天星期二。",
+"今天十二月三号。",
+"昨天星期一。",
+"今天星期二。",
+"鞋和袜子在床下面。",
+"明天是Anna的生日。"
+]
+}
+},
+{
+"ngay": 19,
+"unit": 2,
+"label": "Ngày 19. Unit 2 · Time & Date 2 · Ôn vòng Câu + nghe: sinh nhật; truyện 1 · Luyện đề Starters Đọc – viết phần 4 · YCT口试 第一部分",
+"en": {
+"tu": [
+[
+"Ôn",
+"toy"
+],
+[
+"Ôn",
+"card"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"candle"
+],
+[
+"Ôn",
+"China"
+],
+[
+"Ôn",
+"long"
+],
+[
+"Ôn",
+"kite"
+],
+[
+"Ôn",
+"robot"
+],
+[
+"Ôn",
+"guitar"
+],
+[
+"Ôn",
+"birthday"
+],
+[
+"Ôn",
+"sweets"
+]
+],
+"cum": [
+"make a card",
+"long noodles",
+"in China",
+"a birthday present",
+"Happy birthday!"
+],
+"cau": [
+"In China, we eat long noodles.",
+"Happy birthday, Anna!",
+"What a long noodle!"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"卡片"
+],
+[
+"Ôn",
+"做"
+],
+[
+"Ôn",
+"礼物"
+],
+[
+"Ôn",
+"中国"
+],
+[
+"Ôn",
+"长寿面"
+],
+[
+"Ôn",
+"过生日"
+],
+[
+"Ôn",
+"生日"
+],
+[
+"Ôn",
+"快乐"
+]
+],
+"cum": [
+"做卡片",
+"吃长寿面",
+"生日快乐",
+"过生日的时候"
+],
+"cau": [
+"生日快乐，Anna！",
+"在中国，我们吃长寿面。",
+"生日快乐，Anna！",
+"Bông做了一张卡片。",
+"明天是Anna的生日。",
+"今天几号？",
+"我的生日是六月八号。",
+"生日快乐！",
+"在中国，我们吃长寿面。"
+]
+}
+},
+{
+"ngay": 20,
+"unit": 2,
+"label": "Ngày 20. Unit 2 · Time & Date 2 · Ôn vòng Phản xạ cả unit; truyện 2; Phiên dịch nhí · Luyện đề Starters Nghe phần 4 · YCT口试 第二部分",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"date"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"add"
+],
+[
+"Ôn",
+"yesterday"
+],
+[
+"Ôn",
+"when"
+],
+[
+"Ôn",
+"say"
+],
+[
+"Ôn",
+"card"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"candle"
+],
+[
+"Ôn",
+"China"
+],
+[
+"Ôn",
+"long"
+],
+[
+"Ôn",
+"football"
+],
+[
+"Ôn",
+"soccer"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Wednesday"
+]
+],
+"cum": [
+"tomorrow is Wednesday",
+"December 4th",
+"Anna's birthday is tomorrow",
+"long noodles"
+],
+"cau": [
+"Yesterday was Monday.",
+"Is your birthday in June?",
+"When is your birthday?"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"昨天"
+],
+[
+"Ôn",
+"礼物"
+],
+[
+"Ôn",
+"告诉"
+],
+[
+"Ôn",
+"什么时候"
+],
+[
+"Ôn",
+"做"
+],
+[
+"Ôn",
+"中国"
+],
+[
+"Ôn",
+"卡片"
+],
+[
+"Ôn",
+"日"
+],
+[
+"Ôn",
+"长寿面"
+],
+[
+"Ôn",
+"星期三"
+]
+],
+"cum": [
+"明天是星期三",
+"十二月四号",
+"Anna的生日是明天"
+],
+"cau": [
+"你的生日是六月吗？",
+"昨天是星期一。",
+"你的生日是六月吗？",
+"你的生日是几月几号？",
+"今天几号？",
+"今天三号。",
+"你的生日是几月几号？",
+"六月八号。",
+"昨天星期几？",
+"昨天星期一。",
+"明天星期几？",
+"明天星期三。",
+"你喜欢什么礼物？",
+"我喜欢足球。"
+]
+}
+},
+{
+"ngay": 21,
+"unit": 3,
+"label": "Ngày 21. Unit 3 · My day · Buổi sáng: dậy, rửa mặt, ăn sáng",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"get up"
+],
+[
+"Mới · lõi",
+"wake up"
+],
+[
+"Mới · lõi",
+"wash"
+],
+[
+"Mới · lõi",
+"face"
+],
+[
+"Mới · lõi",
+"breakfast"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"bean"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"pet"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"lizard"
+],
+[
+"Ôn",
+"bag"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"seven o'clock"
+],
+[
+"Ôn",
+"book"
+],
+[
+"Ôn",
+"new"
+],
+[
+"Ôn",
+"pear"
+],
+[
+"Ôn",
+"question"
+],
+[
+"Ôn",
+"date"
+]
+],
+"cum": [
+"get up at seven",
+"wake up, Leo",
+"wash my face",
+"eat breakfast",
+"in the morning",
+"at seven o'clock"
+],
+"cau": [
+"I get up at seven o'clock in the morning.",
+"I wash my face and eat breakfast.",
+"First, I wash my face. Then I eat breakfast.",
+"Wake up! It's seven o'clock.",
+"For breakfast, I eat beans and a pear.",
+"Leo's pet is a lizard. It wakes up at seven o'clock, too!",
+"Mom has got a question: What time do you get up?"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"起床"
+],
+[
+"Mới · lõi",
+"洗脸"
+],
+[
+"Mới · lõi",
+"早饭"
+],
+[
+"Mới · lõi",
+"早上"
+],
+[
+"Mới · lõi",
+"先"
+],
+[
+"Ôn",
+"书包"
+],
+[
+"Ôn",
+"七点"
+],
+[
+"Ôn",
+"梨"
+],
+[
+"Ôn",
+"宠物"
+],
+[
+"Ôn",
+"新"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"蜥蜴"
+]
+],
+"cum": [
+"七点起床",
+"吃早饭",
+"早上七点",
+"洗洗脸",
+"现在几点"
+],
+"cau": [
+"我早上七点起床。",
+"我早上七点起床。",
+"我洗脸，吃早饭。",
+"我先洗脸，再吃早饭。",
+"快起床！现在七点。",
+"Leo的宠物也七点起床！",
+"早饭，我吃一个梨。",
+"妈妈问：你几点起床？"
+]
+}
+},
+{
+"ngay": 22,
+"unit": 3,
+"label": "Ngày 22. Unit 3 · My day · Buổi trưa; đánh răng",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"lunch"
+],
+[
+"Mới · lõi",
+"brush"
+],
+[
+"Mới · vòng ngoài",
+"noon"
+],
+[
+"Mới · vòng ngoài",
+"tooth"
+],
+[
+"Mới · vòng ngoài",
+"teeth"
+],
+[
+"Mới · vòng ngoài",
+"cup"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"add"
+],
+[
+"Ôn",
+"pen"
+],
+[
+"Ôn",
+"ruler"
+],
+[
+"Ôn",
+"twelve o'clock"
+],
+[
+"Ôn",
+"breakfast"
+],
+[
+"Ôn",
+"face"
+],
+[
+"Ôn",
+"bean"
+],
+[
+"Ôn",
+"lime"
+]
+],
+"cum": [
+"eat lunch",
+"at noon",
+"brush my teeth",
+"a cup of milk",
+"tomato and watermelon",
+"wash my face"
+],
+"cau": [
+"I eat lunch at twelve o'clock.",
+"I brush my teeth in the morning.",
+"At noon, I eat tomato and watermelon.",
+"Mom adds tomatoes and beans to my lunch.",
+"At noon, I drink lime juice."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"午饭"
+],
+[
+"Mới · lõi",
+"刷牙"
+],
+[
+"Mới · vòng ngoài",
+"中午"
+],
+[
+"Mới · vòng ngoài",
+"杯"
+],
+[
+"Ôn",
+"十二点"
+],
+[
+"Ôn",
+"早饭"
+],
+[
+"Ôn",
+"洗脸"
+],
+[
+"Ôn",
+"果汁"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"青柠汁"
+]
+],
+"cum": [
+"吃午饭",
+"中午十二点",
+"早上刷牙",
+"一杯牛奶",
+"吃早饭"
+],
+"cau": [
+"我中午十二点吃午饭。",
+"我中午十二点吃午饭。",
+"我早上刷牙。",
+"中午我喝青柠汁。",
+"我早上刷牙。"
+]
+}
+},
+{
+"ngay": 23,
+"unit": 3,
+"label": "Ngày 23. Unit 3 · My day · Buổi tối: ăn tối, tắm, đi ngủ (nối Unit 2)",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"evening"
+],
+[
+"Mới · lõi",
+"dinner"
+],
+[
+"Mới · lõi",
+"sleep"
+],
+[
+"Mới · vòng ngoài",
+"bath"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"carrot"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"potato"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"tomato"
+],
+[
+"Ôn",
+"enjoy"
+],
+[
+"Ôn",
+"when"
+],
+[
+"Ôn",
+"yesterday"
+],
+[
+"Ôn",
+"say"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"nine o'clock"
+],
+[
+"Ôn",
+"story"
+],
+[
+"Ôn",
+"date"
+],
+[
+"Ôn",
+"bean"
+]
+],
+"cum": [
+"in the evening",
+"eat dinner at six",
+"have a bath",
+"go to sleep at nine",
+"when is",
+"say goodnight"
+],
+"cau": [
+"What time do you get up?",
+"I sleep at nine o'clock in the evening.",
+"When do you have a bath? In the evening.",
+"For dinner, we eat carrots, potatoes and tomatoes.",
+"I enjoy my dinner!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"晚上"
+],
+[
+"Mới · lõi",
+"吃晚饭"
+],
+[
+"Mới · lõi",
+"睡觉"
+],
+[
+"Mới · lõi",
+"洗澡"
+],
+[
+"Ôn",
+"什么时候"
+],
+[
+"Ôn",
+"昨天"
+],
+[
+"Ôn",
+"礼物"
+],
+[
+"Ôn",
+"九点"
+],
+[
+"Ôn",
+"故事"
+]
+],
+"cum": [
+"晚上九点",
+"六点吃晚饭",
+"去睡觉",
+"晚安",
+"什么时候"
+],
+"cau": [
+"我晚上九点睡觉。",
+"你几点起床？",
+"我晚上九点睡觉。",
+"你什么时候洗澡？"
+]
+}
+},
+{
+"ngay": 24,
+"unit": 3,
+"label": "Ngày 24. Unit 3 · My day · Đi học, làm bài tập, phòng của em (nối Unit 2)",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"school"
+],
+[
+"Mới · lõi",
+"take"
+],
+[
+"Mới · vòng ngoài",
+"homework"
+],
+[
+"Mới · vòng ngoài",
+"room"
+],
+[
+"Mới · vòng ngoài",
+"way"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"street"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"bookcase"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"alien"
+],
+[
+"Ôn",
+"pencil"
+],
+[
+"Ôn",
+"crayon"
+],
+[
+"Ôn",
+"card"
+],
+[
+"Ôn",
+"long"
+],
+[
+"Ôn",
+"kite"
+],
+[
+"Ôn",
+"robot"
+],
+[
+"Ôn",
+"poster"
+],
+[
+"Ôn",
+"pet"
+],
+[
+"Ôn",
+"complete"
+],
+[
+"Ôn",
+"carrot"
+],
+[
+"Ôn",
+"potato"
+],
+[
+"Ôn",
+"tomato"
+]
+],
+"cum": [
+"go to school",
+"do my homework",
+"in my room",
+"it takes twenty minutes",
+"on the way to school",
+"make a card"
+],
+"cau": [
+"Leo does his homework in his room.",
+"It takes twenty minutes to go to school.",
+"I go to school with my classmates.",
+"I do my homework with a pencil.",
+"On the way to school, I see a long kite.",
+"On the way to school, I walk along the street.",
+"In my room, there is a bookcase and a poster."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"上学"
+],
+[
+"Mới · vòng ngoài",
+"房间"
+],
+[
+"Mới · vòng ngoài",
+"同学"
+],
+[
+"Mới · vòng ngoài",
+"铅笔"
+],
+[
+"Mới · vòng ngoài",
+"作业"
+],
+[
+"Ôn",
+"做"
+],
+[
+"Ôn",
+"卡片"
+],
+[
+"Ôn",
+"分钟"
+],
+[
+"Ôn",
+"学校"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"街"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"书架"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"海报"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"蜥蜴"
+]
+],
+"cum": [
+"去上学",
+"做作业",
+"在房间",
+"二十分钟",
+"我的同学",
+"做卡片"
+],
+"cau": [
+"Leo在房间做作业。",
+"我八点去上学。",
+"Leo在房间做作业。",
+"去学校要二十分钟。",
+"我和同学一起去上学。",
+"我用铅笔做作业。",
+"去学校的时候，我走在街上。",
+"我的房间里有一个书架和一张海报。"
+]
+}
+},
+{
+"ngay": 25,
+"unit": 3,
+"label": "Ngày 25. Unit 3 · My day · Nhóm 3 nối Unit 1–2: ngày thường và cuối tuần",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"every day"
+],
+[
+"Mới · lõi",
+"Saturday morning"
+],
+[
+"Mới · lõi",
+"phone"
+],
+[
+"Mới · vòng ngoài",
+"tomorrow morning"
+],
+[
+"Mới · vòng ngoài",
+"tablet"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"sand"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"shell"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"sand"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"eight o'clock"
+],
+[
+"Ôn",
+"yesterday"
+],
+[
+"Ôn",
+"long"
+],
+[
+"Ôn",
+"tomato"
+]
+],
+"cum": [
+"on Saturday morning",
+"tomorrow morning",
+"every day",
+"no phone, no tablet",
+"listen to the radio",
+"on Sunday",
+"at eight o'clock"
+],
+"cau": [
+"On Saturday, I get up at eight o'clock.",
+"What time do you sleep?",
+"Tomorrow is Sunday.",
+"Every day, I say hello to my classmates.",
+"Every day, I speak Chinese with my classmates.",
+"On Saturday morning, Leo finds shells in the sand.",
+"Every day, I eat a tomato for lunch.",
+"Mom says: No talking at breakfast!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"每天"
+],
+[
+"Mới · lõi",
+"说话"
+],
+[
+"Mới · lõi",
+"星期六早上"
+],
+[
+"Mới · vòng ngoài",
+"汉语"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"明天"
+],
+[
+"Ôn",
+"八点"
+],
+[
+"Ôn",
+"昨天"
+],
+[
+"Ôn",
+"星期一"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"收音机"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"手机"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"西红柿"
+],
+[
+"Ôn nghe hiểu",
+"沙滩"
+],
+[
+"Ôn nghe hiểu",
+"贝壳"
+]
+],
+"cum": [
+"星期六早上",
+"明天早上",
+"每天",
+"说汉语",
+"不说话",
+"星期天"
+],
+"cau": [
+"星期六，我八点起床。",
+"星期六，我八点起床。",
+"你几点睡觉？",
+"明天星期天。",
+"我每天和同学说汉语。",
+"星期六早上，Leo在沙滩上找贝壳。",
+"每天中午，我吃一个西红柿。",
+"妈妈说：吃早饭的时候不说话！",
+"明天星期天。"
+]
+}
+},
+{
+"ngay": 26,
+"unit": 3,
+"label": "Ngày 26. Unit 3 · My day · Ôn không tranh vòng Từ vựng: việc buổi sáng, buổi trưa · Luyện đề Starters Nghe phần 3 · YCT2 Nghe phần 3",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"teeth"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"spell"
+],
+[
+"Ôn",
+"get up"
+],
+[
+"Ôn",
+"wake up"
+],
+[
+"Ôn",
+"wash"
+],
+[
+"Ôn",
+"face"
+],
+[
+"Ôn",
+"breakfast"
+],
+[
+"Ôn",
+"noon"
+],
+[
+"Ôn",
+"lunch"
+],
+[
+"Ôn",
+"brush"
+],
+[
+"Ôn",
+"cup"
+],
+[
+"Ôn",
+"song"
+],
+[
+"Ôn",
+"shell"
+]
+],
+"cum": [
+"get up at seven",
+"wash my face",
+"eat breakfast",
+"eat lunch",
+"brush my teeth"
+],
+"cau": [
+"I wash my face in the morning.",
+"I wash my face in the bathroom.",
+"I eat lunch at twelve o'clock.",
+"I get up and brush my teeth."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"一杯"
+],
+[
+"Ôn",
+"起床"
+],
+[
+"Ôn",
+"洗脸"
+],
+[
+"Ôn",
+"早饭"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"中午"
+],
+[
+"Ôn",
+"午饭"
+],
+[
+"Ôn",
+"刷牙"
+],
+[
+"Ôn",
+"唱歌"
+]
+],
+"cum": [
+"七点起床",
+"吃早饭",
+"吃午饭",
+"刷牙"
+],
+"cau": [
+"我起床，刷牙。",
+"我早上洗脸。",
+"我在浴室洗脸。",
+"我十二点吃午饭。",
+"我起床，洗脸。",
+"你几点起床？我早上七点起床。",
+"你刷牙了吗？刷了。",
+"你几点吃午饭？中午十二点。",
+"你洗脸了吗？洗了。",
+"你早饭吃什么？我吃面包。"
+]
+}
+},
+{
+"ngay": 27,
+"unit": 3,
+"label": "Ngày 27. Unit 3 · My day · Ôn vòng Câu + nghe: buổi tối; truyện 1 · Luyện đề Starters Đọc – viết phần 1 · YCT口试 第一部分",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"answer"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"dinner"
+],
+[
+"Ôn",
+"sleep"
+],
+[
+"Ôn",
+"bath"
+],
+[
+"Ôn",
+"school"
+],
+[
+"Ôn",
+"homework"
+],
+[
+"Ôn",
+"room"
+],
+[
+"Ôn",
+"take"
+],
+[
+"Ôn",
+"way"
+],
+[
+"Ôn",
+"teeth"
+]
+],
+"cum": [
+"in the evening",
+"eat dinner at six",
+"go to sleep at nine",
+"go to school",
+"do my homework"
+],
+"cau": [
+"I eat dinner at six o'clock in the evening.",
+"What time do you eat dinner?",
+"He goes to school at eight o'clock."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"吃晚饭"
+],
+[
+"Ôn",
+"睡觉"
+],
+[
+"Ôn",
+"上学"
+],
+[
+"Ôn",
+"房间"
+],
+[
+"Ôn",
+"洗澡"
+],
+[
+"Ôn",
+"作业"
+],
+[
+"Ôn",
+"一杯"
+]
+],
+"cum": [
+"六点吃晚饭",
+"九点睡觉",
+"去上学",
+"做作业"
+],
+"cau": [
+"他八点去上学。",
+"我晚上六点吃晚饭。",
+"你几点吃晚饭？",
+"他八点去上学。",
+"我早上七点起床。",
+"我先刷牙，再洗脸。",
+"我中午十二点吃午饭。",
+"我八点去上学。",
+"我晚上九点睡觉。"
+]
+}
+},
+{
+"ngay": 28,
+"unit": 3,
+"label": "Ngày 28. Unit 3 · My day · Ôn vòng Phản xạ cả unit; truyện 2; Phiên dịch nhí · Luyện đề Starters Đọc – viết phần 5",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"go to sleep"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"wall"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"rug"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"talk"
+],
+[
+"Ôn",
+"get up"
+],
+[
+"Ôn",
+"wake up"
+],
+[
+"Ôn",
+"wash"
+],
+[
+"Ôn",
+"face"
+],
+[
+"Ôn",
+"breakfast"
+],
+[
+"Ôn",
+"lunch"
+],
+[
+"Ôn",
+"dinner"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"sleep"
+],
+[
+"Ôn",
+"noon"
+],
+[
+"Ôn",
+"every day"
+],
+[
+"Ôn",
+"Chinese"
+]
+],
+"cum": [
+"get up at eight on Saturday morning",
+"wash my face tomorrow morning",
+"go to sleep at nine every evening"
+],
+"cau": [
+"On Sunday, I get up at nine o'clock.",
+"What time do you get up tomorrow?",
+"What time do you go to sleep?"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"去睡觉"
+],
+[
+"Ôn",
+"起床"
+],
+[
+"Ôn",
+"睡觉"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"中午"
+],
+[
+"Ôn",
+"每天"
+],
+[
+"Ôn",
+"上学"
+],
+[
+"Ôn",
+"午饭"
+],
+[
+"Ôn",
+"吃晚饭"
+],
+[
+"Ôn",
+"早饭"
+],
+[
+"Ôn",
+"洗脸"
+],
+[
+"Ôn",
+"汉语"
+],
+[
+"Ôn",
+"说话"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"墙"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"地毯"
+]
+],
+"cum": [
+"星期六早上八点起床",
+"明天早上洗脸",
+"每天晚上九点睡觉"
+],
+"cau": [
+"星期天，我九点起床。",
+"星期天，我九点起床。",
+"明天你几点起床？",
+"你几点吃早饭？"
+]
+}
+},
+{
+"ngay": 29,
+"unit": 4,
+"label": "Ngày 29. Unit 4 · Hobby · Bốn sở thích đầu: đọc, vẽ, hát, múa",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"hobby"
+],
+[
+"Mới · lõi",
+"read"
+],
+[
+"Mới · lõi",
+"sing"
+],
+[
+"Mới · lõi",
+"draw"
+],
+[
+"Mới · lõi",
+"drawing"
+],
+[
+"Mới · vòng ngoài",
+"dance"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"beautiful"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"funny"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"painting"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"donkey"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"fantastic"
+],
+[
+"Ôn",
+"like"
+],
+[
+"Ôn",
+"favourite"
+],
+[
+"Ôn",
+"happy"
+],
+[
+"Ôn",
+"alien"
+],
+[
+"Ôn",
+"find"
+],
+[
+"Ôn",
+"kid"
+],
+[
+"Ôn",
+"carrot"
+],
+[
+"Ôn",
+"go to sleep"
+]
+],
+"cum": [
+"like singing",
+"read books",
+"draw a picture",
+"my hobby",
+"reading, singing, dancing",
+"a beautiful picture"
+],
+"cau": [
+"What is your hobby?",
+"I like singing.",
+"My favourite hobby is drawing.",
+"I can draw a beautiful picture.",
+"Look at my painting! It's a donkey and an alien.",
+"Fantastic!",
+"Find Bông's painting!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"爱好"
+],
+[
+"Mới · lõi",
+"看书"
+],
+[
+"Mới · lõi",
+"唱歌"
+],
+[
+"Mới · lõi",
+"画"
+],
+[
+"Mới · vòng ngoài",
+"跳舞"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"驴"
+],
+[
+"Ôn",
+"好看"
+],
+[
+"Ôn",
+"喜欢"
+],
+[
+"Ôn",
+"开心"
+],
+[
+"Ôn",
+"好玩"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"外星人"
+]
+],
+"cum": [
+"喜欢唱歌",
+"画画",
+"我的爱好",
+"看书",
+"很开心"
+],
+"cau": [
+"我喜欢唱歌。",
+"你的爱好是什么？",
+"我喜欢唱歌。",
+"我的爱好是画画。",
+"我会画画。",
+"你看我的画！是一头驴和一个外星人。",
+"找一找Bông的画！"
+]
+}
+},
+{
+"ngay": 30,
+"unit": 4,
+"label": "Ngày 30. Unit 4 · Hobby · Bốn sở thích sau: nấu ăn, xem TV, nghe nhạc, chơi trò chơi",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"watch"
+],
+[
+"Mới · lõi",
+"TV"
+],
+[
+"Mới · lõi",
+"listen"
+],
+[
+"Mới · lõi",
+"music"
+],
+[
+"Mới · vòng ngoài",
+"cook"
+],
+[
+"Mới · vòng ngoài",
+"television"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"donkey"
+],
+[
+"Ôn",
+"angry"
+],
+[
+"Ôn",
+"dance"
+],
+[
+"Ôn",
+"sing"
+],
+[
+"Ôn",
+"great"
+],
+[
+"Ôn",
+"clothes"
+],
+[
+"Ôn",
+"add"
+],
+[
+"Ôn",
+"tomato"
+],
+[
+"Ôn",
+"bean"
+],
+[
+"Ôn",
+"carrot"
+],
+[
+"Ôn",
+"beautiful"
+],
+[
+"Ôn",
+"funny"
+]
+],
+"cum": [
+"watch TV",
+"listen to music",
+"play games",
+"a board game",
+"don't like",
+"cooking",
+"like singing"
+],
+"cau": [
+"Leo likes dancing.",
+"I don't like cooking.",
+"Anna likes listening to music.",
+"We play a board game.",
+"Mom likes cooking. She adds tomatoes and beans.",
+"On TV, Leo watches an alien and a donkey."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"电视"
+],
+[
+"Mới · lõi",
+"听"
+],
+[
+"Mới · lõi",
+"音乐"
+],
+[
+"Mới · lõi",
+"游戏"
+],
+[
+"Mới · vòng ngoài",
+"做饭"
+],
+[
+"Ôn",
+"生气"
+],
+[
+"Ôn",
+"太好了"
+],
+[
+"Ôn",
+"跳舞"
+],
+[
+"Ôn",
+"唱歌"
+],
+[
+"Ôn",
+"驴"
+]
+],
+"cum": [
+"看电视",
+"听音乐",
+"玩游戏",
+"不喜欢",
+"做饭",
+"喜欢跳舞"
+],
+"cau": [
+"Leo喜欢跳舞。",
+"Leo喜欢跳舞。",
+"我不喜欢做饭。",
+"爸爸喜欢看电视，Anna喜欢听音乐。",
+"妈妈喜欢做饭。"
+]
+}
+},
+{
+"ngay": 31,
+"unit": 4,
+"label": "Ngày 31. Unit 4 · Hobby · Ngày hội tài năng; sở thích buổi tối (nối Unit 3)",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"talent"
+],
+[
+"Mới · lõi",
+"with"
+],
+[
+"Mới · vòng ngoài",
+"comic"
+],
+[
+"Mới · vòng ngoài",
+"piano"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"painting"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"fantastic"
+],
+[
+"Ôn",
+"tooth"
+],
+[
+"Ôn",
+"teeth"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"dinner"
+],
+[
+"Ôn",
+"homework"
+],
+[
+"Ôn",
+"room"
+],
+[
+"Ôn",
+"sleep"
+],
+[
+"Ôn",
+"start"
+],
+[
+"Ôn",
+"woman"
+],
+[
+"Ôn",
+"go to sleep"
+]
+],
+"cum": [
+"Talent Day",
+"play the piano",
+"read comics",
+"with my friend",
+"in the evening",
+"after dinner",
+"in my room"
+],
+"cau": [
+"It's Talent Day!",
+"In the evening, Anna plays the piano with her mum.",
+"Leo reads comics in his room after dinner.",
+"Let's start Talent Day!",
+"Bông shows her painting. Fantastic!",
+"At Talent Day, a woman plays the piano with Anna."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"才艺"
+],
+[
+"Mới · lõi",
+"阅读"
+],
+[
+"Mới · vòng ngoài",
+"钢琴"
+],
+[
+"Mới · vòng ngoài",
+"漫画"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"吃晚饭"
+],
+[
+"Ôn",
+"房间"
+],
+[
+"Ôn",
+"睡觉"
+],
+[
+"Ôn",
+"刷牙"
+],
+[
+"Ôn",
+"作业"
+]
+],
+"cum": [
+"才艺日",
+"弹钢琴",
+"看漫画",
+"和朋友",
+"喜欢阅读",
+"吃晚饭"
+],
+"cau": [
+"晚上，Anna和妈妈弹钢琴。",
+"今天是才艺日！",
+"晚上，Anna和妈妈弹钢琴。",
+"Leo在房间看漫画。",
+"你们看，Bông的画！真棒！",
+"才艺日，一个阿姨和Anna一起弹钢琴。"
+]
+}
+},
+{
+"ngay": 32,
+"unit": 4,
+"label": "Ngày 32. Unit 4 · Hobby · Xe đạp, bóng, gọi điện (nối Unit 3)",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"ride"
+],
+[
+"Mới · lõi",
+"ball"
+],
+[
+"Mới · lõi",
+"catch"
+],
+[
+"Mới · lõi",
+"baseball cap"
+],
+[
+"Mới · vòng ngoài",
+"bike"
+],
+[
+"Mới · vòng ngoài",
+"bat"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"get up"
+],
+[
+"Ôn",
+"breakfast"
+],
+[
+"Ôn",
+"school"
+],
+[
+"Ôn",
+"kick"
+],
+[
+"Ôn",
+"hit"
+],
+[
+"Ôn",
+"hockey"
+],
+[
+"Ôn",
+"hit"
+],
+[
+"Ôn",
+"soccer"
+],
+[
+"Ôn",
+"beautiful"
+],
+[
+"Ôn",
+"funny"
+]
+],
+"cum": [
+"ride a bike",
+"catch the ball",
+"a baseball bat",
+"a baseball cap",
+"kick and catch",
+"in the morning",
+"on the way to school"
+],
+"cau": [
+"I can ride a bike.",
+"Can you catch the ball? Yes, I can.",
+"In the morning, Bông rides her bike to school.",
+"Leo hits the ball with a hockey stick.",
+"Can you play hockey?",
+"Anna plays soccer with her friends.",
+"On Saturday morning, Leo phones Bông: Let's ride our bikes!",
+"I think riding a bike is fun."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"骑自行车"
+],
+[
+"Mới · lõi",
+"打电话"
+],
+[
+"Mới · lõi",
+"觉得"
+],
+[
+"Mới · lõi",
+"接球"
+],
+[
+"Ôn",
+"好玩"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"起床"
+],
+[
+"Ôn",
+"早饭"
+],
+[
+"Ôn",
+"上学"
+],
+[
+"Ôn",
+"足球"
+],
+[
+"Ôn",
+"踢"
+],
+[
+"Ôn",
+"驴"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"球棒"
+],
+[
+"Ôn nghe hiểu",
+"曲棍球"
+]
+],
+"cum": [
+"骑自行车",
+"给朋友打电话",
+"我觉得",
+"很好玩",
+"接球",
+"早上八点"
+],
+"cau": [
+"我觉得骑自行车很好玩。",
+"我觉得骑自行车很好玩。",
+"星期六早上，Leo给Bông打电话。",
+"你会骑自行车吗？",
+"你会接球吗？会！",
+"早上，Bông骑自行车去上学。",
+"Leo打曲棍球。",
+"Anna和朋友踢足球。"
+]
+}
+},
+{
+"ngay": 33,
+"unit": 4,
+"label": "Ngày 33. Unit 4 · Hobby · Nhóm 3 nối Unit 1–2: thể thao, đồ chơi theo ngày trong tuần",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài",
+"badminton"
+],
+[
+"Mới · vòng ngoài",
+"basketball"
+],
+[
+"Mới · vòng ngoài",
+"baseball"
+],
+[
+"Mới · vòng ngoài",
+"camera"
+],
+[
+"Mới · vòng ngoài",
+"computer"
+],
+[
+"Ôn",
+"beautiful"
+],
+[
+"Ôn",
+"mine"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"friend"
+],
+[
+"Ôn",
+"football"
+],
+[
+"Ôn",
+"kite"
+],
+[
+"Ôn",
+"skateboard"
+],
+[
+"Ôn",
+"lizard"
+],
+[
+"Ôn",
+"balloon"
+],
+[
+"Ôn",
+"whose"
+],
+[
+"Ôn",
+"yours"
+]
+],
+"cum": [
+"play badminton",
+"play basketball",
+"play baseball",
+"take a photo with my camera",
+"play computer games",
+"on Sunday",
+"with my friend",
+"fly a kite"
+],
+"cau": [
+"On Sunday, I like drawing.",
+"In the evening, Leo likes watching TV.",
+"On Saturday, I play basketball with my friend.",
+"Anna takes a photo with her camera.",
+"On Sunday, Bông paints a lizard. Her painting is beautiful.",
+"I add a red balloon to my picture.",
+"On Saturday, I play hockey.",
+"Whose camera is this? It's mine.",
+"Is this ball yours?"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"照相"
+],
+[
+"Mới · vòng ngoài",
+"篮球"
+],
+[
+"Mới · vòng ngoài",
+"电脑"
+],
+[
+"Mới · vòng ngoài",
+"羽毛球"
+],
+[
+"Mới · vòng ngoài",
+"放风筝"
+],
+[
+"Ôn",
+"足球"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"朋友"
+],
+[
+"Ôn",
+"风筝"
+],
+[
+"Ôn",
+"气球"
+],
+[
+"Ôn",
+"滑板"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"照相机"
+]
+],
+"cum": [
+"打篮球",
+"打羽毛球",
+"玩电脑游戏",
+"照相",
+"放风筝",
+"星期天",
+"和朋友"
+],
+"cau": [
+"星期六，我和朋友打篮球。",
+"星期天，我喜欢画画。",
+"晚上，Leo喜欢看电视。",
+"星期六，我和朋友打篮球。",
+"Anna照相。",
+"星期天，Bông画画，她的画很漂亮。",
+"这是谁的照相机？是我的。",
+"这个球是你的吗？",
+"Anna照相。"
+]
+}
+},
+{
+"ngay": 34,
+"unit": 4,
+"label": "Ngày 34. Unit 4 · Hobby · Ôn không tranh vòng Từ vựng: bốn sở thích đầu · Luyện đề Starters Nghe phần 4 · YCT2 Nghe phần 4 · YCT口试 第一部分",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"doll"
+],
+[
+"Ôn",
+"hobby"
+],
+[
+"Ôn",
+"read"
+],
+[
+"Ôn",
+"sing"
+],
+[
+"Ôn",
+"dance"
+],
+[
+"Ôn",
+"draw"
+],
+[
+"Ôn",
+"drawing"
+],
+[
+"Ôn",
+"picture"
+],
+[
+"Ôn",
+"balloon"
+],
+[
+"Ôn",
+"colour"
+],
+[
+"Ôn",
+"orange"
+]
+],
+"cum": [
+"like singing",
+"read books",
+"draw a picture",
+"my hobby"
+],
+"cau": [
+"I like reading.",
+"Do you like drawing? Yes, I do.",
+"Do you like singing? No, I don't. I like dancing."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"蓝"
+],
+[
+"Ôn",
+"爱好"
+],
+[
+"Ôn",
+"看书"
+],
+[
+"Ôn",
+"唱歌"
+],
+[
+"Ôn",
+"跳舞"
+],
+[
+"Ôn",
+"画"
+],
+[
+"Ôn",
+"黄"
+],
+[
+"Ôn",
+"绿"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"娃娃"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"气球"
+]
+],
+"cum": [
+"喜欢唱歌",
+"画画",
+"我的爱好",
+"看书"
+],
+"cau": [
+"你喜欢唱歌吗？我不喜欢唱歌。",
+"我喜欢看书。",
+"你喜欢画画吗？",
+"你喜欢唱歌吗？我不喜欢唱歌，我喜欢跳舞。",
+"Leo喜欢跳舞。Leo喜欢什么？A唱歌B跳舞C看书",
+"Anna喜欢唱歌。Anna喜欢什么？A唱歌B跳舞C看书",
+"Xiaomei喜欢看书，不喜欢唱歌。Xiaomei不喜欢什么？A看书B画画C唱歌",
+"Bông觉得画画很好玩。Bông觉得什么好玩？A画画B做饭C看电视",
+"Bông喜欢画画。谁喜欢画画？",
+"我喜欢唱歌。",
+"你的爱好是什么？",
+"Leo喜欢跳舞。",
+"我喜欢看书。",
+"我不喜欢唱歌。"
+]
+}
+},
+{
+"ngay": 35,
+"unit": 4,
+"label": "Ngày 35. Unit 4 · Hobby · Ôn vòng Câu + nghe: bốn sở thích sau; truyện 1 · Luyện đề Starters Đọc – viết phần 2",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"board game"
+],
+[
+"Ôn",
+"cook"
+],
+[
+"Ôn",
+"watch"
+],
+[
+"Ôn",
+"TV"
+],
+[
+"Ôn",
+"listen"
+],
+[
+"Ôn",
+"music"
+],
+[
+"Ôn",
+"talent"
+],
+[
+"Ôn",
+"comic"
+],
+[
+"Ôn",
+"piano"
+],
+[
+"Ôn",
+"black"
+],
+[
+"Ôn",
+"white"
+],
+[
+"Ôn",
+"go to sleep"
+],
+[
+"Ôn",
+"doll"
+]
+],
+"cum": [
+"watch TV",
+"listen to music",
+"play games",
+"don't like",
+"Talent Day"
+],
+"cau": [
+"Anna likes listening to music.",
+"I don't like watching TV.",
+"Bông doesn't like singing. She likes drawing."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"做饭"
+],
+[
+"Ôn",
+"电视"
+],
+[
+"Ôn",
+"听"
+],
+[
+"Ôn",
+"音乐"
+],
+[
+"Ôn",
+"游戏"
+],
+[
+"Ôn",
+"才艺"
+],
+[
+"Ôn",
+"黑"
+],
+[
+"Ôn",
+"白"
+]
+],
+"cum": [
+"看电视",
+"听音乐",
+"玩游戏",
+"不喜欢",
+"才艺日"
+],
+"cau": [
+"Bông不喜欢唱歌，她喜欢画画。",
+"Anna喜欢听音乐。",
+"我不喜欢看电视。",
+"Bông不喜欢唱歌，她喜欢画画。"
+]
+}
+},
+{
+"ngay": 36,
+"unit": 4,
+"label": "Ngày 36. Unit 4 · Hobby · Ôn vòng Phản xạ cả unit; truyện 2; Phiên dịch nhí · Luyện đề Starters Nghe phần 1 · YCT口试 第二部分",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"think"
+],
+[
+"Ôn",
+"hobby"
+],
+[
+"Ôn",
+"read"
+],
+[
+"Ôn",
+"sing"
+],
+[
+"Ôn",
+"dance"
+],
+[
+"Ôn",
+"draw"
+],
+[
+"Ôn",
+"cook"
+],
+[
+"Ôn",
+"watch"
+],
+[
+"Ôn",
+"TV"
+],
+[
+"Ôn",
+"listen"
+],
+[
+"Ôn",
+"music"
+],
+[
+"Ôn",
+"bike"
+],
+[
+"Ôn",
+"ride"
+],
+[
+"Ôn",
+"piano"
+],
+[
+"Ôn",
+"comic"
+],
+[
+"Ôn",
+"picture"
+],
+[
+"Ôn",
+"talent"
+],
+[
+"Ôn",
+"with"
+],
+[
+"Ôn",
+"phone"
+],
+[
+"Ôn",
+"beautiful"
+],
+[
+"Ôn",
+"funny"
+],
+[
+"Ôn",
+"board game"
+]
+],
+"cum": [
+"draw with my friend on Sunday",
+"watch TV in the evening",
+"listen to music on Saturday"
+],
+"cau": [
+"On Saturday, Bông draws with her friend.",
+"Do you like singing or dancing?",
+"What is your hobby?"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"唱歌"
+],
+[
+"Ôn",
+"骑自行车"
+],
+[
+"Ôn",
+"电视"
+],
+[
+"Ôn",
+"画"
+],
+[
+"Ôn",
+"钢琴"
+],
+[
+"Ôn",
+"漫画"
+],
+[
+"Ôn",
+"跳舞"
+],
+[
+"Ôn",
+"听"
+],
+[
+"Ôn",
+"游戏"
+],
+[
+"Ôn",
+"做饭"
+],
+[
+"Ôn",
+"才艺"
+],
+[
+"Ôn",
+"看书"
+],
+[
+"Ôn",
+"阅读"
+],
+[
+"Ôn",
+"音乐"
+],
+[
+"Ôn",
+"打电话"
+],
+[
+"Ôn",
+"觉得"
+],
+[
+"Ôn",
+"驴"
+]
+],
+"cum": [
+"星期天和朋友画画",
+"晚上看电视",
+"星期六听音乐"
+],
+"cau": [
+"你喜欢唱歌还是跳舞？",
+"星期六，Bông和朋友画画。",
+"你喜欢唱歌还是跳舞？",
+"你的爱好是什么？",
+"你的爱好是什么？",
+"我喜欢画画。",
+"你喜欢唱歌吗？",
+"喜欢。",
+"你会骑自行车吗？",
+"会。",
+"星期天你做什么？",
+"我打篮球。",
+"你喜欢唱歌还是跳舞？",
+"我喜欢跳舞。"
+]
+}
+},
+{
+"ngay": 37,
+"unit": "",
+"label": "Ngày 37. Ôn chặng 1 (Unit 1–4) · Quét Unit 1: thứ, tháng, giờ · Mini đề Starters Nghe phần 1–2 (≤30 phút)",
+"en": {
+"tu": [
+[
+"Ôn",
+"Thursday"
+],
+[
+"Ôn",
+"March"
+],
+[
+"Ôn",
+"October"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Tuesday"
+],
+[
+"Ôn",
+"Wednesday"
+],
+[
+"Ôn",
+"Friday"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"week"
+],
+[
+"Ôn",
+"weekend"
+],
+[
+"Ôn",
+"pool"
+],
+[
+"Ôn",
+"January"
+],
+[
+"Ôn",
+"June"
+],
+[
+"Ôn",
+"December"
+],
+[
+"Ôn",
+"month"
+],
+[
+"Ôn",
+"calendar"
+],
+[
+"Ôn",
+"clock"
+],
+[
+"Ôn",
+"now"
+],
+[
+"Ôn",
+"o'clock"
+],
+[
+"Ôn",
+"at"
+],
+[
+"Ôn",
+"which"
+],
+[
+"Ôn",
+"shell"
+],
+[
+"Ôn",
+"sand"
+],
+[
+"Ôn",
+"lizard"
+],
+[
+"Ôn",
+"pear"
+],
+[
+"Ôn",
+"balloon"
+],
+[
+"Ôn",
+"think"
+]
+],
+"cum": [
+"on Monday",
+"at the weekend",
+"play by the pool",
+"in October",
+"which month",
+"look at the calendar",
+"at seven o'clock",
+"well done"
+],
+"cau": [
+"What day is it today? It's Monday.",
+"What month is it? It's October.",
+"What time is it? It's seven o'clock.",
+"It's not Sunday. It's Monday.",
+"Listen and draw lines. Leo is the boy with the clock.",
+"Anna is playing in the sand.",
+"Bông is finding shells.",
+"Xiaomei has got a pet lizard.",
+"Nhan is eating a pear.",
+"What's the name of Leo's lizard?",
+"Rex. R-E-X.",
+"What time does the pool open?",
+"At ten o'clock."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"星期四"
+],
+[
+"Ôn",
+"星期日"
+],
+[
+"Ôn",
+"一月"
+],
+[
+"Ôn",
+"十月"
+],
+[
+"Ôn",
+"三月"
+],
+[
+"Ôn",
+"星期一"
+],
+[
+"Ôn",
+"星期二"
+],
+[
+"Ôn",
+"星期三"
+],
+[
+"Ôn",
+"星期五"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"十二月"
+],
+[
+"Ôn",
+"六月"
+],
+[
+"Ôn",
+"周末"
+],
+[
+"Ôn",
+"日历"
+],
+[
+"Ôn",
+"钟"
+],
+[
+"Ôn",
+"现在"
+],
+[
+"Ôn",
+"七点"
+],
+[
+"Ôn",
+"十点"
+],
+[
+"Ôn",
+"多少"
+]
+],
+"cum": [
+"今天星期几",
+"现在是几月",
+"现在几点",
+"看日历",
+"不对"
+],
+"cau": [
+"今天星期几？今天星期一。",
+"今天星期几？今天星期一。",
+"现在是几月？现在十月。",
+"现在几点？现在七点。",
+"今天不是星期天，今天星期一。"
+]
+}
+},
+{
+"ngay": 38,
+"unit": "",
+"label": "Ngày 38. Ôn chặng 1 (Unit 1–4) · Quét Unit 2: ngày, sinh nhật · Mini đề Starters Đọc – viết phần 1–3 (≤30 phút)",
+"en": {
+"tu": [
+[
+"Ôn",
+"3rd"
+],
+[
+"Ôn",
+"candle"
+],
+[
+"Ôn",
+"kite"
+],
+[
+"Ôn",
+"robot"
+],
+[
+"Ôn",
+"football"
+],
+[
+"Ôn",
+"handbag"
+],
+[
+"Ôn",
+"coconut"
+],
+[
+"Ôn",
+"bean"
+],
+[
+"Ôn",
+"alien"
+],
+[
+"Ôn",
+"yesterday"
+],
+[
+"Ôn",
+"today"
+],
+[
+"Ôn",
+"tomorrow"
+],
+[
+"Ôn",
+"8th"
+],
+[
+"Ôn",
+"when"
+],
+[
+"Ôn",
+"say"
+],
+[
+"Ôn",
+"date"
+],
+[
+"Ôn",
+"card"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"China"
+],
+[
+"Ôn",
+"long"
+],
+[
+"Ôn",
+"guitar"
+],
+[
+"Ôn",
+"lime"
+],
+[
+"Ôn",
+"pear"
+],
+[
+"Ôn",
+"poster"
+],
+[
+"Ôn",
+"board game"
+]
+],
+"cum": [
+"what's the date",
+"the 3rd",
+"make a card",
+"a birthday present",
+"long noodles",
+"in China",
+"Happy birthday!"
+],
+"cau": [
+"What's the date today? It's the 3rd.",
+"When is your birthday? My birthday is June 8th.",
+"Today is Tuesday, December 3rd.",
+"In China, we eat long noodles on birthdays."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"昨天"
+],
+[
+"Ôn",
+"蜡烛"
+],
+[
+"Ôn",
+"风筝"
+],
+[
+"Ôn",
+"告诉"
+],
+[
+"Ôn",
+"什么时候"
+],
+[
+"Ôn",
+"长寿面"
+],
+[
+"Ôn",
+"今天"
+],
+[
+"Ôn",
+"明天"
+],
+[
+"Ôn",
+"日"
+],
+[
+"Ôn",
+"几号"
+],
+[
+"Ôn",
+"做"
+],
+[
+"Ôn",
+"中国"
+],
+[
+"Ôn",
+"卡片"
+],
+[
+"Ôn",
+"礼物"
+]
+],
+"cum": [
+"今天几号",
+"做卡片",
+"生日快乐",
+"过生日的时候",
+"吃长寿面"
+],
+"cau": [
+"我的生日是六月八号。",
+"今天几号？今天三号。",
+"你的生日是几月几号？我的生日是六月八号。",
+"今天星期二，十二月三号。",
+"在中国，过生日的时候我们吃长寿面。"
+]
+}
+},
+{
+"ngay": 39,
+"unit": "",
+"label": "Ngày 39. Ôn chặng 1 (Unit 1–4) · Quét Unit 3: một ngày của em · Mini đề Starters Nghe phần 3–4 (≤30 phút)",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"talk"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"talk"
+],
+[
+"Ôn",
+"wake up"
+],
+[
+"Ôn",
+"wash"
+],
+[
+"Ôn",
+"face"
+],
+[
+"Ôn",
+"noon"
+],
+[
+"Ôn",
+"brush"
+],
+[
+"Ôn",
+"bath"
+],
+[
+"Ôn",
+"room"
+],
+[
+"Ôn",
+"carrot"
+],
+[
+"Ôn",
+"tomato"
+],
+[
+"Ôn",
+"bookcase"
+],
+[
+"Ôn",
+"get up"
+],
+[
+"Ôn",
+"breakfast"
+],
+[
+"Ôn",
+"lunch"
+],
+[
+"Ôn",
+"teeth"
+],
+[
+"Ôn",
+"cup"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"dinner"
+],
+[
+"Ôn",
+"sleep"
+],
+[
+"Ôn",
+"go to sleep"
+],
+[
+"Ôn",
+"school"
+],
+[
+"Ôn",
+"homework"
+],
+[
+"Ôn",
+"take"
+],
+[
+"Ôn",
+"way"
+],
+[
+"Ôn",
+"potato"
+],
+[
+"Ôn",
+"street"
+],
+[
+"Ôn",
+"sand"
+],
+[
+"Ôn",
+"painting"
+],
+[
+"Ôn",
+"Chinese"
+],
+[
+"Ôn",
+"think"
+]
+],
+"cum": [
+"get up at seven",
+"wash my face",
+"eat breakfast",
+"eat lunch at twelve",
+"go to sleep at nine",
+"do my homework",
+"it takes twenty minutes"
+],
+"cau": [
+"I get up at seven o'clock in the morning.",
+"What time do you go to sleep?",
+"I sleep at nine o'clock in the evening.",
+"Leo does his homework in his room.",
+"I wash my face in the bathroom.",
+"Listen and colour. Find the lizard on the bookcase. Colour it green.",
+"Colour the tomato on the table red.",
+"Add a balloon next to the door. Colour it orange.",
+"Colour the donkey in the poster grey.",
+"Colour Leo's cup blue."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"洗脸"
+],
+[
+"Ôn",
+"房间"
+],
+[
+"Ôn",
+"刷牙"
+],
+[
+"Ôn",
+"洗澡"
+],
+[
+"Ôn",
+"作业"
+],
+[
+"Ôn",
+"起床"
+],
+[
+"Ôn",
+"早饭"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"中午"
+],
+[
+"Ôn",
+"午饭"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"吃晚饭"
+],
+[
+"Ôn",
+"睡觉"
+],
+[
+"Ôn",
+"上学"
+],
+[
+"Ôn",
+"汉语"
+],
+[
+"Ôn",
+"说话"
+]
+],
+"cum": [
+"早上七点起床",
+"吃早饭",
+"中午吃午饭",
+"晚上九点睡觉",
+"做作业",
+"要二十分钟"
+],
+"cau": [
+"你几点睡觉？",
+"我早上七点起床。",
+"你几点睡觉？",
+"我洗脸，吃早饭。",
+"Leo在房间做作业。",
+"我在浴室洗脸。"
+]
+}
+},
+{
+"ngay": 40,
+"unit": "",
+"label": "Ngày 40. Ôn chặng 1 (Unit 1–4) · Quét Unit 4: sở thích; ôn trộn Unit 1–4 · Mini đề Starters Đọc – viết phần 4–5 (≤30 phút)",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"donkey"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"fantastic"
+],
+[
+"Ôn",
+"listen"
+],
+[
+"Ôn",
+"talent"
+],
+[
+"Ôn",
+"board game"
+],
+[
+"Ôn",
+"painting"
+],
+[
+"Ôn",
+"soccer"
+],
+[
+"Ôn",
+"balloon"
+],
+[
+"Ôn",
+"hit"
+],
+[
+"Ôn",
+"phone"
+],
+[
+"Ôn",
+"hobby"
+],
+[
+"Ôn",
+"read"
+],
+[
+"Ôn",
+"sing"
+],
+[
+"Ôn",
+"dance"
+],
+[
+"Ôn",
+"draw"
+],
+[
+"Ôn",
+"drawing"
+],
+[
+"Ôn",
+"picture"
+],
+[
+"Ôn",
+"cook"
+],
+[
+"Ôn",
+"watch"
+],
+[
+"Ôn",
+"TV"
+],
+[
+"Ôn",
+"music"
+],
+[
+"Ôn",
+"comic"
+],
+[
+"Ôn",
+"piano"
+],
+[
+"Ôn",
+"bike"
+],
+[
+"Ôn",
+"ride"
+],
+[
+"Ôn",
+"catch"
+],
+[
+"Ôn",
+"start"
+],
+[
+"Ôn",
+"think"
+],
+[
+"Ôn",
+"talk"
+]
+],
+"cum": [
+"like singing",
+"watch TV in the evening",
+"listen to music on Saturday",
+"ride a bike",
+"Talent Day",
+"with my friend",
+"I think it's fun"
+],
+"cau": [
+"What is your hobby? I like drawing.",
+"Leo likes dancing.",
+"I don't like cooking.",
+"On Sunday, at ten o'clock, I play a board game with my friend.",
+"painting",
+"piano",
+"soccer",
+"balloons"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"才艺"
+],
+[
+"Ôn",
+"钢琴"
+],
+[
+"Ôn",
+"打电话"
+],
+[
+"Ôn",
+"爱好"
+],
+[
+"Ôn",
+"看书"
+],
+[
+"Ôn",
+"阅读"
+],
+[
+"Ôn",
+"唱歌"
+],
+[
+"Ôn",
+"跳舞"
+],
+[
+"Ôn",
+"画"
+],
+[
+"Ôn",
+"做饭"
+],
+[
+"Ôn",
+"电视"
+],
+[
+"Ôn",
+"听"
+],
+[
+"Ôn",
+"音乐"
+],
+[
+"Ôn",
+"游戏"
+],
+[
+"Ôn",
+"骑自行车"
+],
+[
+"Ôn",
+"漫画"
+],
+[
+"Ôn",
+"觉得"
+]
+],
+"cum": [
+"你的爱好是什么",
+"喜欢唱歌",
+"看电视",
+"听音乐",
+"玩游戏",
+"才艺日",
+"和朋友",
+"我觉得很好玩"
+],
+"cau": [
+"你的爱好是什么？我喜欢画画。",
+"你的爱好是什么？我喜欢画画。",
+"Leo喜欢跳舞。",
+"我不喜欢做饭。",
+"星期天十点，我和朋友玩游戏。",
+"我不喜欢做饭。"
+]
+}
+},
+{
+"ngay": 41,
+"unit": 5,
+"label": "Ngày 41. Unit 5 · Nơi chốn 1: nhà, trường, công viên, sở thú, cửa hàng",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"home"
+],
+[
+"Mới · lõi",
+"park"
+],
+[
+"Mới · lõi",
+"zoo"
+],
+[
+"Mới · lõi",
+"shop"
+],
+[
+"Mới · vòng ngoài",
+"place"
+],
+[
+"Mới · vòng ngoài",
+"store"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"mirror"
+],
+[
+"Ôn",
+"homework"
+],
+[
+"Ôn",
+"way"
+],
+[
+"Ôn",
+"bathroom"
+],
+[
+"Ôn",
+"school"
+],
+[
+"Ôn",
+"all"
+],
+[
+"Ôn",
+"kick"
+],
+[
+"Ôn",
+"donkey"
+],
+[
+"Ôn",
+"fantastic"
+]
+],
+"cum": [
+"go home",
+"go to school",
+"go to the park",
+"go to the zoo",
+"a shop",
+"a store"
+],
+"cau": [
+"Where are you going?",
+"I go to the park.",
+"I go home.",
+"Let's go to the zoo!",
+"This place is a shop. In the US, it is a store.",
+"There is a big mirror in the bathroom.",
+"I go to the park to kick a ball."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"家"
+],
+[
+"Mới · lõi",
+"公园"
+],
+[
+"Mới · lõi",
+"动物园"
+],
+[
+"Mới · vòng ngoài",
+"地方"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"镜子"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"踢球"
+],
+[
+"Ôn",
+"学校"
+],
+[
+"Ôn",
+"商店"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"卫生间"
+]
+],
+"cum": [
+"回家",
+"去学校",
+"去公园",
+"去动物园"
+],
+"cau": [
+"我去公园。",
+"你去哪儿？",
+"我去公园。",
+"我回家。"
+]
+}
+},
+{
+"ngay": 42,
+"unit": 5,
+"label": "Ngày 42. Unit 5 · Nơi chốn 2: nhà hàng, rạp chiếu phim, thư viện, bệnh viện",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"restaurant"
+],
+[
+"Mới · lõi",
+"library"
+],
+[
+"Mới · vòng ngoài",
+"cinema"
+],
+[
+"Mới · vòng ngoài",
+"hospital"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"understand"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"paper"
+],
+[
+"Ôn",
+"shop"
+],
+[
+"Ôn",
+"store"
+],
+[
+"Ôn",
+"park"
+],
+[
+"Ôn",
+"write"
+],
+[
+"Ôn",
+"board game"
+],
+[
+"Ôn",
+"mirror"
+]
+],
+"cum": [
+"go to the restaurant",
+"go to the cinema",
+"go to the library",
+"a hospital on my street",
+"a bookshop on my street"
+],
+"cau": [
+"Where is the library? It's on my street.",
+"There is a cinema on my street.",
+"I go to the library.",
+"Is it a hospital? No, it's a restaurant.",
+"I go to the bookshop to buy paper and pencils.",
+"This is the school door."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"饭店"
+],
+[
+"Mới · lõi",
+"图书馆"
+],
+[
+"Mới · lõi",
+"门"
+],
+[
+"Mới · vòng ngoài",
+"电影院"
+],
+[
+"Mới · vòng ngoài",
+"街"
+],
+[
+"Ôn",
+"铅笔"
+],
+[
+"Ôn",
+"学校"
+],
+[
+"Ôn",
+"商店"
+],
+[
+"Ôn",
+"镜子"
+],
+[
+"Ôn",
+"踢球"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"医院"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"书店"
+]
+],
+"cum": [
+"去饭店",
+"去电影院",
+"去图书馆",
+"去商店",
+"学校的门",
+"我家这条街上"
+],
+"cau": [
+"我家这条街上有电影院。",
+"图书馆在哪儿？",
+"我去图书馆。",
+"这是医院吗？不是，这是饭店。",
+"这是学校的门。",
+"我去图书馆。"
+]
+}
+},
+{
+"ngay": 43,
+"unit": 5,
+"label": "Ngày 43. Unit 5 · Đi để làm gì 1: học, chơi, mua đồ",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"study"
+],
+[
+"Mới · lõi",
+"English"
+],
+[
+"Mới · lõi",
+"play"
+],
+[
+"Mới · lõi",
+"buy"
+],
+[
+"Mới · vòng ngoài",
+"thing"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"bookshop"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"alphabet"
+],
+[
+"Ôn (nối Unit 4)",
+"comic"
+],
+[
+"Ôn (nối Unit 4)",
+"computer"
+],
+[
+"Ôn (nối Unit 4)",
+"read"
+],
+[
+"Ôn (nối Unit 4)",
+"draw"
+],
+[
+"Ôn (nối Unit 4)",
+"music"
+],
+[
+"Ôn (nối Unit 4)",
+"paper"
+],
+[
+"Ôn",
+"donkey"
+],
+[
+"Ôn",
+"fantastic"
+],
+[
+"Ôn",
+"understand"
+]
+],
+"cum": [
+"buy things",
+"study English",
+"play with friends",
+"read comics at the library",
+"play in the playground"
+],
+"cau": [
+"I go to the shop to buy things.",
+"I go to the library to study English.",
+"Leo goes to school to study Chinese.",
+"I go to the park to play with my friends.",
+"I go to the library to read comics.",
+"I go to the bookshop to buy paper and an alphabet book.",
+"I go to the park to kick a ball with my friends.",
+"Here is your paper.",
+"Thanks!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"学习"
+],
+[
+"Mới · lõi",
+"玩"
+],
+[
+"Mới · lõi",
+"买"
+],
+[
+"Mới · vòng ngoài",
+"东西"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"英语"
+],
+[
+"Ôn (nối Unit 4)",
+"音乐"
+],
+[
+"Ôn (nối Unit 4)",
+"看书"
+],
+[
+"Ôn (nối Unit 4)",
+"画"
+],
+[
+"Ôn (nối Unit 4)",
+"电脑"
+],
+[
+"Ôn",
+"漫画"
+],
+[
+"Ôn",
+"踢球"
+],
+[
+"Ôn",
+"汉语"
+],
+[
+"Ôn",
+"谢谢"
+],
+[
+"Nghe làm quen",
+"书店"
+],
+[
+"Nghe làm quen",
+"纸"
+]
+],
+"cum": [
+"买东西",
+"学习英语",
+"和朋友玩",
+"去图书馆看书"
+],
+"cau": [
+"我去商店买东西。",
+"我去商店买东西。",
+"我去图书馆学习英语。",
+"Leo去学校学习汉语。",
+"我去公园和朋友玩。",
+"我去图书馆看书。",
+"我去图书馆看漫画。",
+"我去公园和朋友踢球。"
+]
+}
+},
+{
+"ngay": 44,
+"unit": 5,
+"label": "Ngày 44. Unit 5 · Đi để làm gì 2: ăn, xem, đi dạo; trước – sau · Luyện đề Starters Đọc – viết phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"eat"
+],
+[
+"Mới · lõi",
+"see"
+],
+[
+"Mới · lõi",
+"walk"
+],
+[
+"Mới · lõi",
+"then"
+],
+[
+"Mới · vòng ngoài",
+"first"
+],
+[
+"Mới · vòng ngoài",
+"also"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"steamed bun"
+],
+[
+"Ôn (nối Unit 4)",
+"TV"
+],
+[
+"Ôn (nối Unit 4)",
+"ride"
+],
+[
+"Ôn (nối Unit 4)",
+"bike"
+],
+[
+"Ôn (nối Unit 4)",
+"watch"
+],
+[
+"Ôn (nối Unit 4)",
+"sing"
+],
+[
+"Ôn (nối Unit 4)",
+"dance"
+],
+[
+"Ôn",
+"funny"
+],
+[
+"Ôn",
+"mirror"
+],
+[
+"Ôn",
+"alphabet"
+]
+],
+"cum": [
+"eat dinner",
+"see animals",
+"take a walk",
+"ride my bike in the park",
+"first … then …"
+],
+"cau": [
+"I go to the zoo to see animals.",
+"First, I go to the shop. Then, I go to the park.",
+"I go to the park to ride my bike. I also take a walk.",
+"First, we eat dinner. Then, we watch TV.",
+"I go to the park to talk and play with my friends.",
+"Where do you go on Sunday?",
+"Pardon?",
+"Where do you go on Sunday?",
+"I go to the zoo."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"散步"
+],
+[
+"Mới · lõi",
+"然后"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"包子"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"骑"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"自行车"
+],
+[
+"Ôn (nối Unit 4)",
+"电视"
+],
+[
+"Ôn (nối Unit 4)",
+"唱歌"
+],
+[
+"Ôn (nối Unit 4)",
+"跳舞"
+],
+[
+"Ôn",
+"先"
+],
+[
+"Ôn",
+"吃"
+],
+[
+"Ôn",
+"看"
+],
+[
+"Ôn",
+"驴"
+],
+[
+"Ôn",
+"镜子"
+],
+[
+"Ôn",
+"踢球"
+],
+[
+"Ôn",
+"英语"
+],
+[
+"Ôn",
+"也"
+],
+[
+"Ôn",
+"说话"
+]
+],
+"cum": [
+"吃晚饭",
+"看动物",
+"去公园散步",
+"先……然后………………"
+],
+"cau": [
+"我先去商店，然后去公园。",
+"我去动物园看动物。",
+"我先去商店，然后去公园。",
+"我们先吃晚饭，然后看电视。",
+"我们去饭店吃包子。",
+"我去公园和朋友说话、玩。"
+]
+}
+},
+{
+"ngay": 45,
+"unit": 5,
+"label": "Ngày 45. Unit 5 · Thời gian + nơi chốn + việc làm (nhóm 3, nối Unit 1, 3) · Luyện đề YCT2 Đọc phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"afternoon"
+],
+[
+"Mới · vòng ngoài",
+"busy"
+],
+[
+"Mới · vòng ngoài",
+"dark"
+],
+[
+"Mới · vòng ngoài",
+"part"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"week"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"family"
+],
+[
+"Ôn",
+"people"
+],
+[
+"Ôn",
+"understand"
+]
+],
+"cum": [
+"on Monday morning",
+"on Saturday evening",
+"on Sunday afternoon",
+"every day",
+"before it's dark",
+"a busy part of town",
+"play in the sand"
+],
+"cau": [
+"On Monday morning, I go to school to study.",
+"On Saturday evening, my family goes to the restaurant to eat dinner.",
+"On Sunday afternoon, I go to the park to play with my friends.",
+"Every evening, I go home before it's dark.",
+"This part of town is busy.",
+"My shoes are dirty. I go home before it's dark.",
+"Look at the clock: 2:05 – two oh five. 0 is zero.",
+"Leo doesn't go alone. He goes with his friends."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"下午"
+],
+[
+"Mới · lõi",
+"家人"
+],
+[
+"Mới · lõi",
+"人"
+],
+[
+"Mới · lõi",
+"零"
+],
+[
+"Mới · vòng ngoài",
+"上午"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"星期"
+],
+[
+"Ôn",
+"包子"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"天黑以前"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"脏"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"沙子"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"贝壳"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"都"
+]
+],
+"cum": [
+"星期一早上",
+"星期六晚上",
+"星期天下午",
+"一个人",
+"两点零五分"
+],
+"cau": [
+"星期天下午，我去公园。",
+"星期一早上，我去学校学习。",
+"星期六晚上，我的家人去饭店吃晚饭。",
+"星期天下午，我去公园和朋友玩。",
+"Leo不是一个人去，他和朋友去。"
+]
+}
+},
+{
+"ngay": 46,
+"unit": 5,
+"label": "Ngày 46. Unit 5 · Ôn không tranh, vòng Từ vựng + truyện 1 My week · Luyện đề YCT2 Nghe phần 1",
+"en": {
+"tu": [
+[
+"Ôn (không tranh)",
+"place"
+],
+[
+"Ôn (không tranh)",
+"home"
+],
+[
+"Ôn (không tranh)",
+"park"
+],
+[
+"Ôn (không tranh)",
+"zoo"
+],
+[
+"Ôn (không tranh)",
+"shop"
+],
+[
+"Ôn (không tranh)",
+"store"
+],
+[
+"Ôn (không tranh)",
+"restaurant"
+],
+[
+"Ôn (không tranh)",
+"cinema"
+],
+[
+"Ôn (không tranh)",
+"library"
+],
+[
+"Ôn (không tranh)",
+"hospital"
+],
+[
+"Ôn (không tranh)",
+"study"
+],
+[
+"Ôn (không tranh)",
+"English"
+],
+[
+"Ôn (không tranh)",
+"buy"
+],
+[
+"Ôn (không tranh)",
+"thing"
+],
+[
+"Ôn (không tranh)",
+"walk"
+],
+[
+"Ôn (không tranh)",
+"first"
+],
+[
+"Ôn (không tranh)",
+"then"
+],
+[
+"Ôn (không tranh)",
+"also"
+],
+[
+"Ôn (không tranh)",
+"afternoon"
+],
+[
+"Ôn (không tranh)",
+"busy"
+],
+[
+"Ôn (không tranh)",
+"dark"
+],
+[
+"Ôn (không tranh)",
+"part"
+],
+[
+"Ôn",
+"alphabet"
+]
+],
+"cum": [
+"go home",
+"go to school",
+"go to the zoo",
+"buy things",
+"eat dinner",
+"see animals",
+"play with friends",
+"take a walk"
+],
+"cau": [
+"Where are you going?",
+"I go to the shop to buy things.",
+"Every evening, I go home to eat dinner.",
+"First, I go to the zoo. Then, I go home.",
+"I go to the bookshop to buy paper."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"地方"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"家"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"学校"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"商店"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"公园"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"饭店"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"动物园"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"电影院"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"图书馆"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"学习"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"买"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"东西"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"散步"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"然后"
+],
+[
+"Ôn (không tranh, ẩn pinyin, chữ Hán có loa)",
+"下午"
+],
+[
+"Ôn",
+"先"
+],
+[
+"Ôn",
+"英语"
+],
+[
+"Nghe làm quen",
+"书店"
+],
+[
+"Nghe làm quen",
+"纸"
+],
+[
+"Nghe làm quen",
+"天黑以前"
+]
+],
+"cum": [
+"回家",
+"去学校",
+"去动物园",
+"买东西",
+"吃晚饭",
+"看动物",
+"和朋友玩"
+],
+"cau": [
+"我回家吃晚饭。",
+"你去哪儿？",
+"我去商店买东西。",
+"我去公园玩。",
+"我回家吃晚饭。",
+"每天晚上，我回家吃晚饭。",
+"我先去动物园，然后回家。"
+]
+}
+},
+{
+"ngay": 47,
+"unit": 5,
+"label": "Ngày 47. Unit 5 · Truyện 2 My busy week + chuyển ngữ (NL5, NL7, PS-2) · Luyện đề Starters Đọc – viết phần 4",
+"en": {
+"tu": [
+[
+"Ôn",
+"zoo"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"family"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"afternoon"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"busy"
+],
+[
+"Ôn",
+"then"
+],
+[
+"Ôn",
+"first"
+],
+[
+"Ôn",
+"donkey"
+],
+[
+"Ôn",
+"fantastic"
+]
+],
+"cum": [
+"go to school on Monday morning",
+"eat dinner on Saturday evening",
+"play with friends on Sunday afternoon",
+"go to the zoo to see animals"
+],
+"cau": [
+"On Saturday morning, I go to the zoo to see animals.",
+"On Saturday evening, my family goes to the restaurant to eat dinner.",
+"Every day is a good day!",
+"Where does Leo go on Monday afternoon? He goes to the shop."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"动物园"
+],
+[
+"Ôn",
+"饭店"
+],
+[
+"Ôn",
+"家人"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"上午"
+],
+[
+"Ôn",
+"下午"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"然后"
+],
+[
+"Ôn",
+"包子"
+],
+[
+"Nghe làm quen",
+"书店"
+],
+[
+"Nghe làm quen",
+"纸"
+],
+[
+"Nghe làm quen",
+"都"
+]
+],
+"cum": [
+"星期一早上去学校",
+"星期六晚上吃晚饭",
+"星期天下午和朋友玩",
+"去动物园看动物"
+],
+"cau": [
+"每天都是好日子！",
+"星期六早上，我去动物园看动物。",
+"星期六晚上，我的家人去饭店吃晚饭。",
+"每天都是好日子！",
+"星期一上午Leo去学校，下午去商店。",
+"星期一下午，Leo去哪儿？他去商店。",
+"我去书店买纸。"
+]
+}
+},
+{
+"ngay": 48,
+"unit": 5,
+"label": "Ngày 48. Unit 5 · Phiên dịch nhí + ôn unit (NL6, PS-3) · Luyện nói YCT口试 phần 1",
+"en": {
+"tu": [
+[
+"Ôn",
+"place"
+],
+[
+"Ôn",
+"cinema"
+],
+[
+"Ôn",
+"library"
+],
+[
+"Ôn",
+"hospital"
+],
+[
+"Ôn",
+"English"
+],
+[
+"Ôn",
+"part"
+],
+[
+"Ôn",
+"thing"
+],
+[
+"Ôn",
+"also"
+],
+[
+"Ôn",
+"dark"
+],
+[
+"Ôn",
+"walk"
+],
+[
+"Ôn",
+"store"
+],
+[
+"Ôn",
+"shop"
+],
+[
+"Ôn",
+"buy"
+],
+[
+"Ôn",
+"study"
+],
+[
+"Ôn",
+"mirror"
+]
+],
+"cum": [
+"go to the cinema",
+"go to the library to study English",
+"a busy part of town",
+"before it's dark",
+"play in the sand",
+"take a walk"
+],
+"cau": [
+"Who goes to the zoo? Anna goes to the zoo.",
+"Anna doesn't go to the park.",
+"I also go to the cinema on Saturday afternoon."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"地方"
+],
+[
+"Ôn",
+"电影院"
+],
+[
+"Ôn",
+"图书馆"
+],
+[
+"Ôn",
+"东西"
+],
+[
+"Ôn",
+"散步"
+],
+[
+"Ôn",
+"人"
+],
+[
+"Ôn",
+"学习"
+],
+[
+"Ôn",
+"买"
+],
+[
+"Ôn",
+"镜子"
+],
+[
+"Ôn",
+"踢球"
+]
+],
+"cum": [
+"去电影院",
+"去图书馆学习",
+"在沙子里玩",
+"去公园散步",
+"买东西",
+"人很多",
+"天黑以前"
+],
+"cau": [
+"Anna不去公园。",
+"Leo去电影院。",
+"谁去动物园？Anna去动物园。",
+"Anna不去公园。",
+"星期六下午，我也去电影院。"
+]
+}
+},
+{
+"ngay": 49,
+"unit": 6,
+"label": "Ngày 49. Unit 6 · Nghề nghiệp 1: học sinh, bác sĩ, đầu bếp, nha sĩ, lái xe",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"job"
+],
+[
+"Mới · lõi",
+"student"
+],
+[
+"Mới · lõi",
+"doctor"
+],
+[
+"Mới · lõi",
+"chef"
+],
+[
+"Mới · lõi",
+"dentist"
+],
+[
+"Mới · vòng ngoài",
+"driver"
+],
+[
+"Ôn",
+"mirror"
+],
+[
+"Ôn",
+"teacher"
+],
+[
+"Ôn",
+"clock"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"alphabet"
+],
+[
+"Ôn",
+"understand"
+]
+],
+"cum": [
+"is a teacher",
+"is a doctor",
+"is a chef",
+"is a driver",
+"a student at school"
+],
+"cau": [
+"What does he do?",
+"He is a teacher.",
+"She is a dentist.",
+"I am a student.",
+"What's your job? I am a chef.",
+"The dentist looks at my teeth with a small mirror.",
+"The teacher says the alphabet with the students.",
+"The teacher says, \"Look at the example. Choose the correct answer.\""
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"工作"
+],
+[
+"Mới · lõi",
+"学生"
+],
+[
+"Mới · lõi",
+"医生"
+],
+[
+"Mới · lõi",
+"厨师"
+],
+[
+"Mới · lõi",
+"牙医"
+],
+[
+"Mới · vòng ngoài",
+"司机"
+],
+[
+"Ôn",
+"老师"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"镜子"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"字母"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"职业日"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"例子"
+]
+],
+"cum": [
+"是老师",
+"是医生",
+"是厨师",
+"是司机",
+"做什么工作"
+],
+"cau": [
+"她是牙医。",
+"他做什么工作？",
+"他是老师。",
+"她是牙医。",
+"我是学生。",
+"你做什么工作？我是厨师。",
+"牙医用小镜子看我的牙。"
+]
+}
+},
+{
+"ngay": 50,
+"unit": 6,
+"label": "Ngày 50. Unit 6 · Nghề nghiệp 2: y tá, nông dân, lính cứu hỏa, nhân viên · Luyện đề Starters Đọc – viết phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"nurse"
+],
+[
+"Mới · lõi",
+"farmer"
+],
+[
+"Mới · lõi",
+"employee"
+],
+[
+"Mới · vòng ngoài",
+"firefighter"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"goat"
+],
+[
+"Ôn",
+"Tuesday"
+],
+[
+"Ôn",
+"week"
+],
+[
+"Ôn",
+"calendar"
+],
+[
+"Ôn",
+"which"
+],
+[
+"Ôn",
+"tablet"
+],
+[
+"Ôn",
+"paper"
+]
+],
+"cum": [
+"is a nurse",
+"is a farmer",
+"is a firefighter",
+"is an employee"
+],
+"cau": [
+"She is an employee.",
+"He is a firefighter.",
+"Is she a nurse? No, she is a doctor.",
+"Is he a farmer? Yes, he is.",
+"Write your name on the paper."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"员工"
+],
+[
+"Mới · lõi",
+"护士"
+],
+[
+"Mới · vòng ngoài",
+"农民"
+],
+[
+"Mới · vòng ngoài",
+"消防员"
+],
+[
+"Ôn",
+"星期二"
+],
+[
+"Ôn",
+"照片"
+],
+[
+"Ôn",
+"英语"
+]
+],
+"cum": [
+"是员工",
+"是护士",
+"是农民",
+"是消防员"
+],
+"cau": [
+"她是护士吗？",
+"她是员工。",
+"他是消防员吗？",
+"她是护士吗？不是，她是医生。",
+"你喜欢什么工作？"
+]
+}
+},
+{
+"ngay": 51,
+"unit": 6,
+"label": "Ngày 51. Unit 6 · Nơi làm việc (nhóm 2, nối Unit 5): làm ở trường, bệnh viện, nhà hàng, cửa hàng · Luyện đề YCT2 Đọc phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"work"
+],
+[
+"Mới · lõi",
+"don't worry"
+],
+[
+"Ôn (nối Unit 5)",
+"hospital"
+],
+[
+"Ôn (nối Unit 5)",
+"school"
+],
+[
+"Ôn (nối Unit 5)",
+"restaurant"
+],
+[
+"Ôn (nối Unit 5)",
+"shop"
+],
+[
+"Ôn (nối Unit 5)",
+"library"
+],
+[
+"Ôn (nối Unit 5)",
+"cinema"
+]
+],
+"cum": [
+"work at a school",
+"work at a hospital",
+"work at a restaurant",
+"work at a shop",
+"start work at eight o'clock"
+],
+"cau": [
+"He works at a school.",
+"She is an employee. She works at a shop.",
+"The doctor works at a hospital.",
+"Don't worry! The nurse is here.",
+"The doctor talks to Bông. \"Don't worry!\"",
+"Sorry!",
+"It's OK. Don't worry!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"医院"
+],
+[
+"Mới · lõi",
+"别担心"
+],
+[
+"Mới · lõi",
+"没关系"
+],
+[
+"Ôn (nối Unit 5)",
+"电影院"
+],
+[
+"Ôn (nối Unit 5)",
+"学校"
+],
+[
+"Ôn (nối Unit 5)",
+"饭店"
+],
+[
+"Ôn (nối Unit 5)",
+"商店"
+],
+[
+"Ôn (nối Unit 5)",
+"图书馆"
+]
+],
+"cum": [
+"在学校工作",
+"在医院工作",
+"在饭店工作",
+"在商店工作"
+],
+"cau": [
+"他在学校工作。",
+"他在学校工作。",
+"她是员工，她在商店工作。",
+"医生在医院工作。",
+"对不起！——没关系！别担心！"
+]
+}
+},
+{
+"ngay": 52,
+"unit": 6,
+"label": "Ngày 52. Unit 6 · Yêu nghề: oh dear, love; ai làm ở đâu",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"oh dear"
+],
+[
+"Mới · lõi",
+"love"
+],
+[
+"Ôn (nối Unit 5)",
+"busy"
+],
+[
+"Ôn (nối Unit 5)",
+"afternoon"
+],
+[
+"Ôn (nối Unit 5)",
+"then"
+],
+[
+"Ôn (nối Unit 5)",
+"first"
+],
+[
+"Ôn (nối Unit 5)",
+"buy"
+],
+[
+"Ôn (nối Unit 5)",
+"thing"
+]
+],
+"cum": [
+"love my job",
+"oh dear!",
+"whose photo?",
+"live in this town",
+"find the hospital"
+],
+"cau": [
+"Oh dear! The restaurant is busy!",
+"I love my job!",
+"Whose photo is this? It's Anna's photo.",
+"Xiaomei is from China. She speaks Chinese. This is her dad. He is a chef.",
+"Don't be silly! You are a dentist, not a chef!",
+"The firefighter is taller than the chef.",
+"We all love our jobs!",
+"I think the doctor is great."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"比"
+],
+[
+"Mới · lõi",
+"比厨师高"
+],
+[
+"Mới · lõi",
+"大家"
+],
+[
+"Mới · lõi",
+"都"
+],
+[
+"Ôn (nối Unit 5)",
+"下午"
+],
+[
+"Ôn (nối Unit 5)",
+"然后"
+],
+[
+"Ôn (nối Unit 5)",
+"买"
+],
+[
+"Ôn (nối Unit 5)",
+"人"
+],
+[
+"Ôn",
+"觉得"
+],
+[
+"Ôn",
+"爱"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"傻"
+]
+],
+"cum": [
+"爱我的工作",
+"大家都爱工作",
+"比厨师高",
+"谁的照片"
+],
+"cau": [
+"我爱我的工作！",
+"我爱我的工作！",
+"我觉得医生很好。",
+"我爱我的工作！",
+"这是Anna的照片。",
+"Xiaomei是中国人。她说汉语。她爸爸是厨师。"
+]
+}
+},
+{
+"ngay": 53,
+"unit": 6,
+"label": "Ngày 53. Unit 6 · Nghề của người thân (nhóm 3, nối Little Seed Unit 3 và Unit 5) · Luyện đề YCT2 Nghe phần 3",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"dad"
+],
+[
+"Mới · lõi",
+"mom"
+],
+[
+"Mới · lõi",
+"older"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"radio"
+],
+[
+"Ôn",
+"mother"
+],
+[
+"Ôn",
+"aunt"
+],
+[
+"Ôn",
+"father"
+],
+[
+"Ôn",
+"brother"
+],
+[
+"Ôn",
+"sister"
+],
+[
+"Ôn",
+"family"
+],
+[
+"Ôn",
+"grandma"
+],
+[
+"Ôn",
+"uncle"
+],
+[
+"Ôn",
+"fishing"
+]
+],
+"cum": [
+"my dad",
+"my mom",
+"my older sister",
+"my older brother",
+"what job"
+],
+"cau": [
+"What does your mom do?",
+"My mom is a doctor.",
+"My dad is a chef. He works at a restaurant.",
+"Her dad is a farmer. His mom is a nurse.",
+"My grandpa is a farmer. On Sunday, he goes fishing.",
+"My dad is a driver. He listens to the radio in his bus."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi (cụm)",
+"我爸爸"
+],
+[
+"Mới · lõi (cụm)",
+"我妈妈"
+],
+[
+"Mới · vòng ngoài (cụm)",
+"我姐姐"
+],
+[
+"Mới · vòng ngoài (cụm)",
+"我哥哥"
+],
+[
+"Ôn",
+"爸爸"
+],
+[
+"Ôn",
+"妈妈"
+],
+[
+"Ôn",
+"哥哥"
+],
+[
+"Ôn",
+"姐姐"
+],
+[
+"Ôn",
+"家人"
+],
+[
+"Ôn",
+"照片"
+],
+[
+"Ôn",
+"爱"
+],
+[
+"Ôn",
+"阿姨"
+],
+[
+"Ôn",
+"爷爷"
+],
+[
+"Ôn",
+"奶奶"
+],
+[
+"Ôn",
+"叔叔"
+],
+[
+"Ôn",
+"农民"
+],
+[
+"Ôn",
+"司机"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"钓鱼"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"收音机"
+]
+],
+"cum": [
+"我爸爸",
+"我妈妈",
+"我姐姐",
+"做什么工作",
+"你妈妈的工作"
+],
+"cau": [
+"我妈妈是医生。",
+"你妈妈做什么工作？",
+"我妈妈是医生。",
+"我爸爸是厨师，他在饭店工作。",
+"我姐姐是学生，她在学校学习。",
+"我爷爷是农民。星期天，他去钓鱼。",
+"我爸爸是司机，他在车上听收音机。"
+]
+}
+},
+{
+"ngay": 54,
+"unit": 6,
+"label": "Ngày 54. Unit 6 · Ôn không tranh, vòng Từ vựng + truyện 1 My family · Luyện đề Starters Đọc – viết phần 4",
+"en": {
+"tu": [
+[
+"Ôn (không tranh)",
+"job"
+],
+[
+"Ôn (không tranh)",
+"student"
+],
+[
+"Ôn (không tranh)",
+"doctor"
+],
+[
+"Ôn (không tranh)",
+"chef"
+],
+[
+"Ôn (không tranh)",
+"dentist"
+],
+[
+"Ôn (không tranh)",
+"driver"
+],
+[
+"Ôn (không tranh)",
+"nurse"
+],
+[
+"Ôn (không tranh)",
+"farmer"
+],
+[
+"Ôn (không tranh)",
+"firefighter"
+],
+[
+"Ôn (không tranh)",
+"employee"
+],
+[
+"Ôn (không tranh)",
+"work"
+],
+[
+"Ôn (không tranh)",
+"dad"
+],
+[
+"Ôn (không tranh)",
+"mom"
+],
+[
+"Ôn (không tranh)",
+"love"
+],
+[
+"Ôn",
+"radio"
+]
+],
+"cum": [
+"is a teacher",
+"is a doctor",
+"is a chef",
+"is a driver",
+"work at a hospital",
+"work at a school"
+],
+"cau": [
+"What does he do? He is a dentist.",
+"The doctor works at a hospital.",
+"Where does the chef work? He works at a restaurant.",
+"She is an employee."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn (không tranh, ẩn pinyin)",
+"工作"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"学生"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"医生"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"厨师"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"牙医"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"司机"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"员工"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"护士"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"医院"
+]
+],
+"cum": [
+"是老师",
+"是医生",
+"是厨师",
+"是司机",
+"在医院工作",
+"在学校工作"
+],
+"cau": [
+"医生在医院工作。",
+"他做什么工作？他是牙医。",
+"医生在医院工作。",
+"厨师在哪儿工作？他在饭店工作。",
+"他是学生。"
+]
+}
+},
+{
+"ngay": 55,
+"unit": 6,
+"label": "Ngày 55. Unit 6 · Truyện 2 Our family + chuyển ngữ (NL5, NL7, PS-2) · Luyện nói YCT口试 phần 2",
+"en": {
+"tu": [
+[
+"Ôn",
+"older sister"
+],
+[
+"Ôn",
+"dad"
+],
+[
+"Ôn",
+"mom"
+],
+[
+"Ôn",
+"doctor"
+],
+[
+"Ôn",
+"teacher"
+],
+[
+"Ôn",
+"chef"
+],
+[
+"Ôn",
+"student"
+],
+[
+"Ôn",
+"hospital"
+],
+[
+"Ôn",
+"school"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"love"
+],
+[
+"Ôn",
+"donkey"
+],
+[
+"Ôn",
+"fantastic"
+]
+],
+"cum": [
+"my dad is a doctor",
+"my mom works at a school",
+"my older sister is a chef",
+"go to the hospital to work"
+],
+"cau": [
+"On Monday morning, my dad goes to the hospital to work.",
+"My older sister is a chef. She works at a restaurant.",
+"On Saturday evening, we go to the restaurant to eat dinner.",
+"Where does Anna's dad work? He works at a hospital."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"爸爸"
+],
+[
+"Ôn",
+"妈妈"
+],
+[
+"Ôn",
+"姐姐"
+],
+[
+"Ôn",
+"医生"
+],
+[
+"Ôn",
+"老师"
+],
+[
+"Ôn",
+"厨师"
+],
+[
+"Ôn",
+"学生"
+],
+[
+"Ôn",
+"医院"
+],
+[
+"Ôn",
+"学校"
+],
+[
+"Ôn",
+"饭店"
+],
+[
+"Ôn",
+"爱"
+]
+],
+"cum": [
+"我爸爸是医生",
+"我妈妈在学校工作",
+"我姐姐是厨师",
+"去医院工作"
+],
+"cau": [
+"Anna的爸爸在哪儿工作？",
+"星期一早上，我爸爸去医院工作。",
+"我姐姐是厨师，她在饭店工作。",
+"我爱我家！",
+"Anna的爸爸在哪儿工作？他在医院工作。"
+]
+}
+},
+{
+"ngay": 56,
+"unit": 6,
+"label": "Ngày 56. Unit 6 · Phiên dịch nhí + ôn unit (NL6, PS-3) · Luyện đề YCT2 Đọc phần 4",
+"en": {
+"tu": [
+[
+"Ôn",
+"job"
+],
+[
+"Ôn",
+"nurse"
+],
+[
+"Ôn",
+"farmer"
+],
+[
+"Ôn",
+"firefighter"
+],
+[
+"Ôn",
+"employee"
+],
+[
+"Ôn",
+"dentist"
+],
+[
+"Ôn",
+"driver"
+],
+[
+"Ôn",
+"work"
+],
+[
+"Ôn",
+"don't worry"
+],
+[
+"Ôn",
+"oh dear"
+],
+[
+"Ôn",
+"love"
+],
+[
+"Ôn",
+"radio"
+]
+],
+"cum": [
+"is a firefighter",
+"is an employee",
+"work at a shop",
+"love my job",
+"whose photo"
+],
+"cau": [
+"Leo's dad doesn't work at a hospital.",
+"What does Anna's dad do? He is a doctor.",
+"Oh dear!",
+"Don't worry!"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"工作"
+],
+[
+"Ôn",
+"员工"
+],
+[
+"Ôn",
+"护士"
+],
+[
+"Ôn",
+"农民"
+],
+[
+"Ôn",
+"消防员"
+],
+[
+"Ôn",
+"牙医"
+],
+[
+"Ôn",
+"司机"
+],
+[
+"Ôn",
+"别担心"
+]
+],
+"cum": [
+"是消防员",
+"是员工",
+"在商店工作",
+"爱我的工作",
+"谁的照片"
+],
+"cau": [
+"Xiaomei的爸爸是司机。",
+"Leo的妈妈是护士。",
+"Leo的爸爸不在医院工作。",
+"Bông的爸爸是司机。"
+]
+}
+},
+{
+"ngay": 57,
+"unit": 7,
+"label": "Ngày 57. Unit 7 · Phương tiện 1: ô tô, xe buýt, xe đạp, xe máy, tàu hỏa, máy bay",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"car"
+],
+[
+"Mới · lõi",
+"bus"
+],
+[
+"Mới · lõi",
+"train"
+],
+[
+"Mới · lõi",
+"plane"
+],
+[
+"Mới · vòng ngoài",
+"bicycle"
+],
+[
+"Mới · vòng ngoài",
+"motorbike"
+],
+[
+"Ôn",
+"Friday"
+],
+[
+"Ôn",
+"now"
+],
+[
+"Ôn",
+"o'clock"
+],
+[
+"Ôn",
+"bike"
+],
+[
+"Ôn",
+"yellow"
+],
+[
+"Ôn",
+"skateboard"
+],
+[
+"Ôn",
+"understand"
+]
+],
+"cum": [
+"take a bus",
+"ride a bike",
+"drive a car",
+"take a plane"
+],
+"cau": [
+"How do you go to school?",
+"I take a bus to school.",
+"I ride my bicycle. I ride my bike.",
+"Look! A yellow bus!",
+"Look! A boy on a skateboard!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"汽车"
+],
+[
+"Mới · lõi",
+"公共汽车"
+],
+[
+"Mới · lõi",
+"火车"
+],
+[
+"Mới · lõi",
+"飞机"
+],
+[
+"Mới · vòng ngoài",
+"自行车"
+],
+[
+"Mới · vòng ngoài",
+"摩托车"
+],
+[
+"Ôn",
+"星期五"
+],
+[
+"Ôn",
+"现在"
+],
+[
+"Ôn",
+"点"
+],
+[
+"Ôn",
+"黄色"
+],
+[
+"Ôn",
+"滑板"
+],
+[
+"Ôn",
+"骑"
+]
+],
+"cum": [
+"坐公共汽车",
+"骑自行车",
+"开车",
+"坐飞机"
+],
+"cau": [
+"看！黄色的公共汽车！",
+"你怎么去上学？",
+"我坐公共汽车去上学。",
+"这是火车，那是飞机。",
+"看！黄色的公共汽车！",
+"我骑自行车。"
+]
+}
+},
+{
+"ngay": 58,
+"unit": 7,
+"label": "Ngày 58. Unit 7 · Phương tiện 2: taxi, trực thăng, tàu thủy, xe tải · Luyện đề YCT2 Nghe phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"taxi"
+],
+[
+"Mới · lõi",
+"ship"
+],
+[
+"Mới · vòng ngoài",
+"helicopter"
+],
+[
+"Mới · vòng ngoài",
+"lorry"
+],
+[
+"Mới · vòng ngoài",
+"truck"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"dirty"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"scary"
+],
+[
+"Ôn",
+"month"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"weekend"
+],
+[
+"Ôn",
+"December"
+],
+[
+"Ôn",
+"boat"
+]
+],
+"cum": [
+"take a taxi",
+"a big ship",
+"a red lorry",
+"a helicopter at the hospital"
+],
+"cau": [
+"This is a lorry. In the US, it is a truck.",
+"I take a taxi to the hospital.",
+"Is it a ship or a boat? It's a big ship.",
+"Which is big, the lorry or the car?",
+"The lorry is very dirty!",
+"Is the helicopter scary? No, it isn't. It's fun!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"船"
+],
+[
+"Mới · vòng ngoài",
+"出租车"
+],
+[
+"Mới · vòng ngoài",
+"直升机"
+],
+[
+"Mới · vòng ngoài",
+"卡车"
+],
+[
+"Ôn",
+"周末"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"月"
+],
+[
+"Ôn",
+"英语"
+],
+[
+"Ôn",
+"怕"
+],
+[
+"Ôn",
+"好玩"
+],
+[
+"Nghe làm quen",
+"脏"
+]
+],
+"cum": [
+"坐出租车",
+"大船",
+"红色的卡车",
+"看直升机"
+],
+"cau": [
+"这是卡车。",
+"我坐出租车去医院。",
+"我坐出租车去医院。",
+"卡车很脏！"
+]
+}
+},
+{
+"ngay": 59,
+"unit": 7,
+"label": "Ngày 59. Unit 7 · Cách đi 1 (nhóm 2, nối Unit 6): ngồi, lái, by bike · Luyện đề Starters Đọc – viết phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"sit"
+],
+[
+"Mới · lõi",
+"drive"
+],
+[
+"Mới · lõi",
+"by"
+],
+[
+"Ôn (nối Unit 6)",
+"driver"
+],
+[
+"Ôn (nối Unit 6)",
+"doctor"
+],
+[
+"Ôn (nối Unit 6)",
+"work"
+],
+[
+"Ôn (nối Unit 6)",
+"dad"
+],
+[
+"Ôn (nối Unit 6)",
+"mom"
+],
+[
+"Ôn (nối Unit 6)",
+"job"
+],
+[
+"Ôn (nối Unit 6)",
+"baseball cap"
+],
+[
+"Ôn (nối Unit 6)",
+"camera"
+],
+[
+"Ôn (nối Unit 6)",
+"radio"
+],
+[
+"Ôn",
+"dirty"
+],
+[
+"Ôn",
+"scary"
+]
+],
+"cum": [
+"sit on the bus",
+"drive a car",
+"go to school by bike",
+"go to work by car",
+"ride a motorbike"
+],
+"cau": [
+"I go to school by bike.",
+"I drive to work.",
+"My dad is a driver. He drives a bus.",
+"Sit on the bus with us!",
+"I catch the bus at eight o'clock.",
+"My dad drives the bus and listens to the radio."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"坐"
+],
+[
+"Mới · lõi",
+"开"
+],
+[
+"Ôn (nối Unit 6)",
+"骑"
+],
+[
+"Ôn (nối Unit 6)",
+"司机"
+],
+[
+"Ôn (nối Unit 6)",
+"工作"
+],
+[
+"Ôn (nối Unit 6)",
+"医生"
+],
+[
+"Ôn (nối Unit 6)",
+"爸爸"
+],
+[
+"Nghe làm quen",
+"收音机"
+]
+],
+"cum": [
+"坐公共汽车",
+"骑摩托车",
+"开车",
+"骑自行车去上学"
+],
+"cau": [
+"我骑自行车去上学。",
+"我骑自行车去上学。",
+"我爸爸是司机，他开公共汽车。",
+"妈妈骑摩托车。",
+"我坐火车。",
+"爸爸开公共汽车，听收音机。"
+]
+}
+},
+{
+"ngay": 60,
+"unit": 7,
+"label": "Ngày 60. Unit 7 · Cách đi 2: đi bộ, đi học, đi làm; chuyến đi dễ",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"easy"
+],
+[
+"Mới · lõi",
+"round"
+],
+[
+"Mới · lõi",
+"yours"
+],
+[
+"Ôn (nối Unit 6)",
+"nurse"
+],
+[
+"Ôn (nối Unit 6)",
+"chef"
+],
+[
+"Ôn (nối Unit 6)",
+"firefighter"
+],
+[
+"Ôn (nối Unit 6)",
+"employee"
+],
+[
+"Ôn (nối Unit 6)",
+"hospital"
+],
+[
+"Ôn (nối Unit 6)",
+"love"
+],
+[
+"Ôn",
+"walk"
+]
+],
+"cum": [
+"walk to the park",
+"go to work",
+"the wheels go round and round",
+"an easy trip",
+"talk on the bus"
+],
+"cau": [
+"I walk to the park.",
+"Riding a bike is easy!",
+"The wheels go round and round.",
+"Is this bike yours? Yes, it is.",
+"I ride my skateboard to the park. It's easy!",
+"My grandpa goes fishing. He goes by bike."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"走路"
+],
+[
+"Mới · lõi",
+"走"
+],
+[
+"Mới · lõi",
+"上班"
+],
+[
+"Ôn",
+"上学"
+],
+[
+"Ôn (nối Unit 6)",
+"消防员"
+],
+[
+"Ôn (nối Unit 6)",
+"护士"
+],
+[
+"Ôn (nối Unit 6)",
+"厨师"
+],
+[
+"Ôn (nối Unit 6)",
+"医院"
+],
+[
+"Ôn",
+"你的"
+],
+[
+"Ôn",
+"滑板"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"容易"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"轮子"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"转"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"钓鱼"
+]
+],
+"cum": [
+"走路去公园",
+"去上班",
+"去上学",
+"开车去上班"
+],
+"cau": [
+"我走路去公园。",
+"我走路去公园。",
+"妈妈是护士，她坐公共汽车去上班。",
+"骑自行车很容易！",
+"我滑滑板去公园，很容易！",
+"我爷爷骑自行车去钓鱼。"
+]
+}
+},
+{
+"ngay": 61,
+"unit": 7,
+"label": "Ngày 61. Unit 7 · Ai đi, đi đâu (nhóm 3, nối Unit 5 và Unit 6): Bắc Kinh, Thượng Hải · Luyện đề YCT2 Đọc phần 3",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"Beijing"
+],
+[
+"Mới · lõi",
+"Shanghai"
+],
+[
+"Mới · lõi",
+"boy"
+],
+[
+"Mới · vòng ngoài",
+"trip"
+],
+[
+"Ôn",
+"tomorrow"
+],
+[
+"Ôn",
+"how"
+],
+[
+"Ôn",
+"driver"
+],
+[
+"Ôn",
+"park"
+],
+[
+"Ôn",
+"shop"
+],
+[
+"Ôn",
+"dirty"
+]
+],
+"cum": [
+"take a train to Beijing",
+"take a plane to Shanghai",
+"how to go",
+"a trip to Beijing"
+],
+"cau": [
+"How does he go to work?",
+"He takes a bus to work.",
+"I take a train to Beijing.",
+"The boy on the bike is Leo.",
+"Come on a trip with us!",
+"Xiaomei takes her camera on the trip.",
+"The boy with the baseball cap is Leo.",
+"How does he go to work?",
+"Pardon?",
+"How does he go to work?",
+"He takes a bus.",
+"Thank you!",
+"You're welcome!",
+"I take a bus. And you?"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"北京"
+],
+[
+"Mới · lõi",
+"上海"
+],
+[
+"Mới · lõi",
+"怎么"
+],
+[
+"Mới · lõi",
+"不客气"
+],
+[
+"Mới · lõi",
+"呢"
+],
+[
+"Ôn",
+"司机"
+],
+[
+"Ôn",
+"公园"
+],
+[
+"Ôn",
+"商店"
+],
+[
+"Ôn",
+"帽子"
+],
+[
+"Nghe làm quen",
+"照相机"
+],
+[
+"Nghe làm quen",
+"旅行"
+]
+],
+"cum": [
+"坐火车去北京",
+"坐飞机去上海",
+"怎么去",
+"你呢"
+],
+"cau": [
+"我坐火车去北京。",
+"他怎么去上班？",
+"他坐公共汽车去上班。",
+"我坐火车去北京。",
+"我坐公共汽车，你呢？"
+]
+}
+},
+{
+"ngay": 62,
+"unit": 7,
+"label": "Ngày 62. Unit 7 · Ôn không tranh, vòng Từ vựng + truyện 1 How does my family go? · Luyện nói YCT口试 phần 1",
+"en": {
+"tu": [
+[
+"Ôn (không tranh)",
+"car"
+],
+[
+"Ôn (không tranh)",
+"bus"
+],
+[
+"Ôn (không tranh)",
+"bicycle"
+],
+[
+"Ôn (không tranh)",
+"motorbike"
+],
+[
+"Ôn (không tranh)",
+"train"
+],
+[
+"Ôn (không tranh)",
+"plane"
+],
+[
+"Ôn (không tranh)",
+"taxi"
+],
+[
+"Ôn (không tranh)",
+"helicopter"
+],
+[
+"Ôn (không tranh)",
+"ship"
+],
+[
+"Ôn (không tranh)",
+"lorry"
+],
+[
+"Ôn (không tranh)",
+"truck"
+],
+[
+"Ôn (không tranh)",
+"sit"
+],
+[
+"Ôn (không tranh)",
+"drive"
+],
+[
+"Ôn (không tranh)",
+"Beijing"
+],
+[
+"Ôn (không tranh)",
+"Shanghai"
+]
+],
+"cum": [
+"take a bus",
+"ride a bike",
+"drive a car",
+"take a plane",
+"ride a motorbike",
+"take a train",
+"walk to the park"
+],
+"cau": [
+"I take a plane to Shanghai.",
+"I ride a motorbike to the shop. It takes ten minutes.",
+"My dad drives to work.",
+"How does Mom go to work? She rides a motorbike to work."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn (không tranh, ẩn pinyin)",
+"汽车"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"公共汽车"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"自行车"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"摩托车"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"火车"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"飞机"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"坐"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"骑"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"开"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"走路"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"上班"
+],
+[
+"Ôn",
+"分钟"
+]
+],
+"cum": [
+"坐公共汽车",
+"骑自行车",
+"开车",
+"坐飞机",
+"骑摩托车",
+"坐火车"
+],
+"cau": [
+"我爸爸开车去上班。",
+"我坐飞机去上海。",
+"我骑摩托车去商店，要十分钟。",
+"妈妈怎么去上班？她骑摩托车去上班。",
+"我走路去公园。",
+"我爸爸开车去上班。"
+]
+}
+},
+{
+"ngay": 63,
+"unit": 7,
+"label": "Ngày 63. Unit 7 · Truyện 2 Our weekend trip + chuyển ngữ (NL5, NL7, PS-2) · Luyện đề Starters Đọc – viết phần 3",
+"en": {
+"tu": [
+[
+"Ôn",
+"train"
+],
+[
+"Ôn",
+"plane"
+],
+[
+"Ôn",
+"bus"
+],
+[
+"Ôn",
+"bicycle"
+],
+[
+"Ôn",
+"Beijing"
+],
+[
+"Ôn",
+"Shanghai"
+],
+[
+"Ôn",
+"trip"
+],
+[
+"Ôn",
+"zoo"
+],
+[
+"Ôn",
+"park"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+]
+],
+"cum": [
+"Dad takes a plane to Shanghai",
+"we take a train to Beijing",
+"how to go to the park",
+"ride bikes to the park"
+],
+"cau": [
+"On Saturday morning, we take a train to Beijing.",
+"In the afternoon, we ride bikes to the park to play.",
+"On Sunday, Dad takes a plane to Shanghai to work.",
+"How does Leo go to school on Wednesday? He takes a bus."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"火车"
+],
+[
+"Ôn",
+"飞机"
+],
+[
+"Ôn",
+"公共汽车"
+],
+[
+"Ôn",
+"自行车"
+],
+[
+"Ôn",
+"北京"
+],
+[
+"Ôn",
+"上海"
+],
+[
+"Ôn",
+"动物园"
+],
+[
+"Ôn",
+"公园"
+],
+[
+"Ôn",
+"饭店"
+],
+[
+"Nghe làm quen",
+"钓鱼"
+]
+],
+"cum": [
+"爸爸坐飞机去上海",
+"坐火车去北京",
+"怎么去公园",
+"骑自行车去公园玩"
+],
+"cau": [
+"我们坐火车回家。",
+"星期六早上，我们坐火车去北京。",
+"晚上，我们坐公共汽车去饭店吃晚饭。",
+"我们坐火车回家。",
+"星期三Leo怎么去上学？他坐公共汽车。",
+"下午，我们骑自行车去公园玩。",
+"星期天，爸爸坐飞机去上海工作。"
+]
+}
+},
+{
+"ngay": 64,
+"unit": 7,
+"label": "Ngày 64. Unit 7 · Phiên dịch nhí + ôn unit (NL6, PS-3) · Luyện đề YCT2 Nghe phần 4",
+"en": {
+"tu": [
+[
+"Ôn",
+"taxi"
+],
+[
+"Ôn",
+"helicopter"
+],
+[
+"Ôn",
+"ship"
+],
+[
+"Ôn",
+"lorry"
+],
+[
+"Ôn",
+"truck"
+],
+[
+"Ôn",
+"motorbike"
+],
+[
+"Ôn",
+"sit"
+],
+[
+"Ôn",
+"drive"
+],
+[
+"Ôn",
+"easy"
+],
+[
+"Ôn",
+"round"
+],
+[
+"Ôn",
+"boy"
+],
+[
+"Ôn",
+"trip"
+],
+[
+"Ôn",
+"by"
+]
+],
+"cum": [
+"take a taxi",
+"ride a motorbike",
+"go to school by bike",
+"walk to school",
+"sit with us"
+],
+"cau": [
+"Anna doesn't walk.",
+"Leo doesn't ride a bike.",
+"How does Anna go to school? She goes to school by bike.",
+"I walk. And you?"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"出租车"
+],
+[
+"Ôn",
+"直升机"
+],
+[
+"Ôn",
+"船"
+],
+[
+"Ôn",
+"呢"
+],
+[
+"Ôn",
+"卡车"
+],
+[
+"Ôn",
+"摩托车"
+],
+[
+"Ôn",
+"坐"
+],
+[
+"Ôn",
+"骑"
+],
+[
+"Ôn",
+"开"
+],
+[
+"Ôn",
+"走"
+],
+[
+"Ôn",
+"怎么"
+]
+],
+"cum": [
+"坐出租车",
+"骑摩托车",
+"骑自行车去上学",
+"走路去上学"
+],
+"cau": [
+"Anna怎么去上学？",
+"Leo坐公共汽车去上学。",
+"Anna不走路。",
+"Anna怎么去上学？",
+"我走路，你呢？",
+"Leo不骑自行车。"
+]
+}
+},
+{
+"ngay": 65,
+"unit": 8,
+"label": "Ngày 65. Unit 8 · Con vật sở thú 1: voi, hổ, hươu cao cổ, rắn, khỉ",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"animal"
+],
+[
+"Mới · lõi",
+"elephant"
+],
+[
+"Mới · lõi",
+"tiger"
+],
+[
+"Mới · lõi",
+"giraffe"
+],
+[
+"Mới · lõi",
+"snake"
+],
+[
+"Mới · lõi",
+"monkey"
+],
+[
+"Ôn",
+"camera"
+],
+[
+"Ôn",
+"zoo"
+],
+[
+"Ôn",
+"long"
+],
+[
+"Ôn",
+"say"
+],
+[
+"Ôn",
+"when"
+],
+[
+"Ôn",
+"grey"
+],
+[
+"Ôn",
+"bat"
+],
+[
+"Ôn",
+"scary"
+],
+[
+"Ôn",
+"dirty"
+]
+],
+"cum": [
+"go to the zoo",
+"zoo animals",
+"a small monkey",
+"a big elephant",
+"grey",
+"gray"
+],
+"cau": [
+"What animal is this?",
+"This is an elephant.",
+"It's a tiger. It's an elephant.",
+"Let's go to the zoo to see animals!",
+"The elephant is grey. In the US, it is gray.",
+"Look! A bat! Is it scary?",
+"The snake is scary!",
+"Leo takes a photo with his camera."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"动物"
+],
+[
+"Mới · lõi",
+"大象"
+],
+[
+"Mới · lõi",
+"老虎"
+],
+[
+"Mới · lõi",
+"长颈鹿"
+],
+[
+"Mới · lõi",
+"蛇"
+],
+[
+"Mới · lõi",
+"猴子"
+],
+[
+"Ôn",
+"动物园"
+],
+[
+"Ôn",
+"长"
+],
+[
+"Ôn",
+"说"
+],
+[
+"Ôn",
+"拍照"
+],
+[
+"Ôn",
+"灰色"
+],
+[
+"Ôn",
+"怕"
+],
+[
+"Nghe làm quen",
+"蝙蝠"
+],
+[
+"Nghe làm quen",
+"照相机"
+]
+],
+"cum": [
+"去动物园",
+"动物园的动物",
+"小猴子",
+"大大的大象"
+],
+"cau": [
+"这是什么动物？",
+"这是什么动物？",
+"这是大象。",
+"那是老虎。",
+"我们去动物园看动物！",
+"大象是灰色的。",
+"看！蝙蝠！你怕吗？"
+]
+}
+},
+{
+"ngay": 66,
+"unit": 8,
+"label": "Ngày 66. Unit 8 · Con vật sở thú 2: gấu, ngựa vằn, sư tử, gấu trúc · Luyện đề Starters Đọc – viết phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"panda"
+],
+[
+"Mới · vòng ngoài",
+"bear"
+],
+[
+"Mới · vòng ngoài",
+"zebra"
+],
+[
+"Mới · vòng ngoài",
+"lion"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"crocodile"
+],
+[
+"Ôn",
+"yesterday"
+],
+[
+"Ôn",
+"date"
+],
+[
+"Ôn",
+"dirty"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"card"
+]
+],
+"cum": [
+"a big bear",
+"a zebra and a lion",
+"a black and white panda",
+"a lot of animals"
+],
+"cau": [
+"Is it a lion? No, it's a bear.",
+"The zebra is black and white.",
+"There are a lot of animals at the zoo.",
+"Which animal do you like? I like the panda."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"熊猫"
+],
+[
+"Mới · vòng ngoài",
+"狮子"
+],
+[
+"Mới · vòng ngoài",
+"斑马"
+],
+[
+"Mới · vòng ngoài",
+"熊"
+],
+[
+"Ôn",
+"中国"
+],
+[
+"Ôn",
+"卡片"
+],
+[
+"Nghe làm quen",
+"脏"
+],
+[
+"Nghe làm quen",
+"鳄鱼"
+]
+],
+"cum": [
+"大熊",
+"斑马和狮子",
+"黑白的熊猫",
+"很多动物"
+],
+"cau": [
+"我喜欢熊猫。",
+"这是熊吗？不是，这是熊猫。",
+"熊猫在中国。",
+"动物园里有很多动物。",
+"你喜欢什么动物？我喜欢熊猫。",
+"这是狮子吗？不是，这是熊。",
+"斑马是黑白的。"
+]
+}
+},
+{
+"ngay": 67,
+"unit": 8,
+"label": "Ngày 67. Unit 8 · Tả con vật 1 (nhóm 2, nối Unit 7): cao, thấp, rất, thật là · Luyện đề YCT2 Nghe phần 3",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"tall"
+],
+[
+"Mới · lõi",
+"short"
+],
+[
+"Mới · lõi",
+"very"
+],
+[
+"Mới · lõi",
+"so"
+],
+[
+"Ôn",
+"big"
+],
+[
+"Ôn",
+"small"
+],
+[
+"Ôn",
+"long"
+],
+[
+"Ôn (nối Unit 7)",
+"bus"
+],
+[
+"Ôn (nối Unit 7)",
+"car"
+],
+[
+"Ôn (nối Unit 7)",
+"train"
+],
+[
+"Ôn (nối Unit 7)",
+"plane"
+]
+],
+"cum": [
+"very big",
+"very long",
+"very tall",
+"very short",
+"so tall"
+],
+"cau": [
+"The giraffe is tall.",
+"The monkey is small.",
+"The tiger is very big.",
+"The giraffe is so tall!",
+"The bus is long. The car is short. I am short. My older brother is tall.",
+"The crocodile is long and very scary!",
+"Can you spell \"tall\"?",
+"T-A-L-L."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"矮"
+],
+[
+"Mới · lõi",
+"短"
+],
+[
+"Ôn",
+"高"
+],
+[
+"Ôn",
+"长"
+],
+[
+"Ôn",
+"大"
+],
+[
+"Ôn",
+"小"
+],
+[
+"Ôn",
+"真"
+],
+[
+"Ôn (nối Unit 7)",
+"公共汽车"
+],
+[
+"Ôn (nối Unit 7)",
+"汽车"
+],
+[
+"Ôn (nối Unit 7)",
+"火车"
+],
+[
+"Nghe làm quen",
+"鳄鱼"
+]
+],
+"cum": [
+"很大",
+"很长",
+"很高",
+"很矮",
+"很短"
+],
+"cau": [
+"长颈鹿很高。",
+"长颈鹿很高。",
+"猴子很小。",
+"老虎很大。",
+"公共汽车很长，汽车很短。我很矮，哥哥很高。"
+]
+}
+},
+{
+"ngay": 68,
+"unit": 8,
+"label": "Ngày 68. Unit 8 · Tả con vật 2: cổ, đuôi, chân; its, but",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"neck"
+],
+[
+"Mới · vòng ngoài",
+"swing"
+],
+[
+"Ôn",
+"ear"
+],
+[
+"Ôn",
+"head"
+],
+[
+"Ôn",
+"nose"
+],
+[
+"Ôn",
+"tail"
+],
+[
+"Ôn",
+"leg"
+],
+[
+"Ôn",
+"crocodile"
+],
+[
+"Ôn (nối Unit 7)",
+"ride"
+],
+[
+"Ôn (nối Unit 7)",
+"drive"
+],
+[
+"Ôn (nối Unit 7)",
+"sit"
+]
+],
+"cum": [
+"a long neck",
+"a long nose",
+"a long tail",
+"swing its tail",
+"swing on the swing"
+],
+"cau": [
+"Its neck is long.",
+"The elephant swings its long nose.",
+"The monkey is small, but its tail is long.",
+"The snake is long, but it is not tall.",
+"The silly monkey swings its tail.",
+"Leo and Xiaomei talk about the animals. \"The giraffe is so tall!\"",
+"\"Pardon?\"",
+"\"The giraffe is so tall!\"",
+"\"That's correct!\"",
+"The tiger has four legs."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"脖子"
+],
+[
+"Mới · lõi",
+"尾巴"
+],
+[
+"Mới · lõi",
+"腿"
+],
+[
+"Mới · lõi",
+"它"
+],
+[
+"Mới · lõi",
+"可是"
+],
+[
+"Ôn",
+"耳朵"
+],
+[
+"Ôn",
+"鼻子"
+],
+[
+"Ôn",
+"头"
+],
+[
+"Ôn (nối Unit 7)",
+"骑"
+],
+[
+"Ôn (nối Unit 7)",
+"坐"
+],
+[
+"Ôn (nối Unit 7)",
+"开"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"摇"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"傻"
+]
+],
+"cum": [
+"长颈鹿的脖子",
+"猴子的尾巴",
+"大象的鼻子",
+"四条腿"
+],
+"cau": [
+"猴子很小，可是它的尾巴很长。",
+"大象的鼻子很长。",
+"它的脖子很长。",
+"猴子很小，可是它的尾巴很长。",
+"老虎有四条腿。",
+"长颈鹿真高！",
+"蛇很长，可是不高。",
+"傻傻的小猴子摇尾巴。",
+"长颈鹿真高！——请再说一次。——长颈鹿真高！——对了！"
+]
+}
+},
+{
+"ngay": 69,
+"unit": 8,
+"label": "Ngày 69. Unit 8 · Sở thú và cửa hàng sở thú (nhóm 3, nối Unit 5): have got, tiền · Luyện đề YCT2 Đọc phần 4",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"have got"
+],
+[
+"Mới · lõi",
+"has got"
+],
+[
+"Mới · lõi",
+"a lot of"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"kiwi"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"grape"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"mango"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"pineapple"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"watermelon"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"pie"
+],
+[
+"Nghe hiểu (có tranh, không kiểm tra)",
+"lemonade"
+],
+[
+"Ôn (nối Unit 5)",
+"zoo"
+],
+[
+"Ôn (nối Unit 5)",
+"buy"
+],
+[
+"Ôn (nối Unit 5)",
+"first"
+],
+[
+"Ôn (nối Unit 5)",
+"then"
+],
+[
+"Ôn (nối Unit 5)",
+"thing"
+],
+[
+"Ôn",
+"hand"
+],
+[
+"Ôn",
+"foot"
+],
+[
+"Ôn",
+"arm"
+],
+[
+"Ôn",
+"goat"
+],
+[
+"Ôn",
+"crocodile"
+]
+],
+"cum": [
+"have got a long neck",
+"has got four legs",
+"hasn't got legs",
+"a lot of animals",
+"buy things at the zoo shop"
+],
+"cau": [
+"The elephant has got a long nose.",
+"The snake hasn't got legs.",
+"I have got two hands.",
+"First, we buy things at the zoo shop. Then, we see the lions.",
+"Thanks!",
+"You're welcome!",
+"At the zoo shop, Leo buys a mango pie and a lemonade.",
+"The monkeys eat grapes and kiwis. The elephant eats a watermelon.",
+"Xiaomei buys a pineapple.",
+"Leo has got money. He buys a panda at the zoo shop.",
+"There is a goat at the zoo farm."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"没有"
+],
+[
+"Mới · vòng ngoài",
+"钱"
+],
+[
+"Ôn (nối Unit 5)",
+"动物园"
+],
+[
+"Ôn (nối Unit 5)",
+"买"
+],
+[
+"Ôn (nối Unit 5)",
+"东西"
+],
+[
+"Ôn (nối Unit 5)",
+"然后"
+],
+[
+"Ôn",
+"脚"
+],
+[
+"Ôn",
+"手"
+],
+[
+"Ôn",
+"派"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"芒果"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"菠萝"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"葡萄"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"西瓜"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"柠檬水"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"山羊"
+]
+],
+"cum": [
+"有长脖子",
+"没有腿",
+"买东西",
+"有很多动物"
+],
+"cau": [
+"蛇没有腿。",
+"蛇没有腿。",
+"大象有长鼻子。",
+"我们先在动物园的商店买东西，然后去看狮子。"
+]
+}
+},
+{
+"ngay": 70,
+"unit": 8,
+"label": "Ngày 70. Unit 8 · Ôn không tranh, vòng Từ vựng + truyện 1 At the Zoo · Luyện đề Starters Nghe phần 2",
+"en": {
+"tu": [
+[
+"Ôn (không tranh)",
+"animal"
+],
+[
+"Ôn (không tranh)",
+"elephant"
+],
+[
+"Ôn (không tranh)",
+"tiger"
+],
+[
+"Ôn (không tranh)",
+"giraffe"
+],
+[
+"Ôn (không tranh)",
+"snake"
+],
+[
+"Ôn (không tranh)",
+"monkey"
+],
+[
+"Ôn (không tranh)",
+"bear"
+],
+[
+"Ôn (không tranh)",
+"zebra"
+],
+[
+"Ôn (không tranh)",
+"lion"
+],
+[
+"Ôn (không tranh)",
+"tall"
+],
+[
+"Ôn (không tranh)",
+"short"
+],
+[
+"Ôn (không tranh)",
+"very"
+],
+[
+"Ôn (không tranh)",
+"so"
+],
+[
+"Ôn (không tranh)",
+"neck"
+],
+[
+"Ôn (không tranh)",
+"swing"
+],
+[
+"Ôn",
+"kiwi"
+],
+[
+"Ôn",
+"grape"
+],
+[
+"Ôn",
+"mango"
+]
+],
+"cum": [
+"very big",
+"very tall",
+"very short",
+"a long neck",
+"a long tail",
+"has got"
+],
+"cau": [
+"The tiger is big.",
+"Which animal is tall? The giraffe is tall.",
+"The elephant is big.",
+"The monkey is small, but its tail is long."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn (không tranh, ẩn pinyin)",
+"动物"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"大象"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"老虎"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"长颈鹿"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"蛇"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"猴子"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"矮"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"短"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"脖子"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"尾巴"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"熊"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"斑马"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"狮子"
+],
+[
+"Ôn (không tranh, ẩn pinyin)",
+"真"
+],
+[
+"Ôn",
+"多少"
+],
+[
+"Nghe làm quen",
+"蝙蝠"
+]
+],
+"cum": [
+"很大",
+"很高",
+"很矮",
+"长颈鹿的脖子",
+"猴子的尾巴"
+],
+"cau": [
+"大象很大。",
+"老虎很大。",
+"什么动物很高？",
+"大象很大。",
+"猴子很小，可是它的尾巴很长。"
+]
+}
+},
+{
+"ngay": 71,
+"unit": 8,
+"label": "Ngày 71. Unit 8 · Truyện 2 At the Zoo (thêm câu) + chuyển ngữ (NL5, NL7, PS-2) · Luyện nói YCT口试 phần 3 · Luyện đề Starters Đọc – viết phần 5",
+"en": {
+"tu": [
+[
+"Ôn",
+"leg"
+],
+[
+"Ôn",
+"elephant"
+],
+[
+"Ôn",
+"giraffe"
+],
+[
+"Ôn",
+"monkey"
+],
+[
+"Ôn",
+"tiger"
+],
+[
+"Ôn",
+"snake"
+],
+[
+"Ôn",
+"tall"
+],
+[
+"Ôn",
+"very"
+],
+[
+"Ôn",
+"neck"
+],
+[
+"Ôn",
+"nose"
+],
+[
+"Ôn",
+"tail"
+],
+[
+"Ôn",
+"has got"
+]
+],
+"cum": [
+"the giraffe's neck is long",
+"the little monkey's tail",
+"go to the zoo to see animals",
+"hasn't got legs"
+],
+"cau": [
+"The snake has no legs. It hasn't got legs.",
+"I am short. My older brother is tall.",
+"Which animal is small but has got a long tail? The monkey!",
+"The elephants are next to the tigers."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"大象"
+],
+[
+"Ôn",
+"长颈鹿"
+],
+[
+"Ôn",
+"猴子"
+],
+[
+"Ôn",
+"老虎"
+],
+[
+"Ôn",
+"蛇"
+],
+[
+"Ôn",
+"高"
+],
+[
+"Ôn",
+"矮"
+],
+[
+"Ôn",
+"脖子"
+],
+[
+"Ôn",
+"鼻子"
+],
+[
+"Ôn",
+"尾巴"
+],
+[
+"Ôn",
+"腿"
+],
+[
+"Ôn",
+"没有"
+]
+],
+"cum": [
+"长颈鹿的脖子很长",
+"小猴子的尾巴",
+"去动物园看动物",
+"没有腿"
+],
+"cau": [
+"老虎也很大。",
+"蛇没有腿。",
+"我很矮，我哥哥很高。",
+"老虎也很大。",
+"大象旁边是什么动物？大象旁边是老虎。",
+"什么动物很小，可是尾巴很长？猴子！"
+]
+}
+},
+{
+"ngay": 72,
+"unit": 8,
+"label": "Ngày 72. Unit 8 · Phiên dịch nhí + câu đố con vật (NL6, PS-3) · Luyện đề YCT2 Đọc phần 1",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"pineapple"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"watermelon"
+],
+[
+"Ôn",
+"panda"
+],
+[
+"Ôn",
+"bear"
+],
+[
+"Ôn",
+"zebra"
+],
+[
+"Ôn",
+"lion"
+],
+[
+"Ôn",
+"short"
+],
+[
+"Ôn",
+"so"
+],
+[
+"Ôn",
+"swing"
+],
+[
+"Ôn",
+"a lot of"
+],
+[
+"Ôn",
+"have got"
+],
+[
+"Ôn",
+"animal"
+],
+[
+"Ôn",
+"kiwi"
+],
+[
+"Ôn",
+"grape"
+],
+[
+"Ôn",
+"mango"
+]
+],
+"cum": [
+"a lot of animals",
+"a black and white zebra",
+"swing its tail",
+"so tall"
+],
+"cau": [
+"It is not small. It is very tall. Its neck is long. What animal is it?",
+"It is not tall. It is long. It hasn't got legs.",
+"Thanks!",
+"You're welcome!",
+"It is green and red. It is big and round. What is it?",
+"A watermelon!",
+"The silly monkey eats a pineapple."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"熊猫"
+],
+[
+"Ôn",
+"狮子"
+],
+[
+"Ôn",
+"斑马"
+],
+[
+"Ôn",
+"熊"
+],
+[
+"Ôn",
+"矮"
+],
+[
+"Ôn",
+"短"
+],
+[
+"Ôn",
+"没有"
+],
+[
+"Ôn",
+"它"
+],
+[
+"Ôn",
+"动物"
+],
+[
+"Nghe làm quen",
+"西瓜"
+],
+[
+"Nghe làm quen",
+"菠萝"
+],
+[
+"Nghe làm quen",
+"傻"
+]
+],
+"cum": [
+"很多动物",
+"黑白的斑马",
+"它是什么动物",
+"它不高"
+],
+"cau": [
+"熊猫很可爱。",
+"它没有腿。",
+"它不高。它很长。它没有腿。",
+"它是什么动物？"
+]
+}
+},
+{
+"ngay": 73,
+"unit": "",
+"label": "Ngày 73. Ôn chặng 2 · Quét Unit 5 (nơi chốn) và Unit 6 (nghề nghiệp), kèm thứ – giờ Unit 1–2 · Thi thử YCT2 Nghe phần 1–2 (~10 phút)",
+"en": {
+"tu": [
+[
+"Ôn",
+"home"
+],
+[
+"Ôn",
+"store"
+],
+[
+"Ôn",
+"study"
+],
+[
+"Ôn",
+"dentist"
+],
+[
+"Ôn",
+"firefighter"
+],
+[
+"Ôn",
+"employee"
+],
+[
+"Ôn",
+"place"
+],
+[
+"Ôn",
+"shop"
+],
+[
+"Ôn",
+"park"
+],
+[
+"Ôn",
+"zoo"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"cinema"
+],
+[
+"Ôn",
+"library"
+],
+[
+"Ôn",
+"hospital"
+],
+[
+"Ôn",
+"buy"
+],
+[
+"Ôn",
+"walk"
+],
+[
+"Ôn",
+"afternoon"
+],
+[
+"Ôn",
+"busy"
+],
+[
+"Ôn",
+"job"
+],
+[
+"Ôn",
+"student"
+],
+[
+"Ôn",
+"doctor"
+],
+[
+"Ôn",
+"chef"
+],
+[
+"Ôn",
+"driver"
+],
+[
+"Ôn",
+"nurse"
+],
+[
+"Ôn",
+"farmer"
+],
+[
+"Ôn",
+"work"
+],
+[
+"Ôn",
+"watermelon"
+],
+[
+"Ôn (Unit 1–2)",
+"alphabet"
+],
+[
+"Ôn (Unit 1–2)",
+"tablet"
+],
+[
+"Ôn (Unit 1–2)",
+"radio"
+],
+[
+"Ôn (Unit 1–2)",
+"fishing"
+],
+[
+"Ôn (Unit 1–2)",
+"Monday"
+],
+[
+"Ôn (Unit 1–2)",
+"Saturday"
+],
+[
+"Ôn (Unit 1–2)",
+"o'clock"
+],
+[
+"Ôn (Unit 1–2)",
+"birthday"
+],
+[
+"Ôn (Unit 1–2)",
+"bookshop"
+],
+[
+"Ôn (Unit 1–2)",
+"paper"
+]
+],
+"cum": [
+"go to the park to play",
+"go to the shop to buy things",
+"work at a hospital",
+"work at a restaurant",
+"on Saturday afternoon",
+"is an employee"
+],
+"cau": [
+"Where are you going? I go to the library to study English.",
+"What does your mom do? My mom is a nurse. She works at a hospital.",
+"First, I go to the shop. Then, I go home.",
+"My dad is a chef. He works at a restaurant.",
+"On Sunday, Grandpa goes fishing.",
+"Mum writes on her tablet. Dad listens to the radio.",
+"I go to the bookshop to buy paper and an alphabet book."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"学习"
+],
+[
+"Ôn",
+"散步"
+],
+[
+"Ôn",
+"上午"
+],
+[
+"Ôn",
+"员工"
+],
+[
+"Ôn",
+"牙医"
+],
+[
+"Ôn",
+"地方"
+],
+[
+"Ôn",
+"家"
+],
+[
+"Ôn",
+"商店"
+],
+[
+"Ôn",
+"公园"
+],
+[
+"Ôn",
+"饭店"
+],
+[
+"Ôn",
+"动物园"
+],
+[
+"Ôn",
+"买"
+],
+[
+"Ôn",
+"东西"
+],
+[
+"Ôn",
+"然后"
+],
+[
+"Ôn",
+"下午"
+],
+[
+"Ôn",
+"工作"
+],
+[
+"Ôn",
+"学生"
+],
+[
+"Ôn",
+"医生"
+],
+[
+"Ôn",
+"医院"
+],
+[
+"Ôn",
+"厨师"
+],
+[
+"Ôn",
+"司机"
+],
+[
+"Ôn (Unit 1–2)",
+"星期六"
+],
+[
+"Ôn (Unit 1–2)",
+"点"
+],
+[
+"Ôn (Unit 1–2)",
+"生日"
+],
+[
+"Ôn",
+"爷爷"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"钓鱼"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"收音机"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"书店"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"纸"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"平板电脑"
+]
+],
+"cum": [
+"去公园玩",
+"去商店买东西",
+"在医院工作",
+"在饭店工作",
+"星期六下午"
+],
+"cau": [
+"我妈妈是护士，她在医院工作。",
+"你去哪儿？我去图书馆学习。",
+"你妈妈做什么工作？我妈妈是护士，她在医院工作。",
+"我先去商店，然后回家。",
+"我爸爸是厨师，他在饭店工作。",
+"星期天，爷爷去钓鱼。",
+"妈妈在平板电脑上写字。爸爸听收音机。",
+"我去书店买纸和书。"
+]
+}
+},
+{
+"ngay": 74,
+"unit": "",
+"label": "Ngày 74. Ôn chặng 2 · Quét Unit 7 (phương tiện) và Unit 8 (sở thú), kèm một ngày – sở thích Unit 3–4 · Thi thử YCT2 Nghe phần 3–4 (~10 phút)",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"money"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"silly"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"pineapple"
+],
+[
+"Ôn",
+"bicycle"
+],
+[
+"Ôn",
+"helicopter"
+],
+[
+"Ôn",
+"sit"
+],
+[
+"Ôn",
+"drive"
+],
+[
+"Ôn",
+"car"
+],
+[
+"Ôn",
+"bus"
+],
+[
+"Ôn",
+"motorbike"
+],
+[
+"Ôn",
+"train"
+],
+[
+"Ôn",
+"plane"
+],
+[
+"Ôn",
+"taxi"
+],
+[
+"Ôn",
+"ship"
+],
+[
+"Ôn",
+"lorry"
+],
+[
+"Ôn",
+"truck"
+],
+[
+"Ôn",
+"trip"
+],
+[
+"Ôn",
+"Beijing"
+],
+[
+"Ôn",
+"Shanghai"
+],
+[
+"Ôn",
+"elephant"
+],
+[
+"Ôn",
+"tiger"
+],
+[
+"Ôn",
+"giraffe"
+],
+[
+"Ôn",
+"snake"
+],
+[
+"Ôn",
+"bear"
+],
+[
+"Ôn",
+"zebra"
+],
+[
+"Ôn",
+"lion"
+],
+[
+"Ôn",
+"tall"
+],
+[
+"Ôn",
+"short"
+],
+[
+"Ôn",
+"very"
+],
+[
+"Ôn",
+"neck"
+],
+[
+"Ôn",
+"swing"
+],
+[
+"Ôn",
+"have got"
+],
+[
+"Ôn (Unit 3–4)",
+"dancing"
+],
+[
+"Ôn (Unit 3–4)",
+"crocodile"
+],
+[
+"Ôn (Unit 3–4)",
+"scary"
+],
+[
+"Ôn (Unit 3–4)",
+"get up"
+],
+[
+"Ôn (Unit 3–4)",
+"breakfast"
+],
+[
+"Ôn (Unit 3–4)",
+"singing"
+],
+[
+"Ôn (Unit 3–4)",
+"grey"
+],
+[
+"Ôn (Unit 3–4)",
+"mango"
+]
+],
+"cum": [
+"take a bus to school",
+"ride a bike",
+"drive to work",
+"take a train to Beijing",
+"has got a long neck",
+"hasn't got legs"
+],
+"cau": [
+"How do you go to school? I go to school by bike.",
+"My dad goes to work by car.",
+"The giraffe is tall. Its neck is long.",
+"The elephant has got a long nose. The snake hasn't got legs.",
+"The elephant is grey. In the US, it is gray.",
+"The silly monkey eats a mango and a pineapple.",
+"The crocodile is scary!"
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"上海"
+],
+[
+"Ôn",
+"汽车"
+],
+[
+"Ôn",
+"公共汽车"
+],
+[
+"Ôn",
+"自行车"
+],
+[
+"Ôn",
+"摩托车"
+],
+[
+"Ôn",
+"火车"
+],
+[
+"Ôn",
+"飞机"
+],
+[
+"Ôn",
+"坐"
+],
+[
+"Ôn",
+"骑"
+],
+[
+"Ôn",
+"开"
+],
+[
+"Ôn",
+"上班"
+],
+[
+"Ôn",
+"北京"
+],
+[
+"Ôn",
+"动物"
+],
+[
+"Ôn",
+"大象"
+],
+[
+"Ôn",
+"老虎"
+],
+[
+"Ôn",
+"长颈鹿"
+],
+[
+"Ôn",
+"蛇"
+],
+[
+"Ôn",
+"矮"
+],
+[
+"Ôn",
+"短"
+],
+[
+"Ôn",
+"脖子"
+],
+[
+"Ôn",
+"尾巴"
+],
+[
+"Ôn",
+"腿"
+],
+[
+"Ôn",
+"钱"
+],
+[
+"Ôn (Unit 3–4)",
+"起床"
+],
+[
+"Ôn (Unit 3–4)",
+"早饭"
+],
+[
+"Ôn (Unit 3–4)",
+"画"
+],
+[
+"Ôn (Unit 3–4)",
+"唱歌"
+],
+[
+"Ôn (Unit 3–4)",
+"跳舞"
+],
+[
+"Ôn",
+"怕"
+],
+[
+"Ôn",
+"灰色"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"芒果"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"菠萝"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"鳄鱼"
+],
+[
+"Nghe làm quen (ôn chặng)",
+"傻"
+]
+],
+"cum": [
+"坐公共汽车去上学",
+"骑自行车",
+"开车去上班",
+"坐火车去北京",
+"长颈鹿的脖子",
+"没有腿"
+],
+"cau": [
+"大象有长鼻子，蛇没有腿。",
+"你怎么去上学？我骑自行车去上学。",
+"我爸爸开车去上班。",
+"长颈鹿很高，它的脖子很长。",
+"大象有长鼻子，蛇没有腿。",
+"大象是灰色的。",
+"傻傻的小猴子吃芒果和菠萝。"
+]
+}
+},
+{
+"ngay": 75,
+"unit": "",
+"label": "Ngày 75. Ôn chặng 2 · Luyện dạng đề Starters và YCT2 (nghe – đọc, mỗi phần ≤30 phút) · Thi thử YCT2 Đọc phần 1–2 (~12 phút)",
+"en": {
+"tu": [
+[
+"Ôn (từ trong đề)",
+"monkey"
+],
+[
+"Ôn (từ trong đề)",
+"shop"
+],
+[
+"Ôn (từ trong đề)",
+"park"
+],
+[
+"Ôn (từ trong đề)",
+"zoo"
+],
+[
+"Ôn (từ trong đề)",
+"library"
+],
+[
+"Ôn (từ trong đề)",
+"hospital"
+],
+[
+"Ôn (từ trong đề)",
+"doctor"
+],
+[
+"Ôn (từ trong đề)",
+"nurse"
+],
+[
+"Ôn (từ trong đề)",
+"chef"
+],
+[
+"Ôn (từ trong đề)",
+"driver"
+],
+[
+"Ôn (từ trong đề)",
+"bus"
+],
+[
+"Ôn (từ trong đề)",
+"car"
+],
+[
+"Ôn (từ trong đề)",
+"bike"
+],
+[
+"Ôn (từ trong đề)",
+"train"
+],
+[
+"Ôn (từ trong đề)",
+"plane"
+],
+[
+"Ôn (từ trong đề)",
+"giraffe"
+],
+[
+"Ôn (từ trong đề)",
+"elephant"
+],
+[
+"Ôn (từ trong đề)",
+"snake"
+],
+[
+"Ôn (từ trong đề)",
+"tiger"
+],
+[
+"Ôn (từ trong đề)",
+"tall"
+],
+[
+"Ôn (từ trong đề)",
+"short"
+],
+[
+"Ôn (từ trong đề)",
+"long"
+],
+[
+"Ôn",
+"money"
+],
+[
+"Ôn",
+"silly"
+],
+[
+"Ôn",
+"pineapple"
+],
+[
+"Ôn",
+"watermelon"
+]
+],
+"cum": [
+"go to the library",
+"work at a hospital",
+"take a bus",
+"has got a long tail",
+"on Sunday afternoon"
+],
+"cau": [
+"Colour the bus yellow. Colour the giraffe's neck orange.",
+"The monkey has got a long tail. The snake has got legs.",
+"Where does the doctor work? At the hospital.",
+"Look at the example. Choose the correct answer.",
+"Can you spell \"zoo\"?",
+"Pardon?",
+"Can you spell \"zoo\"?",
+"Z-O-O."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn (từ trong đề)",
+"猴子"
+],
+[
+"Ôn (từ trong đề)",
+"商店"
+],
+[
+"Ôn (từ trong đề)",
+"公园"
+],
+[
+"Ôn (từ trong đề)",
+"动物园"
+],
+[
+"Ôn (từ trong đề)",
+"医院"
+],
+[
+"Ôn (từ trong đề)",
+"医生"
+],
+[
+"Ôn (từ trong đề)",
+"厨师"
+],
+[
+"Ôn (từ trong đề)",
+"司机"
+],
+[
+"Ôn (từ trong đề)",
+"公共汽车"
+],
+[
+"Ôn (từ trong đề)",
+"自行车"
+],
+[
+"Ôn (từ trong đề)",
+"飞机"
+],
+[
+"Ôn (từ trong đề)",
+"火车"
+],
+[
+"Ôn (từ trong đề)",
+"长颈鹿"
+],
+[
+"Ôn (từ trong đề)",
+"大象"
+],
+[
+"Ôn (từ trong đề)",
+"高"
+],
+[
+"Ôn (từ trong đề)",
+"矮"
+],
+[
+"Ôn (từ trong đề)",
+"尾巴"
+],
+[
+"Ôn (từ trong đề)",
+"蛇"
+],
+[
+"Ôn (từ trong đề)",
+"老虎"
+],
+[
+"Nghe làm quen",
+"例子"
+]
+],
+"cum": [
+"去图书馆",
+"在医院工作",
+"坐公共汽车",
+"长长的尾巴",
+"星期天下午"
+],
+"cau": [
+"医生在哪儿工作？在医院。",
+"他坐飞机去北京。",
+"你妈妈做什么工作？她是医生。",
+"你怎么去上学？—我走路去。",
+"公共汽车是黄色的。长颈鹿的脖子是橙色的。",
+"猴子的尾巴很长。对蛇有腿。不对"
+]
+}
+},
+{
+"ngay": 76,
+"unit": "",
+"label": "Ngày 76. Ôn chặng 2 · Chuyển ngữ và giải đố tổng hợp (NL1–NL8, PS-1 → PS-3) · Thi thử YCT2 Đọc phần 3–4 (~12 phút)",
+"en": {
+"tu": [
+[
+"Ôn",
+"place"
+],
+[
+"Ôn",
+"thing"
+],
+[
+"Ôn",
+"part"
+],
+[
+"Ôn",
+"also"
+],
+[
+"Ôn",
+"dark"
+],
+[
+"Ôn",
+"job"
+],
+[
+"Ôn",
+"oh dear"
+],
+[
+"Ôn",
+"easy"
+],
+[
+"Ôn",
+"lorry"
+],
+[
+"Ôn",
+"truck"
+],
+[
+"Ôn",
+"so"
+],
+[
+"Ôn",
+"swing"
+],
+[
+"Ôn",
+"a lot of"
+],
+[
+"Ôn",
+"then"
+],
+[
+"Ôn",
+"first"
+],
+[
+"Ôn",
+"busy"
+],
+[
+"Ôn",
+"love"
+],
+[
+"Ôn",
+"don't worry"
+],
+[
+"Ôn",
+"round"
+],
+[
+"Ôn",
+"boy"
+],
+[
+"Ôn",
+"trip"
+],
+[
+"Ôn",
+"bear"
+],
+[
+"Ôn",
+"zebra"
+],
+[
+"Ôn",
+"lion"
+],
+[
+"Ôn",
+"very"
+],
+[
+"Ôn",
+"kiwi"
+],
+[
+"Ôn",
+"grape"
+]
+],
+"cum": [
+"a busy part of town",
+"love my job",
+"an easy trip",
+"a lot of animals",
+"so tall"
+],
+"cau": [
+"Leo doesn't take a bus. The boy on the bike is Leo.",
+"Anna's mom is not a doctor. She works at a school. What does Anna's mom do? She is a teacher.",
+"Oh dear!",
+"Don't worry!",
+"Thanks!",
+"That's correct!",
+"Who goes to the bookshop?",
+"Bông goes to the bookshop to buy paper."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"地方"
+],
+[
+"Ôn",
+"别担心"
+],
+[
+"Ôn",
+"卡车"
+],
+[
+"Ôn",
+"东西"
+],
+[
+"Ôn",
+"人"
+],
+[
+"Ôn",
+"然后"
+],
+[
+"Ôn",
+"斑马"
+],
+[
+"Ôn",
+"狮子"
+],
+[
+"Ôn",
+"熊"
+],
+[
+"Ôn",
+"真"
+],
+[
+"Ôn",
+"很"
+],
+[
+"Nghe làm quen",
+"书店"
+],
+[
+"Nghe làm quen",
+"纸"
+],
+[
+"Nghe làm quen",
+"摇"
+]
+],
+"cum": [
+"人很多",
+"爱我的工作",
+"很多动物",
+"真高"
+],
+"cau": [
+"Anna不去动物园。",
+"Leo的妈妈骑摩托车去上班。",
+"Anna不去动物园。",
+"Bông去医院，她妈妈是护士。",
+"A没关系。B他很高。C买东西。D没有。E和朋友一起去。我是学生。",
+"Leo不坐公共汽车。骑自行车的是Leo。",
+"Anna的妈妈不是医生，她在学校工作。她做什么工作？她是老师。",
+"哎呀！——别担心！",
+"谁去书店？Bông去书店买纸。"
+]
+}
+},
+{
+"ngay": 77,
+"unit": 9,
+"label": "Ngày 77. Unit 9 · Con vật nông trại (nhóm 1a) · Luyện đề Starters Nghe phần 1, YCT2 Nghe phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"pig"
+],
+[
+"Mới · lõi",
+"chicken"
+],
+[
+"Mới · lõi",
+"cow"
+],
+[
+"Mới · lõi",
+"sheep"
+],
+[
+"Mới · lõi",
+"farm"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"hippo"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"spider"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"bee"
+],
+[
+"Ôn",
+"animal"
+],
+[
+"Ôn",
+"dog"
+],
+[
+"Ôn",
+"cat"
+],
+[
+"Ôn",
+"bird"
+],
+[
+"Ôn",
+"farmer"
+],
+[
+"Ôn",
+"money"
+],
+[
+"Ôn",
+"silly"
+],
+[
+"Ôn",
+"pineapple"
+]
+],
+"cum": [
+"on the farm",
+"oink oink",
+"moo moo",
+"baa baa",
+"quack quack"
+],
+"cau": [
+"There is a pig on our farm.",
+"What animal is this?",
+"This is a cow.",
+"Can you see the girl with the chicken?",
+"Yes.",
+"That's Anna.",
+"And the boy with the sheep?",
+"That's Ben.",
+"Odd one out: pig, cow, hippo",
+"The hippo is not a farm animal. It lives at the zoo.",
+"Look! A spider and a bee in the barn!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"鸡"
+],
+[
+"Mới · lõi",
+"牛"
+],
+[
+"Mới · lõi",
+"羊"
+],
+[
+"Mới · lõi",
+"农场"
+],
+[
+"Mới · vòng ngoài",
+"猪"
+],
+[
+"Mới · vòng ngoài",
+"河马"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"蜘蛛"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"蜜蜂"
+],
+[
+"Ôn",
+"动物"
+],
+[
+"Ôn",
+"狗"
+],
+[
+"Ôn",
+"猫"
+],
+[
+"Ôn",
+"鸟"
+]
+],
+"cum": [
+"在农场",
+"哼哼",
+"哞",
+"咩",
+"嘎嘎"
+],
+"cau": [
+"小猪说：哼哼！",
+"农场里有一只猪。",
+"这是什么动物？这是牛。",
+"看！两只羊！",
+"一只猪",
+"两只羊",
+"一头牛",
+"在农场"
+]
+}
+},
+{
+"ngay": 78,
+"unit": 9,
+"label": "Ngày 78. Unit 9 · Con vật nông trại (nhóm 1b) – tiếng kêu hai nước · Luyện đề Starters Đọc – viết phần 1, YCT口试 phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"horse"
+],
+[
+"Mới · vòng ngoài",
+"goat"
+],
+[
+"Mới · vòng ngoài",
+"barn"
+],
+[
+"Mới · vòng ngoài",
+"cute"
+],
+[
+"Ôn",
+"rabbit"
+],
+[
+"Ôn",
+"duck"
+],
+[
+"Ôn",
+"pig"
+],
+[
+"Ôn",
+"chicken"
+],
+[
+"Ôn",
+"cow"
+],
+[
+"Ôn",
+"sheep"
+]
+],
+"cum": [
+"in the barn",
+"a cute duck",
+"a horse and a goat"
+],
+"cau": [
+"The horse is in the barn.",
+"What animal is this?",
+"This is a goat.",
+"The duck is cute."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"马"
+],
+[
+"Mới · vòng ngoài",
+"鸭子"
+],
+[
+"Mới · vòng ngoài",
+"山羊"
+],
+[
+"Mới · vòng ngoài",
+"谷仓"
+],
+[
+"Mới · vòng ngoài",
+"可爱"
+],
+[
+"Ôn",
+"兔子"
+],
+[
+"Ôn",
+"猪"
+],
+[
+"Ôn",
+"鸡"
+],
+[
+"Ôn",
+"牛"
+],
+[
+"Ôn",
+"羊"
+]
+],
+"cum": [
+"一匹马",
+"一只鸭子",
+"一只山羊",
+"在谷仓里",
+"很可爱"
+],
+"cau": [
+"鸭子很可爱。",
+"马在谷仓里。",
+"这是什么动物？这是山羊。",
+"鸭子很可爱。",
+"这是一只蜜蜂。",
+"这是蜘蛛，不是河马。",
+"这是马。",
+"鸭子很可爱。",
+"农场里有一只猪。",
+"这是什么动物？",
+"马在谷仓里。"
+]
+}
+},
+{
+"ngay": 79,
+"unit": 9,
+"label": "Ngày 79. Unit 9 · Tả ngoại hình (nhóm 2a) – nối Unit 8 · Luyện đề Starters Đọc – viết phần 2, YCT2 Đọc phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"fat"
+],
+[
+"Mới · lõi",
+"thin"
+],
+[
+"Mới · lõi",
+"pretty"
+],
+[
+"Mới · lõi",
+"ugly"
+],
+[
+"Ôn",
+"tall"
+],
+[
+"Ôn",
+"short"
+],
+[
+"Ôn",
+"very"
+],
+[
+"Ôn",
+"elephant"
+],
+[
+"Ôn",
+"giraffe"
+],
+[
+"Ôn",
+"hippo"
+],
+[
+"Ôn",
+"watermelon"
+]
+],
+"cum": [
+"very fat",
+"very thin",
+"very pretty",
+"a fat pig",
+"a thin sheep"
+],
+"cau": [
+"The pig is fat.",
+"The sheep is very thin.",
+"This pig is ours. That goat is hers.",
+"The farmer cleans the barn."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"胖"
+],
+[
+"Mới · lõi",
+"漂亮"
+],
+[
+"Mới · lõi",
+"墙"
+],
+[
+"Mới · vòng ngoài",
+"瘦"
+],
+[
+"Mới · vòng ngoài",
+"丑"
+],
+[
+"Mới · vòng ngoài",
+"打扫"
+],
+[
+"Ôn",
+"矮"
+],
+[
+"Ôn",
+"短"
+],
+[
+"Ôn",
+"大象"
+],
+[
+"Ôn",
+"长颈鹿"
+],
+[
+"Ôn",
+"高"
+]
+],
+"cum": [
+"很胖",
+"很瘦",
+"很漂亮",
+"很丑",
+"打扫谷仓",
+"在墙上"
+],
+"cau": [
+"猪很胖，羊很瘦。",
+"猪很胖。",
+"羊很瘦。"
+]
+}
+},
+{
+"ngay": 80,
+"unit": 9,
+"label": "Ngày 80. Unit 9 · Già – trẻ, nhỏ bé (nhóm 2b) – nối Unit 8 · Luyện đề Starters Nói phần 3, YCT口试 phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"young"
+],
+[
+"Mới · lõi",
+"old"
+],
+[
+"Mới · lõi",
+"a little"
+],
+[
+"Mới · vòng ngoài",
+"mat"
+],
+[
+"Ôn",
+"tiger"
+],
+[
+"Ôn",
+"lion"
+],
+[
+"Ôn",
+"neck"
+],
+[
+"Ôn",
+"snake"
+],
+[
+"Ôn",
+"have got"
+],
+[
+"Ôn",
+"hippo"
+]
+],
+"cum": [
+"an old horse",
+"a young farmer",
+"a little duckling",
+"on the mat"
+],
+"cau": [
+"The horse is old.",
+"The farmer is young.",
+"The pig is on the mat.",
+"Whose horse is this?",
+"It's theirs. It's very old.",
+"Is the little duckling hers?",
+"Yes, it's hers.",
+"What's this?",
+"It's a spider.",
+"What colour is it?",
+"It's yellow and black.",
+"Is it big or small?",
+"It's big."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"老"
+],
+[
+"Mới · lõi",
+"对不起"
+],
+[
+"Mới · lõi",
+"后"
+],
+[
+"Mới · vòng ngoài",
+"年轻"
+],
+[
+"Mới · vòng ngoài",
+"垫子"
+],
+[
+"Ôn",
+"尾巴"
+],
+[
+"Ôn",
+"老虎"
+],
+[
+"Ôn",
+"狮子"
+],
+[
+"Ôn",
+"脖子"
+],
+[
+"Ôn",
+"蛇"
+]
+],
+"cum": [
+"很老",
+"很年轻",
+"小鸭子",
+"后来",
+"对不起",
+"在垫子上"
+],
+"cau": [
+"这匹马很老。",
+"这匹马很老。",
+"农民很年轻。",
+"小鸭子说：对不起！",
+"这是谁的马？",
+"是他们的。它很老。",
+"小鸭子是她的吗？",
+"是，是她的。",
+"这匹马老不老？",
+"很老。",
+"农民年轻吗？",
+"很年轻。",
+"小鸭子可爱吗？",
+"很可爱。",
+"你喜欢什么动物？",
+"我喜欢马。",
+"农民很年轻。"
+]
+}
+},
+{
+"ngay": 81,
+"unit": 9,
+"label": "Ngày 81. Unit 9 · Vịt con và thiên nga (nhóm 3) – ôn tuần, PS-1 · Luyện đề Starters Đọc – viết phần 3, YCT2 Nghe phần 3",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"swan"
+],
+[
+"Mới · lõi",
+"grey"
+],
+[
+"Mới · vòng ngoài",
+"middle"
+],
+[
+"Mới · vòng ngoài",
+"duckling"
+],
+[
+"Ôn",
+"big"
+],
+[
+"Ôn",
+"small"
+],
+[
+"Ôn",
+"milk"
+],
+[
+"Ôn",
+"white"
+],
+[
+"Ôn",
+"first"
+],
+[
+"Ôn",
+"farmer"
+],
+[
+"Ôn",
+"money"
+],
+[
+"Ôn",
+"silly"
+],
+[
+"Ôn",
+"pineapple"
+]
+],
+"cum": [
+"a white swan",
+"a grey duckling",
+"lots of animals",
+"cute animals",
+"in the middle"
+],
+"cau": [
+"The animals are cute.",
+"The duckling is pretty.",
+"The cow gives us milk.",
+"The pig is first. The horse is in the middle.",
+"The bee is in the barn. The spider is on the wall."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"天鹅"
+],
+[
+"Mới · lõi",
+"第一"
+],
+[
+"Mới · lõi",
+"旁边"
+],
+[
+"Mới · lõi",
+"中间"
+],
+[
+"Ôn",
+"大"
+],
+[
+"Ôn",
+"小"
+],
+[
+"Ôn",
+"牛奶"
+],
+[
+"Ôn",
+"白"
+]
+],
+"cum": [
+"白天鹅",
+"动物们",
+"可爱的动物",
+"在羊的旁边",
+"第一个-"
+],
+"cau": [
+"猪是第一个，马在中间。",
+"动物们很可爱。",
+"小鸭子很漂亮。",
+"牛给我们牛奶。",
+"猪是第一个，马在中间。",
+"女：谁是第一个？男：小猪是第一个。",
+"男：马在哪儿？女：马在中间。"
+]
+}
+},
+{
+"ngay": 82,
+"unit": 9,
+"label": "Ngày 82. Unit 9 · Đảo ôn ngày 77–78 – vòng Từ vựng (không hình) · Luyện đề Starters Nghe phần 3, YCT2 Đọc phần 2",
+"en": {
+"tu": [
+[
+"Ôn",
+"goat"
+],
+[
+"Ôn",
+"pig"
+],
+[
+"Ôn",
+"chicken"
+],
+[
+"Ôn",
+"cow"
+],
+[
+"Ôn",
+"sheep"
+],
+[
+"Ôn",
+"horse"
+],
+[
+"Ôn",
+"duck"
+],
+[
+"Ôn",
+"barn"
+],
+[
+"Ôn",
+"farm"
+],
+[
+"Ôn",
+"cute"
+]
+],
+"cum": [
+"on the farm",
+"in the barn",
+"oink oink",
+"moo moo",
+"baa baa",
+"quack quack"
+],
+"cau": [
+"The sheep is thin.",
+"There is a cow on our farm.",
+"This farm is ours. Their horse is old.",
+"The white duck is hers.",
+"Which animal is Anna's?",
+"The white duck is hers.",
+"Where's the hippo?",
+"It's at the zoo, not on the farm.",
+"Is the spider in the barn?",
+"Yes, it is."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"山羊"
+],
+[
+"Ôn",
+"猪"
+],
+[
+"Ôn",
+"鸡"
+],
+[
+"Ôn",
+"牛"
+],
+[
+"Ôn",
+"羊"
+],
+[
+"Ôn",
+"马"
+],
+[
+"Ôn",
+"鸭子"
+],
+[
+"Ôn",
+"农场"
+],
+[
+"Ôn",
+"谷仓"
+],
+[
+"Ôn",
+"可爱"
+]
+],
+"cum": [
+"一只猪",
+"一头牛",
+"一匹马",
+"两只羊"
+],
+"cau": [
+"这个农场是我们的。",
+"小羊很瘦。",
+"农场里有一头牛。",
+"他们的马很老。",
+"河马在哪儿？",
+"在动物园，不在农场。",
+"蜘蛛在谷仓里吗？",
+"在。",
+"白鸭子是她的，是Anna的。"
+]
+}
+},
+{
+"ngay": 83,
+"unit": 9,
+"label": "Ngày 83. Unit 9 · Đảo ôn ngày 79–80 – vòng Câu + nghe, truyện 1, PS-2 · Luyện đề Starters Nghe phần 4, YCT2 Đọc phần 3",
+"en": {
+"tu": [
+[
+"Ôn",
+"young"
+],
+[
+"Ôn",
+"mat"
+],
+[
+"Ôn",
+"fat"
+],
+[
+"Ôn",
+"thin"
+],
+[
+"Ôn",
+"old"
+],
+[
+"Ôn",
+"ugly"
+],
+[
+"Ôn",
+"pretty"
+],
+[
+"Ôn",
+"a little"
+]
+],
+"cum": [
+"very fat",
+"very thin",
+"an old horse",
+"a little duckling",
+"on the mat"
+],
+"cau": [
+"The chickens say, \"You are ugly!\"",
+"The little duckling is sad.",
+"Can you see the duckling on the mat? Colour it grey.",
+"Now the cow – colour it black and white.",
+"Colour the bee yellow.",
+"Colour the spider on the wall black."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"年轻"
+],
+[
+"Ôn",
+"垫子"
+],
+[
+"Ôn",
+"胖"
+],
+[
+"Ôn",
+"瘦"
+],
+[
+"Ôn",
+"老"
+],
+[
+"Ôn",
+"丑"
+],
+[
+"Ôn",
+"漂亮"
+],
+[
+"Ôn",
+"小"
+]
+],
+"cum": [
+"很胖",
+"很瘦",
+"很老",
+"小鸭子",
+"在垫子上"
+],
+"cau": [
+"小鸭子很难过。",
+"小鸡们说：你很丑！",
+"小鸭子很难过。",
+"有一天，它变成了一只白天鹅。",
+"垫子上的小鸭子是灰色的。牛是黑白色的。蜜蜂是黄色的。墙上的蜘蛛是黑色的。"
+]
+}
+},
+{
+"ngay": 84,
+"unit": 9,
+"label": "Ngày 84. Unit 9 · Đảo ôn ngày 81 – vòng Phản xạ, truyện 2, ôn unit, PS-3 · Luyện đề Starters Nói phần 4, YCT2 Đọc phần 4",
+"en": {
+"tu": [
+[
+"Ôn",
+"cute"
+],
+[
+"Ôn",
+"middle"
+],
+[
+"Ôn",
+"duckling"
+],
+[
+"Ôn",
+"grey"
+],
+[
+"Ôn",
+"farm"
+],
+[
+"Ôn",
+"swan"
+],
+[
+"Ôn",
+"milk"
+],
+[
+"Ôn",
+"first"
+],
+[
+"Ôn",
+"kiwi"
+],
+[
+"Ôn",
+"grape"
+]
+],
+"cum": [
+"the pig is fat and very cute",
+"the big cow gives us milk",
+"you are my friend",
+"in the middle",
+"lots of animals"
+],
+"cau": [
+"You are my friend!",
+"The little duckling is happy.",
+"Which farm is ours?",
+"The farm with the big barn is ours. Theirs is small.",
+"What's your favourite animal?",
+"A horse.",
+"Have you got a pet?",
+"Yes, a cat.",
+"Do you like hippos?",
+"Yes, I do."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"可爱"
+],
+[
+"Ôn",
+"小鸭子"
+],
+[
+"Ôn",
+"灰色"
+],
+[
+"Ôn",
+"农场"
+],
+[
+"Ôn",
+"天鹅"
+],
+[
+"Ôn",
+"第一"
+],
+[
+"Ôn",
+"中间"
+],
+[
+"Ôn",
+"牛奶"
+]
+],
+"cum": [
+"小猪胖胖很可爱",
+"大牛给我们牛奶",
+"你是我的朋友",
+"在中间"
+],
+"cau": [
+"你是我的朋友！",
+"你是我的朋友！",
+"小鸭子很高兴。",
+"你有宠物吗？",
+"有，我有一只猫。",
+"你喜欢河马吗？",
+"喜欢。",
+"你是我的朋友！"
+]
+}
+},
+{
+"ngay": 85,
+"unit": 10,
+"label": "Ngày 85. Unit 10 · Cảnh vật ban ngày (nhóm 1a) · Luyện đề Starters Nghe phần 3, YCT2 Nghe phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"tree"
+],
+[
+"Mới · lõi",
+"flower"
+],
+[
+"Mới · vòng ngoài",
+"grass"
+],
+[
+"Mới · vòng ngoài",
+"stone"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"garden"
+],
+[
+"Ôn",
+"forest"
+],
+[
+"Ôn",
+"frog"
+],
+[
+"Ôn",
+"bird"
+],
+[
+"Ôn",
+"park"
+]
+],
+"cum": [
+"a big tree",
+"a flower",
+"green grass",
+"a big stone"
+],
+"cau": [
+"What can you see?",
+"I can see a big tree.",
+"I can see a flower.",
+"The frog is on a big stone.",
+"I can see a bee on the flower.",
+"The spider is on a big stone.",
+"What can Bông see?",
+"A big tree and a bee.",
+"Where's the frog?",
+"On the stone."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"树"
+],
+[
+"Mới · lõi",
+"花"
+],
+[
+"Mới · lõi",
+"看见"
+],
+[
+"Mới · vòng ngoài",
+"草"
+],
+[
+"Mới · vòng ngoài",
+"石头"
+],
+[
+"Mới · vòng ngoài",
+"青蛙"
+],
+[
+"Ôn",
+"鸟"
+],
+[
+"Ôn",
+"公园"
+],
+[
+"Ôn",
+"绿"
+]
+],
+"cum": [
+"一棵大树",
+"一朵花",
+"绿绿的草"
+],
+"cau": [
+"我看见一棵大树。",
+"你看见什么？",
+"我看见一棵大树。",
+"我看见一朵花。",
+"一棵大树",
+"一朵花",
+"大石头"
+]
+}
+},
+{
+"ngay": 86,
+"unit": 10,
+"label": "Ngày 86. Unit 10 · Sông, núi, biển (nhóm 1b) · Luyện đề Starters Nghe phần 3, YCT2 Nghe phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"river"
+],
+[
+"Mới · lõi",
+"mountain"
+],
+[
+"Mới · lõi",
+"beach"
+],
+[
+"Mới · lõi",
+"too"
+],
+[
+"Mới · lõi",
+"jellyfish"
+],
+[
+"Mới · vòng ngoài",
+"sea"
+],
+[
+"Ôn",
+"swim"
+],
+[
+"Ôn",
+"boat"
+],
+[
+"Ôn",
+"fish"
+],
+[
+"Ôn",
+"tree"
+],
+[
+"Ôn",
+"flower"
+],
+[
+"Ôn",
+"garden"
+]
+],
+"cum": [
+"a river",
+"a mountain",
+"on the beach",
+"in the sea"
+],
+"cau": [
+"I can see a mountain. I can see a river, too.",
+"We are on the beach.",
+"The fish swim in the sea.",
+"Look! There is a jellyfish in the sea.",
+"We play on the beach. The jellyfish is in the water.",
+"Where's the jellyfish? A – on the beach, B – in the sea, C – in the river."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"河"
+],
+[
+"Mới · lõi",
+"山"
+],
+[
+"Mới · lõi",
+"还"
+],
+[
+"Mới · lõi",
+"条"
+],
+[
+"Mới · lõi",
+"海边"
+],
+[
+"Mới · lõi",
+"水母"
+],
+[
+"Mới · vòng ngoài",
+"大海"
+],
+[
+"Ôn",
+"游泳"
+],
+[
+"Ôn",
+"鱼"
+],
+[
+"Ôn",
+"树"
+],
+[
+"Ôn",
+"花"
+]
+],
+"cum": [
+"一条河",
+"一座山",
+"在海边",
+"在大海里",
+"一只水母"
+],
+"cau": [
+"我看见一座山，还看见一条河。",
+"我看见一座山。",
+"我还看见一条河。",
+"鱼在大海里游泳。",
+"我们在海边玩。水母在水里。",
+"水母在哪儿？A海边B大海里C河里",
+"我看见一座山。",
+"鱼在大海里游泳。",
+"我们在海边。",
+"鱼在大海里游泳。"
+]
+}
+},
+{
+"ngay": 87,
+"unit": 10,
+"label": "Ngày 87. Unit 10 · Bầu trời (nhóm 2a) – nối Unit 9 · Luyện đề Starters Đọc – viết phần 2, YCT2 Đọc phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"sun"
+],
+[
+"Mới · lõi",
+"moon"
+],
+[
+"Mới · lõi",
+"star"
+],
+[
+"Mới · lõi",
+"sky"
+],
+[
+"Ôn",
+"farm"
+],
+[
+"Ôn",
+"cow"
+],
+[
+"Ôn",
+"horse"
+],
+[
+"Ôn",
+"sheep"
+],
+[
+"Ôn",
+"pretty"
+],
+[
+"Ôn",
+"watermelon"
+]
+],
+"cum": [
+"in the sky",
+"the moon and the stars",
+"see the sun",
+"bright stars"
+],
+"cau": [
+"I can see the moon and the stars.",
+"The sun is in the sky."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"太阳"
+],
+[
+"Mới · lõi",
+"月亮"
+],
+[
+"Mới · lõi",
+"星星"
+],
+[
+"Mới · lõi",
+"天空"
+],
+[
+"Ôn",
+"农场"
+],
+[
+"Ôn",
+"牛"
+],
+[
+"Ôn",
+"马"
+],
+[
+"Ôn",
+"羊"
+],
+[
+"Ôn",
+"漂亮"
+]
+],
+"cum": [
+"在天空中",
+"月亮和星星",
+"看见太阳",
+"亮晶晶的星星"
+],
+"cau": [
+"太阳在天空中。",
+"我看见月亮和星星。",
+"太阳在天空中。",
+"水母在海边。",
+"月亮上有一只蜜蜂。",
+"有三颗星星。"
+]
+}
+},
+{
+"ngay": 88,
+"unit": 10,
+"label": "Ngày 88. Unit 10 · Ngày và đêm (nhóm 2b) – nối Unit 9 · Luyện đề Starters Nói phần 4, YCT口试 phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"night"
+],
+[
+"Mới · lõi",
+"in the day"
+],
+[
+"Mới · lõi",
+"at night"
+],
+[
+"Mới · vòng ngoài",
+"cloud"
+],
+[
+"Ôn",
+"cloudy"
+],
+[
+"Ôn",
+"sunny"
+],
+[
+"Ôn",
+"swan"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"chicken"
+],
+[
+"Ôn",
+"garden"
+]
+],
+"cum": [
+"in the day",
+"at night",
+"a white cloud",
+"a little cloud",
+"bright stars at night"
+],
+"cau": [
+"You can see the sun in the day.",
+"You can see the moon at night.",
+"What can you see at night?",
+"The moon and the stars.",
+"Do you like the beach?",
+"Yes, I do.",
+"Do you like the moon?",
+"Yes, I do."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"白天"
+],
+[
+"Mới · lõi",
+"可以"
+],
+[
+"Mới · vòng ngoài",
+"白云"
+],
+[
+"Mới · vòng ngoài",
+"亮晶晶"
+],
+[
+"Ôn",
+"天鹅"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"云"
+],
+[
+"Ôn",
+"胖"
+],
+[
+"Ôn",
+"鸡"
+]
+],
+"cum": [
+"在白天",
+"在晚上",
+"一朵白云",
+"可以看见"
+],
+"cau": [
+"晚上，我可以看见月亮。",
+"白天可以看见太阳。",
+"晚上可以看见月亮。",
+"白天可以看见太阳。",
+"晚上可以看见月亮。",
+"天空中有白云。"
+]
+}
+},
+{
+"ngay": 89,
+"unit": 10,
+"label": "Ngày 89. Unit 10 · Đi chơi lúc nào, ở đâu (nhóm 3, nối Unit 1, 3, 5) – ôn tuần, PS-1 · Luyện đề Starters Nghe phần 4, YCT2 Nghe phần 4",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"see"
+],
+[
+"Mới · vòng ngoài",
+"through"
+],
+[
+"Mới · vòng ngoài",
+"into"
+],
+[
+"Mới · vòng ngoài",
+"nature"
+],
+[
+"Mới · vòng ngoài",
+"pick"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"nine o'clock"
+],
+[
+"Ôn",
+"park"
+],
+[
+"Ôn",
+"mountain"
+],
+[
+"Ôn",
+"money"
+],
+[
+"Ôn",
+"silly"
+]
+],
+"cum": [
+"go to the mountain",
+"on Saturday morning",
+"at nine in the evening",
+"walk through the trees",
+"Hi!"
+],
+"cau": [
+"In the day, I can see the sun.",
+"In the evening, she can see the stars.",
+"On Saturday, we go to the mountain.",
+"We walk through the trees and into the park.",
+"Colour the jellyfish pink.",
+"Colour the bee yellow.",
+"The spider is in the tree. Colour it black."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · vòng ngoài",
+"穿过"
+],
+[
+"Mới · vòng ngoài",
+"大自然"
+],
+[
+"Mới · vòng ngoài",
+"摘"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"九点"
+],
+[
+"Ôn",
+"公园"
+],
+[
+"Ôn",
+"山"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"你说什么"
+]
+],
+"cum": [
+"去山上",
+"星期六早上",
+"晚上九点",
+"穿过树林",
+"走进公园"
+],
+"cau": [
+"星期六早上，Leo去山上。",
+"白天，我看见太阳。",
+"晚上，Bông看见星星。",
+"星期六，我们去山上。",
+"水母是粉色的。蜜蜂是黄色的。蜘蛛在树上，是黑色的。",
+"星期六你们去哪儿？A山上B九点C太阳"
+]
+}
+},
+{
+"ngay": 90,
+"unit": 10,
+"label": "Ngày 90. Unit 10 · Đảo ôn ngày 85–86 – vòng Từ vựng (không hình) · Luyện đề Starters Đọc – viết phần 2, YCT2 Đọc phần 3",
+"en": {
+"tu": [
+[
+"Ôn",
+"grass"
+],
+[
+"Ôn",
+"stone"
+],
+[
+"Ôn",
+"beach"
+],
+[
+"Ôn",
+"sea"
+],
+[
+"Ôn",
+"tree"
+],
+[
+"Ôn",
+"flower"
+],
+[
+"Ôn",
+"river"
+],
+[
+"Ôn",
+"mountain"
+]
+],
+"cum": [
+"a big tree",
+"a flower",
+"a river",
+"a mountain",
+"on the beach",
+"doesn't grow"
+],
+"cau": [
+"I can see a river.",
+"There are lots of flowers. They are not ours. They are theirs.",
+"Where's the jellyfish?",
+"It's in the sea."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"草"
+],
+[
+"Ôn",
+"石头"
+],
+[
+"Ôn",
+"大海"
+],
+[
+"Ôn",
+"海边"
+],
+[
+"Ôn",
+"树"
+],
+[
+"Ôn",
+"花"
+],
+[
+"Ôn",
+"河"
+],
+[
+"Ôn",
+"山"
+],
+[
+"Ôn",
+"看见"
+]
+],
+"cum": [
+"一棵大树",
+"一朵花",
+"一条河",
+"一座山"
+],
+"cau": [
+"我可以摘花吗？",
+"不可以！",
+"我看见一条河。",
+"山上有很多花。",
+"水母在哪儿？",
+"在大海里。",
+"花上有一只蜜蜂。",
+"水母在石头上。",
+"我看见一条河。"
+]
+}
+},
+{
+"ngay": 91,
+"unit": 10,
+"label": "Ngày 91. Unit 10 · Đảo ôn ngày 87–88 – vòng Câu + nghe, truyện 1, PS-2 · Luyện đề Starters Đọc – viết phần 5, YCT2 Đọc phần 4",
+"en": {
+"tu": [
+[
+"Ôn",
+"cloud"
+],
+[
+"Ôn",
+"sun"
+],
+[
+"Ôn",
+"moon"
+],
+[
+"Ôn",
+"star"
+],
+[
+"Ôn",
+"sky"
+],
+[
+"Ôn",
+"night"
+],
+[
+"Ôn",
+"in the day"
+],
+[
+"Ôn",
+"at night"
+]
+],
+"cum": [
+"in the sky",
+"the moon and the stars",
+"see the sun",
+"a white cloud"
+],
+"cau": [
+"You can see the sun in the day.",
+"You can see the moon at night."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"白云"
+],
+[
+"Ôn",
+"太阳"
+],
+[
+"Ôn",
+"月亮"
+],
+[
+"Ôn",
+"星星"
+],
+[
+"Ôn",
+"天空"
+],
+[
+"Ôn",
+"白天"
+],
+[
+"Ôn",
+"可以"
+]
+],
+"cum": [
+"在天空中",
+"月亮和星星",
+"看见太阳"
+],
+"cau": [
+"白天，Bông看见太阳。",
+"白天可以看见太阳。",
+"晚上可以看见月亮。"
+]
+}
+},
+{
+"ngay": 92,
+"unit": 10,
+"label": "Ngày 92. Unit 10 · Đảo ôn ngày 89 – vòng Phản xạ, truyện 2, ôn unit, PS-3 · Luyện đề Starters Nói phần 3, YCT口试 phần 3",
+"en": {
+"tu": [
+[
+"Ôn",
+"see"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"morning"
+],
+[
+"Ôn",
+"evening"
+],
+[
+"Ôn",
+"mountain"
+],
+[
+"Ôn",
+"flower"
+],
+[
+"Ôn",
+"river"
+],
+[
+"Ôn",
+"stars"
+],
+[
+"Ôn",
+"garden"
+]
+],
+"cum": [
+"the moon and the stars in the sky",
+"go to the mountain on Saturday morning",
+"go to the mountain to see the stars"
+],
+"cau": [
+"Don't pick the flowers.",
+"We love nature.",
+"What's this?",
+"It's a jellyfish.",
+"What colour is it?",
+"It's red.",
+"Do you like bees?",
+"No, I don't.",
+"They aren't ours. They are theirs."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"看见"
+],
+[
+"Ôn",
+"星期六"
+],
+[
+"Ôn",
+"早上"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"山"
+],
+[
+"Ôn",
+"花"
+],
+[
+"Ôn",
+"河"
+],
+[
+"Ôn",
+"星星"
+]
+],
+"cum": [
+"天空中的月亮和星星",
+"星期六早上去山上",
+"去山上看星星"
+],
+"cau": [
+"Bông不摘花。",
+"不要摘花。",
+"我们爱大自然。",
+"这是晚上。天空中有月亮和星星。我们在山上。"
+]
+}
+},
+{
+"ngay": 93,
+"unit": 11,
+"label": "Ngày 93. Unit 11 · Sáu vị trí quanh cái hộp (nhóm 1a) · Luyện đề Starters Nói phần 1, Đọc – viết phần 5; YCT2 Nghe phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"box"
+],
+[
+"Mới · lõi",
+"top"
+],
+[
+"Mới · lõi",
+"front"
+],
+[
+"Mới · lõi",
+"next"
+],
+[
+"Mới · lõi",
+"behind"
+],
+[
+"Ôn",
+"on"
+],
+[
+"Ôn",
+"under"
+],
+[
+"Ôn",
+"in"
+],
+[
+"Ôn",
+"me"
+],
+[
+"Ôn",
+"ball"
+],
+[
+"Ôn",
+"doll"
+]
+],
+"cum": [
+"in the box",
+"on top of the box",
+"in front of me",
+"behind me",
+"next to me"
+],
+"cau": [
+"Where is the cat?",
+"The cat is next to me.",
+"The ball is in the box.",
+"The ball is on top of the box.",
+"The ball is behind me.",
+"The box is closed. What's in it?",
+"A doll!",
+"Point to the box.",
+"Put the doll in the box.",
+"Put the teddy on top of the box."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"盒子"
+],
+[
+"Mới · lõi",
+"上边"
+],
+[
+"Mới · lõi",
+"里面"
+],
+[
+"Mới · lõi",
+"前面"
+],
+[
+"Mới · lõi",
+"后面"
+],
+[
+"Ôn",
+"上"
+],
+[
+"Ôn",
+"下"
+],
+[
+"Ôn",
+"旁边"
+],
+[
+"Ôn",
+"球"
+],
+[
+"Ôn",
+"娃娃"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"没开"
+]
+],
+"cum": [
+"在盒子里面",
+"在盒子上边",
+"我前面",
+"我后面",
+"我旁边"
+],
+"cau": [
+"球在盒子上边。",
+"猫在哪儿？猫在我旁边。",
+"球在盒子里面。",
+"球在盒子上边。",
+"球在我后面。",
+"盒子里面",
+"盒子上边",
+"我后面"
+]
+}
+},
+{
+"ngay": 94,
+"unit": 11,
+"label": "Ngày 94. Unit 11 · Gấu bông đi đâu? (nhóm 1b) · Luyện đề Starters Nghe phần 1, YCT口试 phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"teddy"
+],
+[
+"Mới · lõi",
+"put"
+],
+[
+"Mới · lõi",
+"stand"
+],
+[
+"Mới · lõi",
+"stop"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"armchair"
+],
+[
+"Ôn",
+"chair"
+],
+[
+"Ôn",
+"table"
+],
+[
+"Ôn",
+"under"
+],
+[
+"Ôn",
+"next to"
+],
+[
+"Ôn",
+"rug"
+],
+[
+"Ôn",
+"wall"
+]
+],
+"cum": [
+"put my teddy in front",
+"stand behind Leo",
+"under my chair",
+"time to stop"
+],
+"cau": [
+"I put my teddy next to me.",
+"Stand behind Leo!",
+"Stand in front of Anna!",
+"Stop!",
+"I put my teddy on the armchair.",
+"The doll is under the rug!",
+"Stand next to the wall.",
+"Who's the girl on the armchair?",
+"That's May.",
+"And the boy behind the box?",
+"He's Tom."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"小熊"
+],
+[
+"Mới · lõi",
+"放"
+],
+[
+"Mới · lõi",
+"站"
+],
+[
+"Mới · lõi",
+"停"
+],
+[
+"Ôn",
+"椅子"
+],
+[
+"Ôn",
+"桌子"
+],
+[
+"Ôn",
+"下"
+],
+[
+"Ôn",
+"旁边"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"扶手椅"
+]
+],
+"cum": [
+"放在我前面",
+"站在Leo后面",
+"放在椅子下面",
+"该停了"
+],
+"cau": [
+"Leo，站在我后面！",
+"小熊在我旁边。",
+"站在Leo后面！",
+"站在Anna前面！",
+"小熊在我旁边。",
+"站在Leo后面！",
+"球在盒子里面。",
+"球在盒子上边。"
+]
+}
+},
+{
+"ngay": 95,
+"unit": 11,
+"label": "Ngày 95. Unit 11 · Quanh ngôi nhà (nhóm 2a) – nối Unit 10 · Luyện đề Starters Nghe phần 2, YCT2 Đọc phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"house"
+],
+[
+"Mới · lõi",
+"there"
+],
+[
+"Mới · lõi",
+"near"
+],
+[
+"Mới · lõi",
+"far"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"playground"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"cupboard"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"hall"
+],
+[
+"Ôn",
+"tree"
+],
+[
+"Ôn",
+"flower"
+],
+[
+"Ôn",
+"river"
+],
+[
+"Ôn",
+"mountain"
+],
+[
+"Ôn",
+"sky"
+],
+[
+"Ôn",
+"armchair"
+]
+],
+"cum": [
+"behind our house",
+"in front of our house",
+"next to the river",
+"near our house",
+"far from the mountain"
+],
+"cau": [
+"There is a tree behind our house.",
+"There are flowers in front of our house.",
+"The playground is near our house.",
+"Our hall is clean. The cupboard is in the hall.",
+"What's the name of the street?",
+"Hill Street. H-I-double L.",
+"How many trees are behind the house?",
+"Six."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"家"
+],
+[
+"Mới · lõi",
+"我们家"
+],
+[
+"Mới · lõi",
+"有"
+],
+[
+"Mới · lõi",
+"有"
+],
+[
+"Mới · lõi",
+"近"
+],
+[
+"Mới · lõi",
+"远"
+],
+[
+"Ôn",
+"树"
+],
+[
+"Ôn",
+"花"
+],
+[
+"Ôn",
+"河"
+],
+[
+"Ôn",
+"山"
+],
+[
+"Ôn",
+"天空"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"操场"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"门厅"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"柜子"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"干净"
+]
+],
+"cum": [
+"我们家后面",
+"我们家前面",
+"在河旁边",
+"离家很近",
+"离山很远"
+],
+"cau": [
+"家后面有一棵树。",
+"我们家后面有树。",
+"我们家前面有花。",
+"家后面有几棵树？",
+"六棵。"
+]
+}
+},
+{
+"ngay": 96,
+"unit": 11,
+"label": "Ngày 96. Unit 11 · Mèo ở đâu? (nhóm 2b) – nối Unit 10 · Luyện đề Starters Đọc – viết phần 3, YCT2 Đọc phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"in the tree"
+],
+[
+"Mới · vòng ngoài",
+"floor"
+],
+[
+"Mới · vòng ngoài",
+"fine"
+],
+[
+"Ôn",
+"cat"
+],
+[
+"Ôn",
+"dog"
+],
+[
+"Ôn",
+"river"
+],
+[
+"Ôn",
+"stars"
+],
+[
+"Ôn",
+"moon"
+],
+[
+"Ôn",
+"playground"
+],
+[
+"Ôn",
+"cupboard"
+],
+[
+"Ôn",
+"hall"
+]
+],
+"cum": [
+"in the tree",
+"next to the river",
+"on the floor",
+"on the first floor"
+],
+"cau": [
+"The cat is in the tree.",
+"The cat is next to the river.",
+"The dog is on the floor.",
+"How are you?",
+"I'm fine, thank you.",
+"Are you busy?",
+"No, I'm not busy. Let's look again!",
+"The shop is closed.",
+"We live on the first floor. How do you spell floor?",
+"F-L-double O-R.",
+"Is the cat on the wall?",
+"No, it's in the tree."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"忙"
+],
+[
+"Mới · lõi",
+"树上"
+],
+[
+"Mới · vòng ngoài",
+"再"
+],
+[
+"Mới · vòng ngoài",
+"地上"
+],
+[
+"Ôn",
+"猫"
+],
+[
+"Ôn",
+"狗"
+],
+[
+"Ôn",
+"河"
+],
+[
+"Ôn",
+"月亮"
+],
+[
+"Ôn",
+"星星"
+]
+],
+"cum": [
+"在树上",
+"在河旁边",
+"在地上",
+"在二楼",
+"一楼"
+],
+"cau": [
+"猫在树上。",
+"猫在树上。",
+"猫在河旁边。",
+"狗在地上。",
+"猫在墙上吗？",
+"不在，它在树上。"
+]
+}
+},
+{
+"ngay": 97,
+"unit": 11,
+"label": "Ngày 97. Unit 11 · Có gì ở đâu (nhóm 3, nối Unit 5 và Little Seed) – ôn tuần, PS-1 · Luyện đề Starters Nghe phần 3, YCT2 Nghe phần 3",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"between"
+],
+[
+"Mới · vòng ngoài",
+"over there"
+],
+[
+"Mới · vòng ngoài",
+"hide"
+],
+[
+"Mới · vòng ngoài",
+"behind the door"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"classmate"
+],
+[
+"Ôn",
+"sofa"
+],
+[
+"Ôn",
+"window"
+],
+[
+"Ôn",
+"where"
+],
+[
+"Ôn",
+"look"
+],
+[
+"Ôn",
+"chair"
+],
+[
+"Ôn",
+"bed"
+],
+[
+"Ôn",
+"playground"
+]
+],
+"cum": [
+"behind our house",
+"there is a tree",
+"under the chair",
+"between the sofa and the bed"
+],
+"cau": [
+"There is a tree behind our house.",
+"There are flowers in front of our house.",
+"There is a river next to our house.",
+"The cat is between the sofa and the bed.",
+"My classmate Leo hides behind the door.",
+"There is a playground between the school and our house.",
+"Where's the cat?",
+"It's between the armchair and the cupboard."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · vòng ngoài",
+"那儿"
+],
+[
+"Mới · vòng ngoài",
+"在中间"
+],
+[
+"Mới · vòng ngoài",
+"门后面"
+],
+[
+"Mới · vòng ngoài",
+"躲"
+],
+[
+"Ôn",
+"沙发"
+],
+[
+"Ôn",
+"哪儿"
+],
+[
+"Ôn",
+"看"
+],
+[
+"Ôn",
+"椅子"
+],
+[
+"Ôn",
+"床"
+],
+[
+"Ôn",
+"操场"
+]
+],
+"cum": [
+"我们家后面",
+"有树",
+"椅子下面",
+"沙发和床中间",
+"躲在门后面"
+],
+"cau": [
+"小熊在沙发和床中间。",
+"我们家后面有树。",
+"我们家前面有花。",
+"我们家旁边有一条河。",
+"猫在沙发和床中间。",
+"女：猫在哪儿？男：猫在沙发和床中间。"
+]
+}
+},
+{
+"ngay": 98,
+"unit": 11,
+"label": "Ngày 98. Unit 11 · Đảo ôn ngày 93–94 – vòng Từ vựng (không hình) · Luyện đề Starters Đọc – viết phần 1, YCT2 Nghe phần 4",
+"en": {
+"tu": [
+[
+"Ôn",
+"box"
+],
+[
+"Ôn",
+"top"
+],
+[
+"Ôn",
+"front"
+],
+[
+"Ôn",
+"next"
+],
+[
+"Ôn",
+"behind"
+],
+[
+"Ôn",
+"teddy"
+],
+[
+"Ôn",
+"put"
+],
+[
+"Ôn",
+"stand"
+],
+[
+"Ôn",
+"stop"
+],
+[
+"Ôn",
+"armchair"
+],
+[
+"Ôn",
+"playground"
+],
+[
+"Ôn",
+"cupboard"
+],
+[
+"Ôn",
+"hall"
+],
+[
+"Ôn",
+"classmate"
+]
+],
+"cum": [
+"in front of me",
+"behind me",
+"next to me",
+"next to you",
+"on top of the box"
+],
+"cau": [
+"The teddy bear is under the chair.",
+"The teddy bear is in the box.",
+"Our teddy is on top of the box."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"里面"
+],
+[
+"Ôn",
+"盒子"
+],
+[
+"Ôn",
+"上边"
+],
+[
+"Ôn",
+"前面"
+],
+[
+"Ôn",
+"后面"
+],
+[
+"Ôn",
+"小熊"
+],
+[
+"Ôn",
+"放"
+],
+[
+"Ôn",
+"站"
+],
+[
+"Ôn",
+"停"
+]
+],
+"cum": [
+"我前面",
+"我后面",
+"我旁边",
+"你旁边"
+],
+"cau": [
+"小熊在盒子里。",
+"小熊在椅子下面。",
+"小熊在盒子里。",
+"我们的小熊在盒子上边。",
+"这是地毯。",
+"这是娃娃。",
+"这是墙。",
+"这是扶手椅，不是盒子。",
+"小熊在哪儿？A盒子里B很忙C再见",
+"小熊在椅子下面。"
+]
+}
+},
+{
+"ngay": 99,
+"unit": 11,
+"label": "Ngày 99. Unit 11 · Đảo ôn ngày 95–96 – vòng Câu + nghe, truyện 1, PS-2 · Luyện đề Starters Đọc – viết phần 4, YCT2 Đọc phần 4",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"floor"
+],
+[
+"Ôn",
+"far"
+],
+[
+"Ôn",
+"fine"
+],
+[
+"Ôn",
+"house"
+],
+[
+"Ôn",
+"there"
+],
+[
+"Ôn",
+"near"
+],
+[
+"Ôn",
+"cat"
+],
+[
+"Ôn",
+"tree"
+]
+],
+"cum": [
+"in the tree",
+"next to the river",
+"in front of our house",
+"behind our house"
+],
+"cau": [
+"Look! The cat is in the tree!",
+"This is our house."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"远"
+],
+[
+"Ôn",
+"地上"
+],
+[
+"Ôn",
+"家"
+],
+[
+"Ôn",
+"近"
+],
+[
+"Ôn",
+"很好"
+],
+[
+"Ôn",
+"树上"
+],
+[
+"Ôn",
+"猫"
+]
+],
+"cum": [
+"在树上",
+"在河旁边",
+"我们家前面"
+],
+"cau": [
+"我们家后面有一棵大树。",
+"看！猫在树上！",
+"这是我们家。",
+"我住在一座大房子里。地上有地毯。我的小熊在扶手椅上。柜子在门厅里。",
+"狗在树后面。猫在狗的旁边。"
+]
+}
+},
+{
+"ngay": 100,
+"unit": 11,
+"label": "Ngày 100. Unit 11 · Đảo ôn ngày 97 – vòng Phản xạ, truyện 2, ôn unit, PS-3 · Luyện đề Starters Nói phần 4, YCT口试 phần 2",
+"en": {
+"tu": [
+[
+"Ôn",
+"chair"
+],
+[
+"Ôn",
+"between"
+],
+[
+"Ôn",
+"where"
+],
+[
+"Ôn",
+"look"
+],
+[
+"Ôn",
+"park"
+],
+[
+"Ôn",
+"shop"
+],
+[
+"Ôn",
+"school"
+],
+[
+"Ôn",
+"garden"
+],
+[
+"Ôn",
+"floor"
+]
+],
+"cum": [
+"there is a big tree behind our house",
+"put my teddy next to me",
+"where is the cat"
+],
+"cau": [
+"There is a shop in front of the park.",
+"Where do you live?",
+"Is there a playground near your house?",
+"Yes, there is.",
+"Who is your classmate?",
+"Anna."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"中间"
+],
+[
+"Ôn",
+"椅子"
+],
+[
+"Ôn",
+"哪儿"
+],
+[
+"Ôn",
+"旁边"
+],
+[
+"Ôn",
+"公园"
+],
+[
+"Ôn",
+"商店"
+],
+[
+"Ôn",
+"学校"
+]
+],
+"cum": [
+"我们家后面有一棵大树",
+"小熊在我旁边",
+"猫在哪儿"
+],
+"cau": [
+"公园前面有商店。",
+"学校旁边有公园。",
+"你住在哪儿？",
+"你家附近有操场吗？",
+"有。",
+"你的同学是谁？",
+"是Anna。",
+"你家前面有什么？",
+"有花。",
+"学校近吗？",
+"很近。",
+"你的小熊在哪儿？",
+"在床上。"
+]
+}
+},
+{
+"ngay": 101,
+"unit": 12,
+"label": "Ngày 101. Unit 12 · Món ăn nhà hàng (nhóm 1a) · Luyện đề Starters Nghe phần 4, YCT2 Nghe phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"dumpling"
+],
+[
+"Mới · lõi",
+"soup"
+],
+[
+"Mới · lõi",
+"meat"
+],
+[
+"Mới · vòng ngoài",
+"vegetable"
+],
+[
+"Mới · vòng ngoài",
+"bowl"
+],
+[
+"Ôn",
+"food"
+],
+[
+"Ôn",
+"noodles"
+],
+[
+"Ôn",
+"rice"
+],
+[
+"Ôn",
+"chicken"
+],
+[
+"Ôn",
+"eat"
+],
+[
+"Ôn",
+"classmate"
+],
+[
+"Nghe làm quen (tranh)",
+"steamed bun"
+]
+],
+"cum": [
+"would like",
+"eat noodles",
+"eat dumplings",
+"a bowl of soup",
+"meat and vegetables"
+],
+"cau": [
+"What would you like to eat?",
+"I'd like noodles, please.",
+"I'd like a bowl of soup.",
+"I'd like meat and vegetables.",
+"The restaurant is closed on Monday.",
+"I'd like sausages and peas, please.",
+"I don't want onions!",
+"Look! Steamed buns!",
+"I'd like a steamed bun, please.",
+"Colour the sausage brown.",
+"Colour the peas green.",
+"Colour the lemon yellow."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"饺子"
+],
+[
+"Mới · lõi",
+"汤"
+],
+[
+"Mới · lõi",
+"肉"
+],
+[
+"Mới · lõi",
+"鸡肉"
+],
+[
+"Mới · vòng ngoài",
+"蔬菜"
+],
+[
+"Ôn",
+"面条"
+],
+[
+"Ôn",
+"米饭"
+],
+[
+"Ôn",
+"吃"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"洋葱"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"包子"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"香肠"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"豌豆"
+]
+],
+"cum": [
+"吃面条",
+"吃饺子",
+"吃米饭",
+"喝汤",
+"一碗汤",
+"吃肉和蔬菜"
+],
+"cau": [
+"我想吃饺子。",
+"你想吃什么？",
+"我想吃面条。",
+"我想喝汤。",
+"我想吃肉和蔬菜。",
+"香肠是棕色的。豌豆是绿色的。柠檬是黄色的。",
+"一碗汤",
+"鸡肉和蔬菜",
+"吃饺子"
+]
+}
+},
+{
+"ngay": 102,
+"unit": 12,
+"label": "Ngày 102. Unit 12 · Ở nhà hàng: thực đơn, đũa, người phục vụ (nhóm 1b) · Luyện đề Starters Nghe phần 3, YCT2 Nghe phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"menu"
+],
+[
+"Mới · lõi",
+"chopsticks"
+],
+[
+"Mới · lõi",
+"waiter"
+],
+[
+"Mới · lõi",
+"want"
+],
+[
+"Mới · vòng ngoài",
+"sweets"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"chocolate"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"lemon"
+],
+[
+"Ôn",
+"milk"
+],
+[
+"Ôn",
+"juice"
+],
+[
+"Ôn",
+"drink"
+],
+[
+"Ôn",
+"water"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"hall"
+],
+[
+"Ôn",
+"floor"
+]
+],
+"cum": [
+"drink juice",
+"use chopsticks",
+"the menu, please",
+"some sweets",
+"a cup of tea"
+],
+"cau": [
+"What would you like to drink?",
+"I'd like juice, please.",
+"The menu, please.",
+"I want some sweets!",
+"Would you like some chocolate?",
+"I'd like a cup of tea with lemon.",
+"What would Anna like?",
+"Sausages and peas."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"果汁"
+],
+[
+"Mới · lõi",
+"菜单"
+],
+[
+"Mới · lõi",
+"筷子"
+],
+[
+"Mới · lõi",
+"服务员"
+],
+[
+"Mới · lõi",
+"茶"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"柠檬"
+],
+[
+"Ôn",
+"牛奶"
+],
+[
+"Ôn",
+"喝"
+],
+[
+"Ôn",
+"吃"
+],
+[
+"Ôn",
+"水"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"巧克力"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"香肠"
+],
+[
+"Nghe làm quen (có tranh, không kiểm tra)",
+"豌豆"
+]
+],
+"cum": [
+"喝果汁",
+"用筷子",
+"请给我菜单",
+"一杯茶"
+],
+"cau": [
+"Leo喝果汁。",
+"你想喝什么？",
+"我想喝果汁。",
+"请给我菜单。",
+"Anna想吃什么？",
+"香肠和豌豆。",
+"我想喝果汁。",
+"请给我菜单。",
+"服务员很忙。",
+"请给我菜单。"
+]
+}
+},
+{
+"ngay": 103,
+"unit": 12,
+"label": "Ngày 103. Unit 12 · Lịch sự khi gọi món (nhóm 2a) – nối Unit 11 · Luyện đề Starters Đọc – viết phần 4, YCT2 Đọc phần 1",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"please"
+],
+[
+"Mới · lõi",
+"give"
+],
+[
+"Mới · lõi",
+"here"
+],
+[
+"Mới · lõi",
+"ask"
+],
+[
+"Mới · lõi",
+"help"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"in front of"
+],
+[
+"Ôn",
+"put"
+],
+[
+"Ôn",
+"table"
+],
+[
+"Ôn",
+"box"
+],
+[
+"Ôn",
+"next to"
+],
+[
+"Ôn",
+"chocolate"
+],
+[
+"Ôn",
+"lemon"
+]
+],
+"cum": [
+"here you are",
+"give me the menu",
+"help me, please",
+"put it on the table"
+],
+"cau": [
+"Here you are.",
+"Thank you!",
+"Can you help me, please?",
+"The waiter asks, \"What would you like?\"",
+"Please clean the table.",
+"The bowl is clean.",
+"Here you are – sausages and onions."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"请"
+],
+[
+"Mới · lõi",
+"问"
+],
+[
+"Mới · lõi",
+"用"
+],
+[
+"Mới · vòng ngoài",
+"教"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"帮"
+],
+[
+"Ôn",
+"桌子"
+],
+[
+"Ôn",
+"放"
+],
+[
+"Ôn",
+"盒子"
+],
+[
+"Ôn",
+"旁边"
+],
+[
+"Ôn",
+"前面"
+],
+[
+"Ôn",
+"柠檬"
+]
+],
+"cum": [
+"给你",
+"请给我",
+"请问",
+"放在桌子上"
+],
+"cau": [
+"给你。",
+"谢谢！",
+"给你。",
+"谢谢！",
+"请问，你想吃什么？",
+"服务员问：你想吃什么？",
+"很多人喜欢吃香肠。香肠可以和豌豆或者洋葱一起吃。"
+]
+}
+},
+{
+"ngay": 104,
+"unit": 12,
+"label": "Ngày 104. Unit 12 · Con muốn gì? (nhóm 2b) – nối Unit 11 · Luyện đề Starters Nghe phần 2, YCT2 Đọc phần 4",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"would"
+],
+[
+"Mới · lõi",
+"him"
+],
+[
+"Mới · vòng ngoài",
+"will"
+],
+[
+"Mới · vòng ngoài",
+"much"
+],
+[
+"Ôn",
+"near"
+],
+[
+"Ôn",
+"stand"
+],
+[
+"Ôn",
+"stop"
+],
+[
+"Ôn",
+"top"
+],
+[
+"Ôn",
+"teddy"
+],
+[
+"Ôn",
+"classmate"
+],
+[
+"Ôn",
+"in front of"
+]
+],
+"cum": [
+"I'd like juice",
+"thank you very much",
+"I will help him",
+"on top of the rice"
+],
+"cau": [
+"I'd like juice, please.",
+"Thank you very much!",
+"Leo can't use chopsticks. I will help him.",
+"The chicken is on top of the rice.",
+"Thank you very much for the lemon tea.",
+"How much is the chocolate?",
+"What's the waiter's name?",
+"Matt. M-A-double T.",
+"How many bowls of soup?",
+"Four.",
+"We eat and we are very happy."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · lõi",
+"想"
+],
+[
+"Mới · lõi",
+"来"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"一碗"
+],
+[
+"Ôn",
+"站"
+],
+[
+"Ôn",
+"停"
+],
+[
+"Ôn",
+"给"
+],
+[
+"Ôn",
+"他"
+],
+[
+"Ôn",
+"上边"
+],
+[
+"Ôn",
+"小熊"
+],
+[
+"Ôn",
+"近"
+]
+],
+"cum": [
+"我想喝果汁",
+"太谢谢你了",
+"一碗米饭",
+"很开心"
+],
+"cau": [
+"我想喝果汁。",
+"我想喝果汁。",
+"鸡肉在米饭上边。",
+"我们很开心。"
+]
+}
+},
+{
+"ngay": 105,
+"unit": 12,
+"label": "Ngày 105. Unit 12 · Đi ăn nhà hàng (nhóm 3, nối Unit 5 và Unit 6) – ôn tuần, PS-1 · Luyện đề Starters Đọc – viết phần 3, YCT2 Đọc phần 2",
+"en": {
+"tu": [
+[
+"Mới · lõi",
+"meatballs"
+],
+[
+"Mới · vòng ngoài",
+"potato"
+],
+[
+"Mới · vòng ngoài",
+"pie"
+],
+[
+"Mới · vòng ngoài",
+"lemonade"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"pie"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"lemonade"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"chef"
+],
+[
+"Ôn",
+"thank you"
+],
+[
+"Ôn",
+"eat"
+],
+[
+"Ôn",
+"drink"
+],
+[
+"Ôn",
+"chocolate"
+]
+],
+"cum": [
+"go to a restaurant",
+"meatballs and potatoes",
+"an apple pie",
+"a glass of lemonade",
+"what would you like"
+],
+"cau": [
+"The waiter asks, \"What would you like to eat?\"",
+"We go to a restaurant to eat.",
+"Here you are.",
+"Thank you!",
+"I'd like meatballs and peas, please.",
+"Leo doesn't eat meat. He'd like a potato pie."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · vòng ngoài",
+"肉丸"
+],
+[
+"Mới · vòng ngoài",
+"土豆"
+],
+[
+"Mới · vòng ngoài",
+"柠檬水"
+],
+[
+"Mới · vòng ngoài",
+"苹果派"
+],
+[
+"Ôn",
+"饭店"
+],
+[
+"Ôn",
+"厨师"
+],
+[
+"Ôn",
+"谢谢"
+],
+[
+"Ôn",
+"喝"
+],
+[
+"Ôn",
+"吃"
+],
+[
+"Ôn",
+"帮"
+],
+[
+"Ôn",
+"一碗"
+]
+],
+"cum": [
+"去饭店",
+"谢谢你",
+"想吃什么",
+"吃肉丸",
+"一个苹果派"
+],
+"cau": [
+"Anna想吃肉丸和土豆。",
+"服务员问：你们想吃什么？",
+"我们去饭店吃饭。",
+"给你。",
+"谢谢！"
+]
+}
+},
+{
+"ngay": 106,
+"unit": 12,
+"label": "Ngày 106. Unit 12 · Đảo ôn ngày 101–102 – vòng Từ vựng (không hình) · Luyện đề Starters Nghe phần 1, YCT2 Nghe phần 4",
+"en": {
+"tu": [
+[
+"Ôn",
+"dumpling"
+],
+[
+"Ôn",
+"vegetable"
+],
+[
+"Ôn",
+"bowl"
+],
+[
+"Ôn",
+"steamed bun"
+],
+[
+"Ôn",
+"soup"
+],
+[
+"Ôn",
+"meat"
+],
+[
+"Ôn",
+"menu"
+],
+[
+"Ôn",
+"chopsticks"
+],
+[
+"Ôn",
+"waiter"
+],
+[
+"Ôn",
+"want"
+],
+[
+"Ôn",
+"sweets"
+],
+[
+"Ôn",
+"floor"
+],
+[
+"Ôn",
+"in front of"
+],
+[
+"Ôn",
+"pie"
+]
+],
+"cum": [
+"eat noodles",
+"eat dumplings",
+"a bowl of soup",
+"use chopsticks",
+"the menu, please",
+"drink"
+],
+"cau": [
+"I'd like dumplings.",
+"I'd like a steamed bun.",
+"I don't want chicken. I'd like vegetables.",
+"How much is the soup?",
+"It's ten.",
+"The girl with the meatballs is Kim.",
+"The boy with the sausages is Nick.",
+"The man with the onion soup is Mr Lee."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"碗"
+],
+[
+"Ôn",
+"包子"
+],
+[
+"Ôn",
+"饺子"
+],
+[
+"Ôn",
+"汤"
+],
+[
+"Ôn",
+"鸡肉"
+],
+[
+"Ôn",
+"蔬菜"
+],
+[
+"Ôn",
+"肉"
+],
+[
+"Ôn",
+"果汁"
+],
+[
+"Ôn",
+"菜单"
+],
+[
+"Ôn",
+"筷子"
+],
+[
+"Ôn",
+"服务员"
+],
+[
+"Ôn",
+"茶"
+],
+[
+"Ôn",
+"柠檬"
+]
+],
+"cum": [
+"吃面条",
+"吃饺子",
+"喝汤",
+"用筷子",
+"喝汤,果汁,茶"
+],
+"cau": [
+"我不想吃鸡肉，我想吃蔬菜。",
+"我想吃饺子。",
+"我不想吃鸡肉，我想吃蔬菜。",
+"汤多少钱？",
+"十块。",
+"你想吃什么？A饺子B星期一C很近",
+"我想吃饺子。"
+]
+}
+},
+{
+"ngay": 107,
+"unit": 12,
+"label": "Ngày 107. Unit 12 · Đảo ôn ngày 103–104 – vòng Câu + nghe, truyện 1, PS-2 · Luyện đề Starters Đọc – viết phần 5, YCT2 Đọc phần 3",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"would like"
+],
+[
+"Ôn",
+"ask"
+],
+[
+"Ôn",
+"help"
+],
+[
+"Ôn",
+"will"
+],
+[
+"Ôn",
+"please"
+],
+[
+"Ôn",
+"give"
+],
+[
+"Ôn",
+"here"
+],
+[
+"Ôn",
+"him"
+],
+[
+"Ôn",
+"lemon"
+],
+[
+"Ôn",
+"lemonade"
+]
+],
+"cum": [
+"here you are",
+"help me, please",
+"I'd like juice",
+"thank you very much"
+],
+"cau": [
+"Leo can't use chopsticks.",
+"Xiaomei helps him."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"请"
+],
+[
+"Ôn",
+"问"
+],
+[
+"Ôn",
+"用"
+],
+[
+"Ôn",
+"帮"
+],
+[
+"Ôn",
+"想"
+],
+[
+"Ôn",
+"给"
+],
+[
+"Ôn",
+"一碗"
+]
+],
+"cum": [
+"给你",
+"请给我菜单",
+"我想喝果汁"
+],
+"cau": [
+"服务员问：你们想吃什么？",
+"Leo不会用筷子。",
+"Xiaomei帮他。"
+]
+}
+},
+{
+"ngay": 108,
+"unit": 12,
+"label": "Ngày 108. Unit 12 · Đảo ôn ngày 105 – vòng Phản xạ, truyện 2, ôn unit và cả khóa, PS-3 · Luyện đề Starters Nói phần 2, YCT口试 phần 3",
+"en": {
+"tu": [
+[
+"Ôn",
+"meatballs"
+],
+[
+"Ôn",
+"potato"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"chef"
+],
+[
+"Ôn",
+"bus"
+],
+[
+"Ôn",
+"lemonade"
+],
+[
+"Ôn",
+"menu"
+],
+[
+"Ôn",
+"would like"
+],
+[
+"Ôn",
+"pie"
+]
+],
+"cum": [
+"I'd like noodles",
+"the menu, please",
+"eat dumplings with chopsticks",
+"go to a restaurant"
+],
+"cau": [
+"Anna doesn't eat meat. She'd like vegetables and peas.",
+"What's the man eating?",
+"Meatballs.",
+"How many lemons are there?",
+"Two.",
+"What colour is the sausage?",
+"Brown."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"肉丸"
+],
+[
+"Ôn",
+"土豆"
+],
+[
+"Ôn",
+"饭店"
+],
+[
+"Ôn",
+"厨师"
+],
+[
+"Ôn",
+"公共汽车"
+],
+[
+"Ôn",
+"柠檬水"
+],
+[
+"Ôn",
+"菜单"
+],
+[
+"Ôn",
+"碗"
+]
+],
+"cum": [
+"我想吃面条",
+"请给我菜单",
+"用筷子吃饺子",
+"去饭店"
+],
+"cau": [
+"Leo不会用筷子，Xiaomei帮他。",
+"菜单：鸡肉、汤、蔬菜。Anna不吃肉。她不想喝汤。",
+"这个人在吃什么？",
+"肉丸。",
+"有几个柠檬？",
+"两个。",
+"香肠是什么颜色的？",
+"棕色的。",
+"这是饭店。服务员给我们菜单。爸爸想喝茶，我想吃饺子。"
+]
+}
+},
+{
+"ngay": 109,
+"unit": "",
+"label": "Ngày 109. Cuối khóa · Ôn toàn khóa 1: thứ, ngày tháng, một ngày của em (Unit 1–3) · Đề luyện chia phần (≤30 phút): Starters Nghe phần 1–2, YCT2 Nghe phần 1–2",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"closed"
+],
+[
+"Ôn",
+"Monday"
+],
+[
+"Ôn",
+"week"
+],
+[
+"Ôn",
+"calendar"
+],
+[
+"Ôn",
+"January"
+],
+[
+"Ôn",
+"birthday"
+],
+[
+"Ôn",
+"card"
+],
+[
+"Ôn",
+"get up"
+],
+[
+"Ôn",
+"breakfast"
+],
+[
+"Ôn",
+"lunch"
+],
+[
+"Ôn",
+"dinner"
+],
+[
+"Ôn",
+"sleep"
+],
+[
+"Ôn",
+"classmate"
+],
+[
+"Ôn",
+"playground"
+],
+[
+"Ôn",
+"Saturday"
+],
+[
+"Ôn",
+"Sunday"
+],
+[
+"Ôn",
+"weekend"
+],
+[
+"Ôn",
+"o'clock"
+],
+[
+"Ôn",
+"December"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"school"
+]
+],
+"cum": [
+"look at the calendar",
+"on Monday morning",
+"my birthday is June 8th",
+"get up at seven o'clock",
+"go to sleep"
+],
+"cau": [
+"What day is it today?",
+"It's Monday.",
+"What time is it?",
+"It's seven o'clock.",
+"When is your birthday?",
+"My birthday is June 8th.",
+"I get up at seven o'clock in the morning.",
+"Look at the playground. The girl with the basketball is Sue.",
+"The boy on the skateboard is Dan. He loves skateboarding.",
+"My classmate Kim can throw the ball.",
+"What's your classmate's name?",
+"Bill. B-I-double L.",
+"How old is he?",
+"Seven.",
+"What day is the playground closed?",
+"Sunday."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"星期一"
+],
+[
+"Ôn",
+"日历"
+],
+[
+"Ôn",
+"时间"
+],
+[
+"Ôn",
+"几点"
+],
+[
+"Ôn",
+"生日"
+],
+[
+"Ôn",
+"卡片"
+],
+[
+"Ôn",
+"起床"
+],
+[
+"Ôn",
+"早饭"
+],
+[
+"Ôn",
+"午饭"
+],
+[
+"Ôn",
+"睡觉"
+],
+[
+"Ôn",
+"星期天"
+],
+[
+"Ôn",
+"礼物"
+]
+],
+"cum": [
+"看日历",
+"星期一早上",
+"六月八号",
+"七点起床",
+"晚上九点睡觉"
+],
+"cau": [
+"Bông早上七点起床。",
+"今天星期几？今天星期一。",
+"现在几点？现在七点。",
+"你的生日是几月几号？我的生日是六月八号。",
+"我早上七点起床。",
+"看操场！女孩是Sue，她有一个篮球。",
+"操场星期天关门。",
+"星期一早上",
+"七点起床",
+"看日历",
+"今天星期一。",
+"我的生日是六月八号。",
+"我早上七点起床。"
+]
+}
+},
+{
+"ngay": 110,
+"unit": "",
+"label": "Ngày 110. Cuối khóa · Ôn toàn khóa 2: sở thích, nơi chốn, nghề nghiệp (Unit 4–6) · Đề luyện chia phần (≤30 phút): Starters Nghe phần 3–4, YCT2 Nghe phần 3–4",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"skateboarding"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"throw"
+],
+[
+"Ôn",
+"hobby"
+],
+[
+"Ôn",
+"sing"
+],
+[
+"Ôn",
+"draw"
+],
+[
+"Ôn",
+"music"
+],
+[
+"Ôn",
+"piano"
+],
+[
+"Ôn",
+"shop"
+],
+[
+"Ôn",
+"cinema"
+],
+[
+"Ôn",
+"library"
+],
+[
+"Ôn",
+"hospital"
+],
+[
+"Ôn",
+"doctor"
+],
+[
+"Ôn",
+"nurse"
+],
+[
+"Ôn",
+"driver"
+],
+[
+"Ôn",
+"farmer"
+],
+[
+"Ôn",
+"student"
+],
+[
+"Ôn",
+"basketball"
+],
+[
+"Ôn",
+"guitar"
+],
+[
+"Ôn",
+"dance"
+],
+[
+"Ôn",
+"read"
+],
+[
+"Ôn",
+"park"
+],
+[
+"Ôn",
+"zoo"
+],
+[
+"Ôn",
+"restaurant"
+],
+[
+"Ôn",
+"chef"
+],
+[
+"Ôn",
+"sport"
+],
+[
+"Ôn",
+"badminton"
+]
+],
+"cum": [
+"like singing",
+"go to the park",
+"buy things",
+"work at a hospital",
+"is a chef"
+],
+"cau": [
+"What is your hobby?",
+"I like singing.",
+"Where are you going?",
+"I go to the park.",
+"What does your dad do?",
+"He is a doctor. He works at a hospital.",
+"What's Leo's favourite sport?",
+"Badminton.",
+"What can Anna play?",
+"The guitar.",
+"Where does Ben go skateboarding?",
+"In the park.",
+"Colour the basketball orange.",
+"The boy is throwing a ball. Colour it red.",
+"Colour the guitar brown."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"爱好"
+],
+[
+"Ôn",
+"唱歌"
+],
+[
+"Ôn",
+"画画"
+],
+[
+"Ôn",
+"看书"
+],
+[
+"Ôn",
+"商店"
+],
+[
+"Ôn",
+"医院"
+],
+[
+"Ôn",
+"医生"
+],
+[
+"Ôn",
+"司机"
+],
+[
+"Ôn",
+"学生"
+],
+[
+"Ôn",
+"跳舞"
+],
+[
+"Ôn",
+"公园"
+],
+[
+"Ôn",
+"动物园"
+],
+[
+"Ôn",
+"饭店"
+],
+[
+"Ôn",
+"厨师"
+]
+],
+"cum": [
+"喜欢唱歌",
+"去公园",
+"买东西",
+"在医院工作",
+"是厨师"
+],
+"cau": [
+"她妈妈是医生，在医院工作。",
+"你的爱好是什么？我喜欢唱歌。",
+"你去哪儿？我去公园。",
+"你爸爸做什么工作？他是医生，他在医院工作。",
+"Leo喜欢什么运动？",
+"羽毛球。",
+"Ben在哪儿玩滑板？",
+"在公园。",
+"篮球是橙色的。",
+"女：你的爱好是什么？男：我喜欢画画。",
+"你爸爸做什么工作？A医生B公园C星期天",
+"我喜欢唱歌。"
+]
+}
+},
+{
+"ngay": 111,
+"unit": "",
+"label": "Ngày 111. Cuối khóa · Ôn toàn khóa 3: phương tiện, sở thú, nông trại (Unit 7–9) · Đề luyện chia phần (≤30 phút): Starters Đọc – viết phần 1–3, YCT2 Đọc phần 1–2",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"clean"
+],
+[
+"Ôn",
+"car"
+],
+[
+"Ôn",
+"bike"
+],
+[
+"Ôn",
+"train"
+],
+[
+"Ôn",
+"plane"
+],
+[
+"Ôn",
+"motorbike"
+],
+[
+"Ôn",
+"taxi"
+],
+[
+"Ôn",
+"ship"
+],
+[
+"Ôn",
+"elephant"
+],
+[
+"Ôn",
+"giraffe"
+],
+[
+"Ôn",
+"tiger"
+],
+[
+"Ôn",
+"snake"
+],
+[
+"Ôn",
+"zebra"
+],
+[
+"Ôn",
+"pig"
+],
+[
+"Ôn",
+"cow"
+],
+[
+"Ôn",
+"sheep"
+],
+[
+"Ôn",
+"horse"
+],
+[
+"Ôn",
+"chicken"
+],
+[
+"Ôn",
+"duck"
+],
+[
+"Ôn",
+"hippo"
+],
+[
+"Ôn",
+"spider"
+],
+[
+"Ôn",
+"bee"
+],
+[
+"Ôn",
+"wall"
+],
+[
+"Ôn",
+"bus"
+],
+[
+"Ôn",
+"lion"
+],
+[
+"Ôn",
+"jellyfish"
+]
+],
+"cum": [
+"take a bus",
+"ride a bike",
+"take a train to Beijing",
+"have got a long neck",
+"on the farm"
+],
+"cau": [
+"How do you go to school?",
+"I take a bus.",
+"The giraffe is tall. Its neck is long.",
+"The pig is fat. The sheep is thin.",
+"What animal is this?",
+"This is a horse.",
+"The hippo is in the water.",
+"The horse is clean.",
+"There is a spider on the wall."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"自行车"
+],
+[
+"Ôn",
+"火车"
+],
+[
+"Ôn",
+"飞机"
+],
+[
+"Ôn",
+"摩托车"
+],
+[
+"Ôn",
+"大象"
+],
+[
+"Ôn",
+"长颈鹿"
+],
+[
+"Ôn",
+"老虎"
+],
+[
+"Ôn",
+"蛇"
+],
+[
+"Ôn",
+"斑马"
+],
+[
+"Ôn",
+"狮子"
+],
+[
+"Ôn",
+"猪"
+],
+[
+"Ôn",
+"牛"
+],
+[
+"Ôn",
+"羊"
+],
+[
+"Ôn",
+"鸡"
+],
+[
+"Ôn",
+"河马"
+],
+[
+"Ôn",
+"蜘蛛"
+],
+[
+"Ôn",
+"蜜蜂"
+],
+[
+"Ôn",
+"水母"
+],
+[
+"Ôn",
+"干净"
+],
+[
+"Ôn",
+"墙"
+],
+[
+"Ôn",
+"公共汽车"
+],
+[
+"Ôn",
+"汽车"
+],
+[
+"Ôn",
+"马"
+]
+],
+"cum": [
+"坐公共汽车",
+"骑自行车",
+"坐火车去北京",
+"脖子很长",
+"在农场"
+],
+"cau": [
+"长颈鹿很高，大象很大。",
+"你怎么去上学？我坐公共汽车去上学。",
+"长颈鹿很高，它的脖子很长。",
+"猪很胖，羊很瘦。",
+"河马在水里。",
+"墙上有一只蜘蛛。",
+"这是蜜蜂，那是水母。",
+"马不干净。",
+"坐火车",
+"很高的长颈鹿",
+"A：你怎么去上学？B：我坐公共汽车去。"
+]
+}
+},
+{
+"ngay": 112,
+"unit": "",
+"label": "Ngày 112. Cuối khóa · Ôn toàn khóa 4: thiên nhiên, vị trí, nhà hàng (Unit 10–12) – chuẩn bị trình bày bản đồ · Đề luyện chia phần (≤30 phút): Starters Đọc – viết phần 4–5, YCT2 Đọc phần 3–4, luyện nói Starters và YCT口试",
+"en": {
+"tu": [
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"sausage"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"onion"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"pea"
+],
+[
+"Ôn",
+"river"
+],
+[
+"Ôn",
+"mountain"
+],
+[
+"Ôn",
+"sun"
+],
+[
+"Ôn",
+"behind"
+],
+[
+"Ôn",
+"in front of"
+],
+[
+"Ôn",
+"next to"
+],
+[
+"Ôn",
+"house"
+],
+[
+"Ôn",
+"box"
+],
+[
+"Ôn",
+"noodles"
+],
+[
+"Ôn",
+"soup"
+],
+[
+"Ôn",
+"menu"
+],
+[
+"Ôn",
+"chopsticks"
+],
+[
+"Ôn",
+"waiter"
+],
+[
+"Ôn",
+"lemon"
+],
+[
+"Ôn",
+"tree"
+],
+[
+"Ôn",
+"flower"
+],
+[
+"Ôn",
+"moon"
+],
+[
+"Ôn",
+"stars"
+],
+[
+"Ôn",
+"sky"
+],
+[
+"Ôn",
+"dumplings"
+],
+[
+"Ôn",
+"chocolate"
+]
+],
+"cum": [
+"there is a river next to our house",
+"I can see the moon and the stars",
+"I'd like noodles, please",
+"from my house to school"
+],
+"cau": [
+"There is a park next to our school.",
+"What can you see?",
+"I can see a big tree.",
+"What would you like to eat?",
+"I'd like dumplings, please.",
+"Where is the cat?",
+"It's in the tree.",
+"What would Bông like? – sausages",
+"What does she drink? – lemonade",
+"Point to the jellyfish.",
+"What's this?",
+"An onion.",
+"Do you like peas?",
+"What's your favourite sport?",
+"Badminton."
+]
+},
+"zh": {
+"tu": [
+[
+"Ôn",
+"河"
+],
+[
+"Ôn",
+"山"
+],
+[
+"Ôn",
+"太阳"
+],
+[
+"Ôn",
+"前面"
+],
+[
+"Ôn",
+"后面"
+],
+[
+"Ôn",
+"旁边"
+],
+[
+"Ôn",
+"盒子"
+],
+[
+"Ôn",
+"面条"
+],
+[
+"Ôn",
+"汤"
+],
+[
+"Ôn",
+"菜单"
+],
+[
+"Ôn",
+"筷子"
+],
+[
+"Ôn",
+"服务员"
+],
+[
+"Ôn",
+"树"
+],
+[
+"Ôn",
+"花"
+],
+[
+"Ôn",
+"月亮"
+],
+[
+"Ôn",
+"星星"
+],
+[
+"Ôn",
+"天空"
+],
+[
+"Ôn",
+"饺子"
+]
+],
+"cum": [
+"我们家旁边有一条河",
+"我看见月亮和星星",
+"我想吃面条",
+"从我家到学校"
+],
+"cau": [
+"我家旁边有一条河。",
+"学校旁边有公园。",
+"你看见什么？我看见一棵大树。",
+"你想吃什么？我想吃饺子。",
+"猫在哪儿？猫在树上。",
+"柠檬是黄色的。可以做柠檬水。",
+"Bông想吃什么？",
+"香肠。她喝什么？",
+"柠檬水。",
+"你喜欢什么运动？",
+"羽毛球。",
+"你想喝什么？",
+"我想喝茶。",
+"猫在哪儿？",
+"猫在树上。",
+"我家旁边有一条河。",
+"你想吃什么？",
+"我想吃饺子。"
+]
+}
+},
+{
+"ngay": 113,
+"unit": "",
+"label": "Ngày 113. Lễ hội · Trung thu 1: trăng tròn và đèn lồng (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Mid-Autumn Festival"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"lantern"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"mooncake"
+],
+[
+"Ôn",
+"moon"
+],
+[
+"Ôn",
+"stars"
+],
+[
+"Ôn",
+"round"
+],
+[
+"Ôn",
+"night"
+],
+[
+"Ôn",
+"sky"
+]
+],
+"cum": [
+"a round moon",
+"a red lantern",
+"a star lantern",
+"eat mooncakes",
+"at night"
+],
+"cau": [
+"It's the Mid-Autumn Festival!",
+"Look at the moon. It's big and round.",
+"I have got a red lantern.",
+"We drink tea and eat mooncakes together."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"中秋节"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"灯笼"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"月饼"
+],
+[
+"Ôn",
+"月亮"
+],
+[
+"Ôn",
+"星星"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"天空"
+]
+],
+"cum": [
+"圆圆的月亮",
+"红灯笼",
+"星星灯笼",
+"吃月饼",
+"中秋节快乐"
+],
+"cau": [
+"月亮又大又圆。",
+"今天是中秋节！",
+"看，月亮又大又圆。",
+"我有一个红灯笼。",
+"我们一起喝茶，吃月饼。"
+]
+}
+},
+{
+"ngay": 114,
+"unit": "",
+"label": "Ngày 114. Lễ hội · Trung thu 2: bánh trung thu và múa lân (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"share"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"lion dance"
+],
+[
+"Ôn",
+"mooncake"
+],
+[
+"Ôn",
+"lantern"
+],
+[
+"Ôn",
+"dance"
+],
+[
+"Ôn",
+"family"
+],
+[
+"Ôn",
+"grandma"
+]
+],
+"cum": [
+"share mooncakes",
+"the lion dance",
+"walk with lanterns",
+"with my family"
+],
+"cau": [
+"We share mooncakes with our family.",
+"Look! The lion dance!",
+"We walk with our lanterns at night."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"分享"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"舞狮"
+],
+[
+"Ôn",
+"月饼"
+],
+[
+"Ôn",
+"灯笼"
+],
+[
+"Ôn",
+"跳舞"
+],
+[
+"Ôn",
+"奶奶"
+]
+],
+"cum": [
+"一起吃月饼",
+"看舞狮",
+"提灯笼",
+"和家人一起"
+],
+"cau": [
+"我们一起分享！",
+"我们一家人一起吃月饼。",
+"看！舞狮！",
+"晚上我们提灯笼。",
+"看！舞狮！"
+]
+}
+},
+{
+"ngay": 115,
+"unit": "",
+"label": "Ngày 115. Lễ hội · Halloween 1: bí ngô và hóa trang (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Halloween"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"pumpkin"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"costume"
+],
+[
+"Mới · vòng ngoài (bù đầu vào 48 buổi)",
+"monster"
+],
+[
+"Ôn",
+"bat"
+],
+[
+"Ôn",
+"orange"
+],
+[
+"Ôn",
+"cat"
+],
+[
+"Ôn",
+"black"
+]
+],
+"cum": [
+"an orange pumpkin",
+"a monster costume",
+"a black cat",
+"a little bat"
+],
+"cau": [
+"It's Halloween!",
+"I have got a pumpkin. It's orange.",
+"Look at my costume! I'm a monster!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"万圣节"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"南瓜"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"化装"
+],
+[
+"Ôn",
+"黑色"
+],
+[
+"Ôn",
+"橙色"
+],
+[
+"Ôn",
+"猫"
+]
+],
+"cum": [
+"一个大南瓜",
+"橙色的南瓜",
+"一只黑猫",
+"化装成小怪物"
+],
+"cau": [
+"Anna化装成一只黑猫。",
+"今天是万圣节！",
+"我有一个南瓜，是橙色的。",
+"看！我是小怪物！"
+]
+}
+},
+{
+"ngay": 116,
+"unit": "",
+"label": "Ngày 116. Lễ hội · Halloween 2: trick or treat, kẹo (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"trick or treat"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Happy Halloween"
+],
+[
+"Ôn",
+"sweets"
+],
+[
+"Ôn",
+"please"
+],
+[
+"Ôn",
+"door"
+],
+[
+"Ôn",
+"chocolate"
+],
+[
+"Ôn",
+"thank you"
+],
+[
+"Ôn",
+"give"
+]
+],
+"cum": [
+"trick or treat",
+"knock on the door",
+"some sweets, please",
+"Happy Halloween"
+],
+"cau": [
+"Trick or treat!",
+"Can I have some sweets, please?",
+"Here you are.",
+"Thank you! Happy Halloween!",
+"Can I have some chocolate, please?"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"不给糖就捣蛋"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"万圣节快乐"
+],
+[
+"Ôn",
+"糖"
+],
+[
+"Ôn",
+"门"
+],
+[
+"Ôn",
+"给"
+],
+[
+"Ôn",
+"谢谢"
+]
+],
+"cum": [
+"敲敲门",
+"请给我糖",
+"不给糖就捣蛋",
+"万圣节快乐"
+],
+"cau": [
+"给你。",
+"谢谢！",
+"不给糖就捣蛋！",
+"请给我糖，好吗？",
+"给你。",
+"谢谢！万圣节快乐！"
+]
+}
+},
+{
+"ngay": 117,
+"unit": "",
+"label": "Ngày 117. Lễ hội · Noel 1: cây thông và ông già Noel (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Christmas"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Christmas tree"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Father Christmas"
+],
+[
+"Ôn",
+"star"
+],
+[
+"Ôn",
+"December"
+],
+[
+"Ôn",
+"snow"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"red"
+]
+],
+"cum": [
+"a Christmas tree",
+"a star on the tree",
+"a red hat",
+"presents under the tree"
+],
+"cau": [
+"It's Christmas!",
+"There is a star on top of the Christmas tree.",
+"The presents are under the tree."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"圣诞节"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"圣诞树"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"圣诞老人"
+],
+[
+"Ôn",
+"星星"
+],
+[
+"Ôn",
+"十二月"
+],
+[
+"Ôn",
+"礼物"
+],
+[
+"Ôn",
+"红色"
+]
+],
+"cum": [
+"一棵圣诞树",
+"树上边的星星",
+"红帽子",
+"树下面的礼物"
+],
+"cau": [
+"Bông星星在树上边。",
+"今天是圣诞节！",
+"圣诞树上边有一颗星星。",
+"礼物在树下面。"
+]
+}
+},
+{
+"ngay": 118,
+"unit": "",
+"label": "Ngày 118. Lễ hội · Noel 2: quà và lời chúc (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Merry Christmas"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"snowman"
+],
+[
+"Ôn",
+"present"
+],
+[
+"Ôn",
+"open"
+],
+[
+"Ôn",
+"cold"
+],
+[
+"Ôn",
+"give"
+],
+[
+"Ôn",
+"thank you"
+]
+],
+"cum": [
+"open the present",
+"a present for you",
+"Merry Christmas",
+"make a snowman"
+],
+"cau": [
+"This present is for you.",
+"Merry Christmas!",
+"Thank you!",
+"It's cold. Let's make a snowman!",
+"Is it a doll?",
+"No, it's a teddy bear!"
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"圣诞快乐"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"雪人"
+],
+[
+"Ôn",
+"礼物"
+],
+[
+"Ôn",
+"冷"
+],
+[
+"Ôn",
+"给"
+],
+[
+"Ôn",
+"谢谢"
+]
+],
+"cum": [
+"打开礼物",
+"给你的礼物",
+"圣诞快乐",
+"堆雪人"
+],
+"cau": [
+"他给Leo一个礼物。",
+"这是给你的礼物。",
+"圣诞快乐！",
+"谢谢！",
+"今天很冷，我们堆雪人！"
+]
+}
+},
+{
+"ngay": 119,
+"unit": "",
+"label": "Ngày 119. Lễ hội · Tết 1: năm mới, bao lì xì (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Lunar New Year"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"red envelope"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"Happy New Year"
+],
+[
+"Ôn",
+"red"
+],
+[
+"Ôn",
+"grandma"
+],
+[
+"Ôn",
+"grandpa"
+],
+[
+"Ôn",
+"give"
+],
+[
+"Ôn",
+"family"
+]
+],
+"cum": [
+"Happy New Year",
+"a red envelope",
+"visit Grandma and Grandpa",
+"new clothes"
+],
+"cau": [
+"Happy New Year, Grandpa!",
+"Grandma gives me a red envelope.",
+"Thank you very much!",
+"We drink tea with Grandma and Grandpa."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"春节"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"红包"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"新年好"
+],
+[
+"Ôn",
+"爷爷"
+],
+[
+"Ôn",
+"奶奶"
+],
+[
+"Ôn",
+"给"
+],
+[
+"Ôn",
+"红色"
+]
+],
+"cum": [
+"新年好",
+"一个红包",
+"去看爷爷奶奶",
+"穿新衣服"
+],
+"cau": [
+"爷爷给她一个红包。",
+"爷爷，新年好！",
+"奶奶给我一个红包。",
+"谢谢奶奶！",
+"我们和爷爷奶奶一起喝茶。"
+]
+}
+},
+{
+"ngay": 120,
+"unit": "",
+"label": "Ngày 120. Lễ hội · Tết 2: ăn sủi cảo, xem pháo hoa (nghe hiểu, không đưa vào kiểm tra)",
+"en": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"fireworks"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"peach flowers"
+],
+[
+"Ôn",
+"dumplings"
+],
+[
+"Ôn",
+"eat"
+],
+[
+"Ôn",
+"night"
+],
+[
+"Ôn",
+"sky"
+],
+[
+"Ôn",
+"flower"
+]
+],
+"cum": [
+"eat dumplings",
+"watch the fireworks",
+"pink peach flowers",
+"in the night sky"
+],
+"cau": [
+"In China, people eat dumplings at New Year.",
+"Look at the fireworks in the sky!",
+"In Vietnam, we have got peach flowers."
+]
+},
+"zh": {
+"tu": [
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"烟花"
+],
+[
+"Mới (nghe hiểu, không kiểm tra)",
+"桃花"
+],
+[
+"Ôn",
+"饺子"
+],
+[
+"Ôn",
+"吃"
+],
+[
+"Ôn",
+"晚上"
+],
+[
+"Ôn",
+"天空"
+],
+[
+"Ôn",
+"花"
+]
+],
+"cum": [
+"吃饺子",
+"看烟花",
+"粉红色的桃花",
+"在天空中"
+],
+"cau": [
+"晚上，他们看天空。",
+"在中国，过年的时候吃饺子。",
+"看，天空中有烟花！",
+"在越南，我们有桃花。",
+"看，天空中有烟花！"
+]
+}
+}
+]

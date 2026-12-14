@@ -1,0 +1,2937 @@
+{
+"sheets": [
+{
+"id": "C1T01",
+"items": [
+[
+"tu",
+"baby"
+],
+[
+"tu",
+"teacher"
+],
+[
+"tu",
+"friend"
+],
+[
+"tu",
+"mother"
+],
+[
+"tu",
+"aunt"
+],
+[
+"tu",
+"uncle"
+],
+[
+"tu",
+"finger"
+],
+[
+"tu",
+"arm"
+],
+[
+"tu",
+"leg"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp",
+"nhan-vat/thay_to_mau_canopy.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (baby): a baby. Panel 2 (teacher): Mr Nam the teacher in the classroom (light-blue shirt, green book). Panel 3 (friend): Leo and Vũ as friends, arm in arm. Panel 4 (mother): a smiling mother. Panel 5 (aunt): a smiling young aunt. Panel 6 (uncle): a smiling uncle. Panel 7 (finger): a hand with one finger pointing. Panel 8 (arm): an arm. Panel 9 (leg): a leg."
+},
+{
+"id": "C1T02",
+"items": [
+[
+"tu",
+"hair"
+],
+[
+"tu",
+"hungry"
+],
+[
+"tu",
+"tired"
+],
+[
+"tu",
+"happy"
+],
+[
+"tu",
+"sad"
+],
+[
+"tu",
+"pencil"
+],
+[
+"tu",
+"crayon"
+],
+[
+"tu",
+"book"
+],
+[
+"tu",
+"board"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (hair): long hair. Panel 2 (hungry): Leo holding his tummy, hungry. Panel 3 (tired): Anna yawning, tired. Panel 4 (happy): Bông smiling happily. Panel 5 (sad): Vũ looking sad. Panel 6 (pencil): a clear picture of 'pencil'. Panel 7 (crayon): a clear picture of 'crayon'. Panel 8 (book): a clear picture of 'book'. Panel 9 (board): a clear picture of 'board'."
+},
+{
+"id": "C1T03",
+"items": [
+[
+"tu",
+"ruler"
+],
+[
+"tu",
+"lamp"
+],
+[
+"tu",
+"bread"
+],
+[
+"tu",
+"door"
+],
+[
+"tu",
+"window"
+],
+[
+"tu",
+"bed"
+],
+[
+"tu",
+"table"
+],
+[
+"tu",
+"duck"
+],
+[
+"tu",
+"frog"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (ruler): a clear picture of 'ruler'. Panel 2 (lamp): a lamp. Panel 3 (bread): bread. Panel 4 (door): a door. Panel 5 (window): a window. Panel 6 (bed): a bed. Panel 7 (table): a table. Panel 8 (duck): a clear picture of 'duck'. Panel 9 (frog): a clear picture of 'frog'."
+},
+{
+"id": "C1T04",
+"items": [
+[
+"tu",
+"fish"
+],
+[
+"tu",
+"bird"
+],
+[
+"tu",
+"juice"
+],
+[
+"tu",
+"noodles"
+],
+[
+"tu",
+"paint"
+],
+[
+"tu",
+"rainy"
+],
+[
+"tu",
+"coat"
+],
+[
+"tu",
+"umbrella"
+],
+[
+"tu",
+"sunny"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (fish): a clear picture of 'fish'. Panel 2 (bird): a clear picture of 'bird'. Panel 3 (juice): a glass of orange juice. Panel 4 (noodles): a bowl of noodles. Panel 5 (paint): Bông painting a picture. Panel 6 (rainy): rain falling, a child with an umbrella. Panel 7 (coat): a clear picture of 'coat'. Panel 8 (umbrella): a clear picture of 'umbrella'. Panel 9 (sunny): a bright sunny sky."
+},
+{
+"id": "C1T05",
+"items": [
+[
+"tu",
+"red"
+],
+[
+"tu",
+"blue"
+],
+[
+"tu",
+"brown"
+],
+[
+"tu",
+"eight o'clock"
+],
+[
+"tu",
+"painting"
+],
+[
+"tu",
+"weekend"
+],
+[
+"tu",
+"pool"
+],
+[
+"tu",
+"beach"
+],
+[
+"tu",
+"sand"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (red): a red apple. Panel 2 (blue): a blue ball. Panel 3 (brown): a brown bear. Panel 4 (eight o'clock): a round wall clock whose hands show eight o'clock, dots instead of numerals. Panel 5 (painting): a painting on an easel. Panel 6 (weekend): Bông and her family relaxing happily in a park on a weekend, sunny. Panel 7 (pool): a swimming pool. Panel 8 (beach): a beach. Panel 9 (sand): sand with a bucket."
+},
+{
+"id": "C1T06",
+"items": [
+[
+"tu",
+"shell"
+],
+[
+"tu",
+"calendar"
+],
+[
+"tu",
+"clock"
+],
+[
+"tu",
+"seven o'clock"
+],
+[
+"tu",
+"twelve o'clock"
+],
+[
+"tu",
+"one o'clock"
+],
+[
+"tu",
+"two o'clock"
+],
+[
+"tu",
+"cake"
+],
+[
+"tu",
+"egg"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (shell): a sea shell. Panel 2 (calendar): Bông points at a big wall calendar made of plain coloured squares, no writing. Panel 3 (clock): a round wall clock, dots instead of numerals. Panel 4 (seven o'clock): a round clock whose hands show seven o'clock, dots instead of numerals. Panel 5 (twelve o'clock): a round clock whose hands both point straight up (twelve o'clock), dots instead of numerals. Panel 6 (one o'clock): a round clock whose hands show one o'clock, dots instead of numerals. Panel 7 (two o'clock): a round clock whose hands show two o'clock, dots instead of numerals. Panel 8 (cake): a cake. Panel 9 (egg): an egg."
+},
+{
+"id": "C1T07",
+"items": [
+[
+"tu",
+"monkey"
+],
+[
+"tu",
+"card"
+],
+[
+"tu",
+"present"
+],
+[
+"tu",
+"candle"
+],
+[
+"tu",
+"kite"
+],
+[
+"tu",
+"robot"
+],
+[
+"tu",
+"balloon"
+],
+[
+"tu",
+"coconut"
+],
+[
+"tu",
+"woman"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (monkey): a clear picture of 'monkey'. Panel 2 (card): a folded greeting card with a heart drawing, no writing. Panel 3 (present): a wrapped gift box with a ribbon. Panel 4 (candle): a candle. Panel 5 (kite): a kite. Panel 6 (robot): a toy robot. Panel 7 (balloon): a balloon. Panel 8 (coconut): a coconut. Panel 9 (woman): a smiling young woman."
+},
+{
+"id": "C1T08",
+"items": [
+[
+"tu",
+"birthday"
+],
+[
+"tu",
+"handbag"
+],
+[
+"tu",
+"long"
+],
+[
+"tu",
+"guitar"
+],
+[
+"tu",
+"football"
+],
+[
+"tu",
+"pear"
+],
+[
+"tu",
+"lime"
+],
+[
+"tu",
+"sweets"
+],
+[
+"tu",
+"skateboard"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (birthday): Anna in a party hat in front of a birthday cake with candles. Panel 2 (handbag): a handbag. Panel 3 (long): a long snake. Panel 4 (guitar): a guitar. Panel 5 (football): a football. Panel 6 (pear): a pear. Panel 7 (lime): a green lime. Panel 8 (sweets): colourful sweets. Panel 9 (skateboard): a skateboard."
+},
+{
+"id": "C1T09",
+"items": [
+[
+"tu",
+"hockey"
+],
+[
+"tu",
+"kick"
+],
+[
+"tu",
+"hit"
+],
+[
+"tu",
+"fishing"
+],
+[
+"tu",
+"shoe"
+],
+[
+"tu",
+"sock"
+],
+[
+"tu",
+"get up"
+],
+[
+"tu",
+"wake up"
+],
+[
+"tu",
+"wash"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (hockey): a hockey stick and puck. Panel 2 (kick): Vũ kicking a football. Panel 3 (hit): Leo hitting a ball with a hockey stick. Panel 4 (fishing): Leo's dad fishing by a river. Panel 5 (shoe): a clear picture of 'shoe'. Panel 6 (sock): a clear picture of 'sock'. Panel 7 (get up): Bông getting out of bed in the morning, stretching. Panel 8 (wake up): Leo waking up in bed with an alarm clock ringing. Panel 9 (wash): Bông washing her hands at a sink."
+},
+{
+"id": "C1T10",
+"items": [
+[
+"tu",
+"face"
+],
+[
+"tu",
+"breakfast"
+],
+[
+"tu",
+"bean"
+],
+[
+"tu",
+"pet"
+],
+[
+"tu",
+"lizard"
+],
+[
+"tu",
+"bag"
+],
+[
+"tu",
+"lunch"
+],
+[
+"tu",
+"brush"
+],
+[
+"tu",
+"tooth"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (face): a child's smiling face. Panel 2 (breakfast): a breakfast table with bread, egg and milk. Panel 3 (bean): green beans. Panel 4 (pet): a child with a pet dog. Panel 5 (lizard): a lizard. Panel 6 (bag): a clear picture of 'bag'. Panel 7 (lunch): a lunch plate with rice and vegetables. Panel 8 (brush): Anna brushing her teeth with a toothbrush. Panel 9 (tooth): a tooth."
+},
+{
+"id": "C1T11",
+"items": [
+[
+"tu",
+"cup"
+],
+[
+"tu",
+"pen"
+],
+[
+"tu",
+"dinner"
+],
+[
+"tu",
+"sleep"
+],
+[
+"tu",
+"bath"
+],
+[
+"tu",
+"carrot"
+],
+[
+"tu",
+"potato"
+],
+[
+"tu",
+"tomato"
+],
+[
+"tu",
+"nine o'clock"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (cup): a cup. Panel 2 (pen): a clear picture of 'pen'. Panel 3 (dinner): a family eating dinner. Panel 4 (sleep): a child sleeping. Panel 5 (bath): Vũ having a bath with bubbles. Panel 6 (carrot): a carrot. Panel 7 (potato): a potato. Panel 8 (tomato): a tomato. Panel 9 (nine o'clock): a round clock whose hands show nine o'clock, dots instead of numerals."
+},
+{
+"id": "C1T12",
+"items": [
+[
+"tu",
+"school"
+],
+[
+"tu",
+"homework"
+],
+[
+"tu",
+"street"
+],
+[
+"tu",
+"bookcase"
+],
+[
+"tu",
+"alien"
+],
+[
+"tu",
+"poster"
+],
+[
+"tu",
+"phone"
+],
+[
+"tu",
+"tablet"
+],
+[
+"tu",
+"go to sleep"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (school): a school building. Panel 2 (homework): Leo doing homework at a desk. Panel 3 (street): a street with houses. Panel 4 (bookcase): a bookcase with books. Panel 5 (alien): a friendly green cartoon alien. Panel 6 (poster): a poster with a rocket picture on a wall, no words. Panel 7 (phone): a mobile phone. Panel 8 (tablet): a tablet computer. Panel 9 (go to sleep): Vũ sleeping in bed at night."
+},
+{
+"id": "C1T13",
+"items": [
+[
+"tu",
+"wall"
+],
+[
+"tu",
+"rug"
+],
+[
+"tu",
+"talk"
+],
+[
+"tu",
+"read"
+],
+[
+"tu",
+"sing"
+],
+[
+"tu",
+"draw"
+],
+[
+"tu",
+"dance"
+],
+[
+"tu",
+"funny"
+],
+[
+"tu",
+"donkey"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (wall): a wall of a room. Panel 2 (rug): a rug on the floor. Panel 3 (talk): Leo and Xiaomei talking to each other. Panel 4 (read): Anna reading a book. Panel 5 (sing): Bông singing happily. Panel 6 (draw): Vũ drawing with crayons. Panel 7 (dance): Xiaomei dancing. Panel 8 (funny): a funny clown. Panel 9 (donkey): a clear picture of 'donkey'."
+},
+{
+"id": "C1T14",
+"items": [
+[
+"tu",
+"watch"
+],
+[
+"tu",
+"TV"
+],
+[
+"tu",
+"listen"
+],
+[
+"tu",
+"music"
+],
+[
+"tu",
+"cook"
+],
+[
+"tu",
+"angry"
+],
+[
+"tu",
+"comic"
+],
+[
+"tu",
+"piano"
+],
+[
+"tu",
+"ride"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (watch): Leo watching TV. Panel 2 (TV): a television. Panel 3 (listen): Anna listening with her hand cupped to her ear. Panel 4 (music): musical notes coming from a speaker. Panel 5 (cook): Bông's dad cooking in a kitchen. Panel 6 (angry): Leo looking angry. Panel 7 (comic): a comic book with picture panels, no words. Panel 8 (piano): a piano. Panel 9 (ride): Vũ riding a bike."
+},
+{
+"id": "C1T15",
+"items": [
+[
+"tu",
+"ball"
+],
+[
+"tu",
+"catch"
+],
+[
+"tu",
+"baseball cap"
+],
+[
+"tu",
+"bike"
+],
+[
+"tu",
+"bat"
+],
+[
+"tu",
+"badminton"
+],
+[
+"tu",
+"basketball"
+],
+[
+"tu",
+"baseball"
+],
+[
+"tu",
+"camera"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (ball): a ball. Panel 2 (catch): Leo catching a ball. Panel 3 (baseball cap): a baseball cap. Panel 4 (bike): a bike. Panel 5 (bat): a baseball bat. Panel 6 (badminton): badminton racket and shuttlecock. Panel 7 (basketball): a basketball. Panel 8 (baseball): a baseball. Panel 9 (camera): a camera."
+},
+{
+"id": "C1T16",
+"items": [
+[
+"tu",
+"computer"
+],
+[
+"tu",
+"doll"
+],
+[
+"tu",
+"orange"
+],
+[
+"tu",
+"board game"
+],
+[
+"tu",
+"black"
+],
+[
+"tu",
+"white"
+],
+[
+"tu",
+"park"
+],
+[
+"tu",
+"zoo"
+],
+[
+"tu",
+"shop"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (computer): a computer. Panel 2 (doll): a doll. Panel 3 (orange): an orange. Panel 4 (board game): a board game with dice and coloured counters. Panel 5 (black): a black cat. Panel 6 (white): a white rabbit. Panel 7 (park): a park. Panel 8 (zoo): a zoo. Panel 9 (shop): a small shop."
+},
+{
+"id": "C1T17",
+"items": [
+[
+"tu",
+"mirror"
+],
+[
+"tu",
+"bathroom"
+],
+[
+"tu",
+"restaurant"
+],
+[
+"tu",
+"library"
+],
+[
+"tu",
+"cinema"
+],
+[
+"tu",
+"hospital"
+],
+[
+"tu",
+"paper"
+],
+[
+"tu",
+"write"
+],
+[
+"tu",
+"play"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (mirror): a mirror. Panel 2 (bathroom): a bathroom. Panel 3 (restaurant): a restaurant. Panel 4 (library): a library. Panel 5 (cinema): a cinema with a screen and seats. Panel 6 (hospital): a hospital building with a red cross. Panel 7 (paper): a sheet of paper. Panel 8 (write): Xiaomei writing in a notebook. Panel 9 (play): children playing in a playground."
+},
+{
+"id": "C1T18",
+"items": [
+[
+"tu",
+"buy"
+],
+[
+"tu",
+"bookshop"
+],
+[
+"tu",
+"walk"
+],
+[
+"tu",
+"steamed bun"
+],
+[
+"tu",
+"busy"
+],
+[
+"tu",
+"dark"
+],
+[
+"tu",
+"student"
+],
+[
+"tu",
+"doctor"
+],
+[
+"tu",
+"chef"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (buy): Anna buying an apple at a shop counter. Panel 2 (bookshop): a bookshop. Panel 3 (walk): Bông walking along a path. Panel 4 (steamed bun): Chinese steamed buns (baozi). Panel 5 (busy): a busy mom carrying many bags and a phone. Panel 6 (dark): a dark room at night with a small lamp. Panel 7 (student): a student at a desk. Panel 8 (doctor): a doctor with a stethoscope. Panel 9 (chef): a chef with a white hat."
+},
+{
+"id": "C1T19",
+"items": [
+[
+"tu",
+"dentist"
+],
+[
+"tu",
+"driver"
+],
+[
+"tu",
+"nurse"
+],
+[
+"tu",
+"farmer"
+],
+[
+"tu",
+"firefighter"
+],
+[
+"tu",
+"goat"
+],
+[
+"tu",
+"love"
+],
+[
+"tu",
+"dad"
+],
+[
+"tu",
+"mom"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (dentist): a dentist with a mirror tool. Panel 2 (driver): a bus driver at the wheel. Panel 3 (nurse): a nurse. Panel 4 (farmer): a farmer with a hat in a field. Panel 5 (firefighter): a firefighter with a hose. Panel 6 (goat): a clear picture of 'goat'. Panel 7 (love): Bông hugging her mom with little hearts. Panel 8 (dad): a smiling dad. Panel 9 (mom): a smiling mom."
+},
+{
+"id": "C1T20",
+"items": [
+[
+"tu",
+"radio"
+],
+[
+"tu",
+"father"
+],
+[
+"tu",
+"brother"
+],
+[
+"tu",
+"sister"
+],
+[
+"tu",
+"grandma"
+],
+[
+"tu",
+"older sister"
+],
+[
+"tu",
+"car"
+],
+[
+"tu",
+"bus"
+],
+[
+"tu",
+"train"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (radio): an old radio. Panel 2 (father): a smiling father. Panel 3 (brother): two brothers. Panel 4 (sister): two sisters. Panel 5 (grandma): a smiling grandma. Panel 6 (older sister): an older sister holding her little sister's hand. Panel 7 (car): a car. Panel 8 (bus): a yellow bus. Panel 9 (train): a train."
+},
+{
+"id": "C1T21",
+"items": [
+[
+"tu",
+"plane"
+],
+[
+"tu",
+"motorbike"
+],
+[
+"tu",
+"yellow"
+],
+[
+"tu",
+"taxi"
+],
+[
+"tu",
+"ship"
+],
+[
+"tu",
+"helicopter"
+],
+[
+"tu",
+"truck"
+],
+[
+"tu",
+"dirty"
+],
+[
+"tu",
+"scary"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (plane): a plane. Panel 2 (motorbike): a motorbike. Panel 3 (yellow): a yellow banana. Panel 4 (taxi): a yellow taxi. Panel 5 (ship): a big ship. Panel 6 (helicopter): a helicopter. Panel 7 (truck): a truck. Panel 8 (dirty): a dirty muddy dog. Panel 9 (scary): a scary but cute cartoon monster in the dark."
+},
+{
+"id": "C1T22",
+"items": [
+[
+"tu",
+"boat"
+],
+[
+"tu",
+"sit"
+],
+[
+"tu",
+"drive"
+],
+[
+"tu",
+"round"
+],
+[
+"tu",
+"boy"
+],
+[
+"tu",
+"elephant"
+],
+[
+"tu",
+"tiger"
+],
+[
+"tu",
+"giraffe"
+],
+[
+"tu",
+"snake"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (boat): a small boat. Panel 2 (sit): Leo sitting on a chair. Panel 3 (drive): a man driving a car. Panel 4 (round): a big round ball. Panel 5 (boy): a smiling boy (Leo). Panel 6 (elephant): a clear picture of 'elephant'. Panel 7 (tiger): a clear picture of 'tiger'. Panel 8 (giraffe): a clear picture of 'giraffe'. Panel 9 (snake): a clear picture of 'snake'."
+},
+{
+"id": "C1T23",
+"items": [
+[
+"tu",
+"panda"
+],
+[
+"tu",
+"bear"
+],
+[
+"tu",
+"zebra"
+],
+[
+"tu",
+"lion"
+],
+[
+"tu",
+"crocodile"
+],
+[
+"tu",
+"tall"
+],
+[
+"tu",
+"short"
+],
+[
+"tu",
+"big"
+],
+[
+"tu",
+"small"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (panda): a clear picture of 'panda'. Panel 2 (bear): a clear picture of 'bear'. Panel 3 (zebra): a clear picture of 'zebra'. Panel 4 (lion): a clear picture of 'lion'. Panel 5 (crocodile): a clear picture of 'crocodile'. Panel 6 (tall): a tall giraffe. Panel 7 (short): a short boy next to a tall man. Panel 8 (big): a big elephant. Panel 9 (small): a small mouse."
+},
+{
+"id": "C1T24",
+"items": [
+[
+"tu",
+"neck"
+],
+[
+"tu",
+"swing"
+],
+[
+"tu",
+"ear"
+],
+[
+"tu",
+"head"
+],
+[
+"tu",
+"nose"
+],
+[
+"tu",
+"tail"
+],
+[
+"tu",
+"kiwi"
+],
+[
+"tu",
+"grape"
+],
+[
+"tu",
+"mango"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (neck): a giraffe's long neck. Panel 2 (swing): a monkey on a swing. Panel 3 (ear): an ear. Panel 4 (head): a head. Panel 5 (nose): a nose. Panel 6 (tail): a monkey's long tail. Panel 7 (kiwi): a kiwi fruit cut in half. Panel 8 (grape): grapes. Panel 9 (mango): a mango."
+},
+{
+"id": "C1T25",
+"items": [
+[
+"tu",
+"pineapple"
+],
+[
+"tu",
+"watermelon"
+],
+[
+"tu",
+"pie"
+],
+[
+"tu",
+"lemonade"
+],
+[
+"tu",
+"hand"
+],
+[
+"tu",
+"foot"
+],
+[
+"tu",
+"money"
+],
+[
+"tu",
+"silly"
+],
+[
+"tu",
+"pig"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (pineapple): a pineapple. Panel 2 (watermelon): a watermelon slice. Panel 3 (pie): a pie. Panel 4 (lemonade): a glass of lemonade. Panel 5 (hand): a hand. Panel 6 (foot): a foot. Panel 7 (money): coins and notes, no numbers. Panel 8 (silly): Vũ making a silly funny face. Panel 9 (pig): a clear picture of 'pig'."
+},
+{
+"id": "C1T26",
+"items": [
+[
+"tu",
+"chicken"
+],
+[
+"tu",
+"cow"
+],
+[
+"tu",
+"sheep"
+],
+[
+"tu",
+"farm"
+],
+[
+"tu",
+"hippo"
+],
+[
+"tu",
+"spider"
+],
+[
+"tu",
+"bee"
+],
+[
+"tu",
+"dog"
+],
+[
+"tu",
+"cat"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (chicken): a clear picture of 'chicken'. Panel 2 (cow): a clear picture of 'cow'. Panel 3 (sheep): a clear picture of 'sheep'. Panel 4 (farm): a farm. Panel 5 (hippo): a clear picture of 'hippo'. Panel 6 (spider): a clear picture of 'spider'. Panel 7 (bee): a clear picture of 'bee'. Panel 8 (dog): a clear picture of 'dog'. Panel 9 (cat): a clear picture of 'cat'."
+},
+{
+"id": "C1T27",
+"items": [
+[
+"tu",
+"horse"
+],
+[
+"tu",
+"barn"
+],
+[
+"tu",
+"cute"
+],
+[
+"tu",
+"rabbit"
+],
+[
+"tu",
+"fat"
+],
+[
+"tu",
+"thin"
+],
+[
+"tu",
+"pretty"
+],
+[
+"tu",
+"ugly"
+],
+[
+"tu",
+"young"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (horse): a clear picture of 'horse'. Panel 2 (barn): a red barn. Panel 3 (cute): a cute little kitten. Panel 4 (rabbit): a clear picture of 'rabbit'. Panel 5 (fat): a fat pig. Panel 6 (thin): a thin tall dog. Panel 7 (pretty): a pretty flower dress. Panel 8 (ugly): an ugly duckling (grey, scruffy). Panel 9 (young): a young woman."
+},
+{
+"id": "C1T28",
+"items": [
+[
+"tu",
+"old"
+],
+[
+"tu",
+"mat"
+],
+[
+"tu",
+"swan"
+],
+[
+"tu",
+"duckling"
+],
+[
+"tu",
+"milk"
+],
+[
+"tu",
+"tree"
+],
+[
+"tu",
+"flower"
+],
+[
+"tu",
+"grass"
+],
+[
+"tu",
+"stone"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (old): an old grandpa with a walking stick. Panel 2 (mat): a small mat. Panel 3 (swan): a white swan. Panel 4 (duckling): a little duckling. Panel 5 (milk): a glass of milk. Panel 6 (tree): a tree. Panel 7 (flower): a flower. Panel 8 (grass): grass. Panel 9 (stone): a stone."
+},
+{
+"id": "C1T29",
+"items": [
+[
+"tu",
+"garden"
+],
+[
+"tu",
+"forest"
+],
+[
+"tu",
+"river"
+],
+[
+"tu",
+"mountain"
+],
+[
+"tu",
+"jellyfish"
+],
+[
+"tu",
+"sea"
+],
+[
+"tu",
+"swim"
+],
+[
+"tu",
+"sun"
+],
+[
+"tu",
+"moon"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (garden): a garden. Panel 2 (forest): a forest. Panel 3 (river): a river. Panel 4 (mountain): a mountain. Panel 5 (jellyfish): a jellyfish. Panel 6 (sea): the sea. Panel 7 (swim): Vũ swimming in a pool. Panel 8 (sun): the sun. Panel 9 (moon): the moon at night."
+},
+{
+"id": "C1T30",
+"items": [
+[
+"tu",
+"star"
+],
+[
+"tu",
+"sky"
+],
+[
+"tu",
+"cloud"
+],
+[
+"tu",
+"cloudy"
+],
+[
+"tu",
+"pick"
+],
+[
+"tu",
+"box"
+],
+[
+"tu",
+"teddy"
+],
+[
+"tu",
+"put"
+],
+[
+"tu",
+"stand"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (star): a star in the night sky. Panel 2 (sky): the blue sky. Panel 3 (cloud): a white cloud. Panel 4 (cloudy): a cloudy grey sky. Panel 5 (pick): Bông picking an apple from a tree. Panel 6 (box): a box. Panel 7 (teddy): a teddy bear. Panel 8 (put): Leo putting a teddy bear into a box. Panel 9 (stand): Anna standing straight."
+},
+{
+"id": "C1T31",
+"items": [
+[
+"tu",
+"stop"
+],
+[
+"tu",
+"armchair"
+],
+[
+"tu",
+"chair"
+],
+[
+"tu",
+"house"
+],
+[
+"tu",
+"playground"
+],
+[
+"tu",
+"cupboard"
+],
+[
+"tu",
+"hall"
+],
+[
+"tu",
+"floor"
+],
+[
+"tu",
+"hide"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (stop): a red stop sign shape with no letters, and a child stopping. Panel 2 (armchair): an armchair. Panel 3 (chair): a chair. Panel 4 (house): a house. Panel 5 (playground): a playground. Panel 6 (cupboard): a cupboard. Panel 7 (hall): the hall of a house with a coat stand. Panel 8 (floor): a wooden floor. Panel 9 (hide): Vũ hiding behind a door, peeking out."
+},
+{
+"id": "C1T32",
+"items": [
+[
+"tu",
+"classmate"
+],
+[
+"tu",
+"sofa"
+],
+[
+"tu",
+"dumpling"
+],
+[
+"tu",
+"soup"
+],
+[
+"tu",
+"meat"
+],
+[
+"tu",
+"vegetable"
+],
+[
+"tu",
+"bowl"
+],
+[
+"tu",
+"rice"
+],
+[
+"tu",
+"menu"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (classmate): children sitting together in a classroom. Panel 2 (sofa): a sofa. Panel 3 (dumpling): a Chinese dumpling. Panel 4 (soup): a bowl of soup. Panel 5 (meat): a piece of meat. Panel 6 (vegetable): vegetables. Panel 7 (bowl): a bowl. Panel 8 (rice): a bowl of rice. Panel 9 (menu): a restaurant menu with food pictures, no words."
+},
+{
+"id": "C1T33",
+"items": [
+[
+"tu",
+"chopsticks"
+],
+[
+"tu",
+"waiter"
+],
+[
+"tu",
+"chocolate"
+],
+[
+"tu",
+"lemon"
+],
+[
+"tu",
+"water"
+],
+[
+"tu",
+"meatballs"
+],
+[
+"tu",
+"skateboarding"
+],
+[
+"tu",
+"throw"
+],
+[
+"tu",
+"clean"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (chopsticks): a pair of chopsticks. Panel 2 (waiter): a waiter carrying a tray. Panel 3 (chocolate): a chocolate bar. Panel 4 (lemon): a lemon. Panel 5 (water): a glass of water. Panel 6 (meatballs): a bowl of meatballs. Panel 7 (skateboarding): Leo skateboarding. Panel 8 (throw): Xiaomei throwing a ball. Panel 9 (clean): Bông cleaning a table with a cloth."
+},
+{
+"id": "C1T34",
+"items": [
+[
+"tu",
+"sausage"
+],
+[
+"tu",
+"onion"
+],
+[
+"tu",
+"pea"
+],
+[
+"tu",
+"dumplings"
+],
+[
+"tu",
+"Mid-Autumn Festival"
+],
+[
+"tu",
+"lantern"
+],
+[
+"tu",
+"mooncake"
+],
+[
+"tu",
+"lion dance"
+],
+[
+"tu",
+"Halloween"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (sausage): a sausage. Panel 2 (onion): an onion. Panel 3 (pea): green peas in a pod. Panel 4 (dumplings): a plate of Chinese dumplings. Panel 5 (Mid-Autumn Festival): Vietnamese-Chinese Mid-Autumn night: children holding lanterns under a full moon, mooncakes on a table. Panel 6 (lantern): a red paper lantern. Panel 7 (mooncake): a mooncake. Panel 8 (lion dance): a colourful lion dance performance. Panel 9 (Halloween): a Halloween scene with pumpkins."
+},
+{
+"id": "C1T35",
+"items": [
+[
+"tu",
+"pumpkin"
+],
+[
+"tu",
+"costume"
+],
+[
+"tu",
+"monster"
+],
+[
+"tu",
+"trick or treat"
+],
+[
+"tu",
+"Christmas"
+],
+[
+"tu",
+"Christmas tree"
+],
+[
+"tu",
+"Father Christmas"
+],
+[
+"tu",
+"snow"
+],
+[
+"tu",
+"snowman"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (pumpkin): a Halloween pumpkin. Panel 2 (costume): a black cat costume. Panel 3 (monster): a friendly cartoon monster. Panel 4 (trick or treat): children in Halloween costumes holding candy bags at a door. Panel 5 (Christmas): a Christmas scene with a tree and presents. Panel 6 (Christmas tree): a Christmas tree. Panel 7 (Father Christmas): Father Christmas with a sack of presents. Panel 8 (snow): snow falling. Panel 9 (snowman): a snowman."
+},
+{
+"id": "C1T36",
+"items": [
+[
+"tu",
+"cold"
+],
+[
+"tu",
+"Lunar New Year"
+],
+[
+"tu",
+"red envelope"
+],
+[
+"tu",
+"grandpa"
+],
+[
+"tu",
+"fireworks"
+],
+[
+"tu",
+"peach flowers"
+],
+[
+"cum",
+"good morning"
+],
+[
+"cum",
+"see you tomorrow"
+],
+[
+"cum",
+"my name is"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (cold): Xiaomei shivering in a scarf, cold. Panel 2 (Lunar New Year): Lunar New Year family scene with red decorations and peach blossoms, no characters. Panel 3 (red envelope): a red envelope with gold pattern, no characters. Panel 4 (grandpa): a smiling grandpa. Panel 5 (fireworks): fireworks in the night sky. Panel 6 (peach flowers): pink peach blossoms. Panel 7 (good morning): a clear scene showing 'good morning'. Panel 8 (see you tomorrow): a clear scene showing 'see you tomorrow'. Panel 9 (my name is): a clear scene showing 'my name is'."
+},
+{
+"id": "C1T37",
+"items": [
+[
+"cum",
+"take a photo"
+],
+[
+"cum",
+"clap your hands"
+],
+[
+"cum",
+"touch your ears"
+],
+[
+"cum",
+"open your book"
+],
+[
+"cum",
+"close your book"
+],
+[
+"cum",
+"how do you feel"
+],
+[
+"cum",
+"it's sunny"
+],
+[
+"cum",
+"a red apple"
+],
+[
+"cum",
+"let's count"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (take a photo): a clear scene showing 'take a photo'. Panel 2 (clap your hands): a clear scene showing 'clap your hands'. Panel 3 (touch your ears): a clear scene showing 'touch your ears'. Panel 4 (open your book): a clear scene showing 'open your book'. Panel 5 (close your book): a clear scene showing 'close your book'. Panel 6 (how do you feel): a clear scene showing 'how do you feel'. Panel 7 (it's sunny): a clear scene showing 'it's sunny'. Panel 8 (a red apple): a clear scene showing 'a red apple'. Panel 9 (let's count): a clear scene showing 'let's count'."
+},
+{
+"id": "C1T38",
+"items": [
+[
+"cum",
+"what colour"
+],
+[
+"cum",
+"on Monday"
+],
+[
+"cum",
+"on Tuesday"
+],
+[
+"cum",
+"what day"
+],
+[
+"cum",
+"see you"
+],
+[
+"cum",
+"on Sunday"
+],
+[
+"cum",
+"by the pool"
+],
+[
+"cum",
+"play by the pool"
+],
+[
+"cum",
+"in June"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (what colour): a clear scene showing 'what colour'. Panel 2 (on Monday): a clear scene showing 'on Monday'. Panel 3 (on Tuesday): a clear scene showing 'on Tuesday'. Panel 4 (what day): a clear scene showing 'what day'. Panel 5 (see you): a clear scene showing 'see you'. Panel 6 (on Sunday): a clear scene showing 'on Sunday'. Panel 7 (by the pool): a clear scene showing 'by the pool'. Panel 8 (play by the pool): a clear scene showing 'play by the pool'. Panel 9 (in June): a clear scene showing 'in June'."
+},
+{
+"id": "C1T39",
+"items": [
+[
+"cum",
+"in October"
+],
+[
+"cum",
+"which month"
+],
+[
+"cum",
+"look at the calendar"
+],
+[
+"cum",
+"look at the clock"
+],
+[
+"cum",
+"it's October now"
+],
+[
+"cum",
+"what time"
+],
+[
+"cum",
+"at seven o'clock"
+],
+[
+"cum",
+"at twelve o'clock"
+],
+[
+"cum",
+"at seven o'clock on Monday"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (in October): a clear scene showing 'in October'. Panel 2 (which month): a clear scene showing 'which month'. Panel 3 (look at the calendar): a clear scene showing 'look at the calendar'. Panel 4 (look at the clock): a clear scene showing 'look at the clock'. Panel 5 (it's October now): a clear scene showing 'it's October now'. Panel 6 (what time): a clear scene showing 'what time'. Panel 7 (at seven o'clock): a clear scene showing 'at seven o'clock'. Panel 8 (at twelve o'clock): a clear scene showing 'at twelve o'clock'. Panel 9 (at seven o'clock on Monday): a clear scene showing 'at seven o'clock on Monday'."
+},
+{
+"id": "C1T40",
+"items": [
+[
+"cum",
+"at twelve o'clock on Sunday"
+],
+[
+"cum",
+"what's the date"
+],
+[
+"cum",
+"the 3rd"
+],
+[
+"cum",
+"the 8th"
+],
+[
+"cum",
+"when is"
+],
+[
+"cum",
+"make a card"
+],
+[
+"cum",
+"a birthday present"
+],
+[
+"cum",
+"six candles"
+],
+[
+"cum",
+"a kite for Leo"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (at twelve o'clock on Sunday): a clear scene showing 'at twelve o'clock on Sunday'. Panel 2 (what's the date): a clear scene showing 'what's the date'. Panel 3 (the 3rd): a clear scene showing 'the 3rd'. Panel 4 (the 8th): a clear scene showing 'the 8th'. Panel 5 (when is): a clear scene showing 'when is'. Panel 6 (make a card): a clear scene showing 'make a card'. Panel 7 (a birthday present): a clear scene showing 'a birthday present'. Panel 8 (six candles): a clear scene showing 'six candles'. Panel 9 (a kite for Leo): a clear scene showing 'a kite for Leo'."
+},
+{
+"id": "C1T41",
+"items": [
+[
+"cum",
+"a robot for Bông"
+],
+[
+"cum",
+"Happy birthday!"
+],
+[
+"cum",
+"long noodles"
+],
+[
+"cum",
+"play football"
+],
+[
+"cum",
+"a guitar present"
+],
+[
+"cum",
+"kick a football"
+],
+[
+"cum",
+"hit the ball"
+],
+[
+"cum",
+"go fishing"
+],
+[
+"cum",
+"Anna's birthday is tomorrow"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (a robot for Bông): a clear scene showing 'a robot for Bông'. Panel 2 (Happy birthday!): a clear scene showing 'Happy birthday!'. Panel 3 (long noodles): a clear scene showing 'long noodles'. Panel 4 (play football): a clear scene showing 'play football'. Panel 5 (a guitar present): a clear scene showing 'a guitar present'. Panel 6 (kick a football): a clear scene showing 'kick a football'. Panel 7 (hit the ball): a clear scene showing 'hit the ball'. Panel 8 (go fishing): a clear scene showing 'go fishing'. Panel 9 (Anna's birthday is tomorrow): a clear scene showing 'Anna's birthday is tomorrow'."
+},
+{
+"id": "C1T42",
+"items": [
+[
+"cum",
+"get up at seven"
+],
+[
+"cum",
+"wash my face"
+],
+[
+"cum",
+"eat breakfast"
+],
+[
+"cum",
+"eat lunch"
+],
+[
+"cum",
+"brush my teeth"
+],
+[
+"cum",
+"a cup of milk"
+],
+[
+"cum",
+"tomato and watermelon"
+],
+[
+"cum",
+"eat dinner at six"
+],
+[
+"cum",
+"have a bath"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (get up at seven): a clear scene showing 'get up at seven'. Panel 2 (wash my face): a clear scene showing 'wash my face'. Panel 3 (eat breakfast): a clear scene showing 'eat breakfast'. Panel 4 (eat lunch): a clear scene showing 'eat lunch'. Panel 5 (brush my teeth): a clear scene showing 'brush my teeth'. Panel 6 (a cup of milk): a clear scene showing 'a cup of milk'. Panel 7 (tomato and watermelon): a clear scene showing 'tomato and watermelon'. Panel 8 (eat dinner at six): a clear scene showing 'eat dinner at six'. Panel 9 (have a bath): a clear scene showing 'have a bath'."
+},
+{
+"id": "C1T43",
+"items": [
+[
+"cum",
+"go to sleep at nine"
+],
+[
+"cum",
+"go to school"
+],
+[
+"cum",
+"do my homework"
+],
+[
+"cum",
+"on Saturday morning"
+],
+[
+"cum",
+"listen to the radio"
+],
+[
+"cum",
+"at eight o'clock"
+],
+[
+"cum",
+"get up at eight on Saturday morning"
+],
+[
+"cum",
+"wash my face tomorrow morning"
+],
+[
+"cum",
+"go to sleep at nine every evening"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (go to sleep at nine): a clear scene showing 'go to sleep at nine'. Panel 2 (go to school): a clear scene showing 'go to school'. Panel 3 (do my homework): a clear scene showing 'do my homework'. Panel 4 (on Saturday morning): a clear scene showing 'on Saturday morning'. Panel 5 (listen to the radio): a clear scene showing 'listen to the radio'. Panel 6 (at eight o'clock): a clear scene showing 'at eight o'clock'. Panel 7 (get up at eight on Saturday morning): a clear scene showing 'get up at eight on Saturday morning'. Panel 8 (wash my face tomorrow morning): a clear scene showing 'wash my face tomorrow morning'. Panel 9 (go to sleep at nine every evening): a clear scene showing 'go to sleep at nine every evening'."
+},
+{
+"id": "C1T44",
+"items": [
+[
+"cum",
+"read books"
+],
+[
+"cum",
+"draw a picture"
+],
+[
+"cum",
+"a beautiful picture"
+],
+[
+"cum",
+"watch TV"
+],
+[
+"cum",
+"listen to music"
+],
+[
+"cum",
+"play games"
+],
+[
+"cum",
+"play the piano"
+],
+[
+"cum",
+"read comics"
+],
+[
+"cum",
+"ride a bike"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (read books): a clear scene showing 'read books'. Panel 2 (draw a picture): a clear scene showing 'draw a picture'. Panel 3 (a beautiful picture): a clear scene showing 'a beautiful picture'. Panel 4 (watch TV): a clear scene showing 'watch TV'. Panel 5 (listen to music): a clear scene showing 'listen to music'. Panel 6 (play games): a clear scene showing 'play games'. Panel 7 (play the piano): a clear scene showing 'play the piano'. Panel 8 (read comics): a clear scene showing 'read comics'. Panel 9 (ride a bike): a clear scene showing 'ride a bike'."
+},
+{
+"id": "C1T45",
+"items": [
+[
+"cum",
+"catch the ball"
+],
+[
+"cum",
+"a baseball bat"
+],
+[
+"cum",
+"play badminton"
+],
+[
+"cum",
+"play basketball"
+],
+[
+"cum",
+"play baseball"
+],
+[
+"cum",
+"take a photo with my camera"
+],
+[
+"cum",
+"play computer games"
+],
+[
+"cum",
+"fly a kite"
+],
+[
+"cum",
+"draw with my friend on Sunday"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (catch the ball): a clear scene showing 'catch the ball'. Panel 2 (a baseball bat): a clear scene showing 'a baseball bat'. Panel 3 (play badminton): a clear scene showing 'play badminton'. Panel 4 (play basketball): a clear scene showing 'play basketball'. Panel 5 (play baseball): a clear scene showing 'play baseball'. Panel 6 (take a photo with my camera): a clear scene showing 'take a photo with my camera'. Panel 7 (play computer games): a clear scene showing 'play computer games'. Panel 8 (fly a kite): a clear scene showing 'fly a kite'. Panel 9 (draw with my friend on Sunday): a clear scene showing 'draw with my friend on Sunday'."
+},
+{
+"id": "C1T46",
+"items": [
+[
+"cum",
+"watch TV in the evening"
+],
+[
+"cum",
+"listen to music on Saturday"
+],
+[
+"cum",
+"eat lunch at twelve"
+],
+[
+"cum",
+"I think it's fun"
+],
+[
+"cum",
+"go to the park"
+],
+[
+"cum",
+"go to the zoo"
+],
+[
+"cum",
+"a store"
+],
+[
+"cum",
+"go to the restaurant"
+],
+[
+"cum",
+"go to the cinema"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (watch TV in the evening): a clear scene showing 'watch TV in the evening'. Panel 2 (listen to music on Saturday): a clear scene showing 'listen to music on Saturday'. Panel 3 (eat lunch at twelve): a clear scene showing 'eat lunch at twelve'. Panel 4 (I think it's fun): a clear scene showing 'I think it's fun'. Panel 5 (go to the park): a clear scene showing 'go to the park'. Panel 6 (go to the zoo): a clear scene showing 'go to the zoo'. Panel 7 (a store): a clear scene showing 'a store'. Panel 8 (go to the restaurant): a clear scene showing 'go to the restaurant'. Panel 9 (go to the cinema): a clear scene showing 'go to the cinema'."
+},
+{
+"id": "C1T47",
+"items": [
+[
+"cum",
+"go to the library"
+],
+[
+"cum",
+"a hospital on my street"
+],
+[
+"cum",
+"a bookshop on my street"
+],
+[
+"cum",
+"buy things"
+],
+[
+"cum",
+"play with friends"
+],
+[
+"cum",
+"read comics at the library"
+],
+[
+"cum",
+"play in the playground"
+],
+[
+"cum",
+"eat dinner"
+],
+[
+"cum",
+"take a walk"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (go to the library): a clear scene showing 'go to the library'. Panel 2 (a hospital on my street): a clear scene showing 'a hospital on my street'. Panel 3 (a bookshop on my street): a clear scene showing 'a bookshop on my street'. Panel 4 (buy things): a clear scene showing 'buy things'. Panel 5 (play with friends): a clear scene showing 'play with friends'. Panel 6 (read comics at the library): a clear scene showing 'read comics at the library'. Panel 7 (play in the playground): a clear scene showing 'play in the playground'. Panel 8 (eat dinner): a clear scene showing 'eat dinner'. Panel 9 (take a walk): a clear scene showing 'take a walk'."
+},
+{
+"id": "C1T48",
+"items": [
+[
+"cum",
+"ride my bike in the park"
+],
+[
+"cum",
+"on Monday morning"
+],
+[
+"cum",
+"on Saturday evening"
+],
+[
+"cum",
+"on Sunday afternoon"
+],
+[
+"cum",
+"play in the sand"
+],
+[
+"cum",
+"go to school on Monday morning"
+],
+[
+"cum",
+"eat dinner on Saturday evening"
+],
+[
+"cum",
+"play with friends on Sunday afternoon"
+],
+[
+"cum",
+"go to the zoo to see animals"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (ride my bike in the park): a clear scene showing 'ride my bike in the park'. Panel 2 (on Monday morning): a clear scene showing 'on Monday morning'. Panel 3 (on Saturday evening): a clear scene showing 'on Saturday evening'. Panel 4 (on Sunday afternoon): a clear scene showing 'on Sunday afternoon'. Panel 5 (play in the sand): a clear scene showing 'play in the sand'. Panel 6 (go to school on Monday morning): a clear scene showing 'go to school on Monday morning'. Panel 7 (eat dinner on Saturday evening): a clear scene showing 'eat dinner on Saturday evening'. Panel 8 (play with friends on Sunday afternoon): a clear scene showing 'play with friends on Sunday afternoon'. Panel 9 (go to the zoo to see animals): a clear scene showing 'go to the zoo to see animals'."
+},
+{
+"id": "C1T49",
+"items": [
+[
+"cum",
+"go to the library to study English"
+],
+[
+"cum",
+"is a teacher"
+],
+[
+"cum",
+"is a doctor"
+],
+[
+"cum",
+"is a chef"
+],
+[
+"cum",
+"is a driver"
+],
+[
+"cum",
+"a student at school"
+],
+[
+"cum",
+"is a nurse"
+],
+[
+"cum",
+"is a farmer"
+],
+[
+"cum",
+"is a firefighter"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (go to the library to study English): a clear scene showing 'go to the library to study English'. Panel 2 (is a teacher): a clear scene showing 'is a teacher'. Panel 3 (is a doctor): a clear scene showing 'is a doctor'. Panel 4 (is a chef): a clear scene showing 'is a chef'. Panel 5 (is a driver): a clear scene showing 'is a driver'. Panel 6 (a student at school): a clear scene showing 'a student at school'. Panel 7 (is a nurse): a clear scene showing 'is a nurse'. Panel 8 (is a farmer): a clear scene showing 'is a farmer'. Panel 9 (is a firefighter): a clear scene showing 'is a firefighter'."
+},
+{
+"id": "C1T50",
+"items": [
+[
+"cum",
+"work at a school"
+],
+[
+"cum",
+"work at a hospital"
+],
+[
+"cum",
+"work at a restaurant"
+],
+[
+"cum",
+"work at a shop"
+],
+[
+"cum",
+"start work at eight o'clock"
+],
+[
+"cum",
+"whose photo?"
+],
+[
+"cum",
+"my older brother"
+],
+[
+"cum",
+"what job"
+],
+[
+"cum",
+"my dad is a doctor"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (work at a school): a clear scene showing 'work at a school'. Panel 2 (work at a hospital): a clear scene showing 'work at a hospital'. Panel 3 (work at a restaurant): a clear scene showing 'work at a restaurant'. Panel 4 (work at a shop): a clear scene showing 'work at a shop'. Panel 5 (start work at eight o'clock): a clear scene showing 'start work at eight o'clock'. Panel 6 (whose photo?): a clear scene showing 'whose photo?'. Panel 7 (my older brother): a clear scene showing 'my older brother'. Panel 8 (what job): a clear scene showing 'what job'. Panel 9 (my dad is a doctor): a clear scene showing 'my dad is a doctor'."
+},
+{
+"id": "C1T51",
+"items": [
+[
+"cum",
+"my mom works at a school"
+],
+[
+"cum",
+"my older sister is a chef"
+],
+[
+"cum",
+"go to the hospital to work"
+],
+[
+"cum",
+"take a bus"
+],
+[
+"cum",
+"drive a car"
+],
+[
+"cum",
+"take a plane"
+],
+[
+"cum",
+"take a taxi"
+],
+[
+"cum",
+"a big ship"
+],
+[
+"cum",
+"a red lorry"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (my mom works at a school): a clear scene showing 'my mom works at a school'. Panel 2 (my older sister is a chef): a clear scene showing 'my older sister is a chef'. Panel 3 (go to the hospital to work): a clear scene showing 'go to the hospital to work'. Panel 4 (take a bus): a clear scene showing 'take a bus'. Panel 5 (drive a car): a clear scene showing 'drive a car'. Panel 6 (take a plane): a clear scene showing 'take a plane'. Panel 7 (take a taxi): a clear scene showing 'take a taxi'. Panel 8 (a big ship): a clear scene showing 'a big ship'. Panel 9 (a red lorry): a clear scene showing 'a red lorry'."
+},
+{
+"id": "C1T52",
+"items": [
+[
+"cum",
+"a helicopter at the hospital"
+],
+[
+"cum",
+"sit on the bus"
+],
+[
+"cum",
+"go to school by bike"
+],
+[
+"cum",
+"go to work by car"
+],
+[
+"cum",
+"ride a motorbike"
+],
+[
+"cum",
+"walk to the park"
+],
+[
+"cum",
+"talk on the bus"
+],
+[
+"cum",
+"take a train to Beijing"
+],
+[
+"cum",
+"take a plane to Shanghai"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (a helicopter at the hospital): a clear scene showing 'a helicopter at the hospital'. Panel 2 (sit on the bus): a clear scene showing 'sit on the bus'. Panel 3 (go to school by bike): a clear scene showing 'go to school by bike'. Panel 4 (go to work by car): a clear scene showing 'go to work by car'. Panel 5 (ride a motorbike): a clear scene showing 'ride a motorbike'. Panel 6 (walk to the park): a clear scene showing 'walk to the park'. Panel 7 (talk on the bus): a clear scene showing 'talk on the bus'. Panel 8 (take a train to Beijing): a clear scene showing 'take a train to Beijing'. Panel 9 (take a plane to Shanghai): a clear scene showing 'take a plane to Shanghai'."
+},
+{
+"id": "C1T53",
+"items": [
+[
+"cum",
+"how to go"
+],
+[
+"cum",
+"a trip to Beijing"
+],
+[
+"cum",
+"take a train"
+],
+[
+"cum",
+"Dad takes a plane to Shanghai"
+],
+[
+"cum",
+"we take a train to Beijing"
+],
+[
+"cum",
+"how to go to the park"
+],
+[
+"cum",
+"ride bikes to the park"
+],
+[
+"cum",
+"walk to school"
+],
+[
+"cum",
+"sit with us"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (how to go): a clear scene showing 'how to go'. Panel 2 (a trip to Beijing): a clear scene showing 'a trip to Beijing'. Panel 3 (take a train): a clear scene showing 'take a train'. Panel 4 (Dad takes a plane to Shanghai): a clear scene showing 'Dad takes a plane to Shanghai'. Panel 5 (we take a train to Beijing): a clear scene showing 'we take a train to Beijing'. Panel 6 (how to go to the park): a clear scene showing 'how to go to the park'. Panel 7 (ride bikes to the park): a clear scene showing 'ride bikes to the park'. Panel 8 (walk to school): a clear scene showing 'walk to school'. Panel 9 (sit with us): a clear scene showing 'sit with us'."
+},
+{
+"id": "C1T54",
+"items": [
+[
+"cum",
+"a small monkey"
+],
+[
+"cum",
+"a big elephant"
+],
+[
+"cum",
+"a big bear"
+],
+[
+"cum",
+"a zebra and a lion"
+],
+[
+"cum",
+"a black and white panda"
+],
+[
+"cum",
+"a long neck"
+],
+[
+"cum",
+"a long nose"
+],
+[
+"cum",
+"a long tail"
+],
+[
+"cum",
+"swing its tail"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (a small monkey): a clear scene showing 'a small monkey'. Panel 2 (a big elephant): a clear scene showing 'a big elephant'. Panel 3 (a big bear): a clear scene showing 'a big bear'. Panel 4 (a zebra and a lion): a clear scene showing 'a zebra and a lion'. Panel 5 (a black and white panda): a clear scene showing 'a black and white panda'. Panel 6 (a long neck): a clear scene showing 'a long neck'. Panel 7 (a long nose): a clear scene showing 'a long nose'. Panel 8 (a long tail): a clear scene showing 'a long tail'. Panel 9 (swing its tail): a clear scene showing 'swing its tail'."
+},
+{
+"id": "C1T55",
+"items": [
+[
+"cum",
+"swing on the swing"
+],
+[
+"cum",
+"have got a long neck"
+],
+[
+"cum",
+"has got four legs"
+],
+[
+"cum",
+"hasn't got legs"
+],
+[
+"cum",
+"buy things at the zoo shop"
+],
+[
+"cum",
+"the giraffe's neck is long"
+],
+[
+"cum",
+"the little monkey's tail"
+],
+[
+"cum",
+"a black and white zebra"
+],
+[
+"cum",
+"go to the park to play"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (swing on the swing): a clear scene showing 'swing on the swing'. Panel 2 (have got a long neck): a clear scene showing 'have got a long neck'. Panel 3 (has got four legs): a clear scene showing 'has got four legs'. Panel 4 (hasn't got legs): a clear scene showing 'hasn't got legs'. Panel 5 (buy things at the zoo shop): a clear scene showing 'buy things at the zoo shop'. Panel 6 (the giraffe's neck is long): a clear scene showing 'the giraffe's neck is long'. Panel 7 (the little monkey's tail): a clear scene showing 'the little monkey's tail'. Panel 8 (a black and white zebra): a clear scene showing 'a black and white zebra'. Panel 9 (go to the park to play): a clear scene showing 'go to the park to play'."
+},
+{
+"id": "C1T56",
+"items": [
+[
+"cum",
+"go to the shop to buy things"
+],
+[
+"cum",
+"on Saturday afternoon"
+],
+[
+"cum",
+"take a bus to school"
+],
+[
+"cum",
+"drive to work"
+],
+[
+"cum",
+"has got a long neck"
+],
+[
+"cum",
+"has got a long tail"
+],
+[
+"cum",
+"a cute duck"
+],
+[
+"cum",
+"a horse and a goat"
+],
+[
+"cum",
+"very fat"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (go to the shop to buy things): a clear scene showing 'go to the shop to buy things'. Panel 2 (on Saturday afternoon): a clear scene showing 'on Saturday afternoon'. Panel 3 (take a bus to school): a clear scene showing 'take a bus to school'. Panel 4 (drive to work): a clear scene showing 'drive to work'. Panel 5 (has got a long neck): a clear scene showing 'has got a long neck'. Panel 6 (has got a long tail): a clear scene showing 'has got a long tail'. Panel 7 (a cute duck): a clear scene showing 'a cute duck'. Panel 8 (a horse and a goat): a clear scene showing 'a horse and a goat'. Panel 9 (very fat): a clear scene showing 'very fat'."
+},
+{
+"id": "C1T57",
+"items": [
+[
+"cum",
+"very thin"
+],
+[
+"cum",
+"very pretty"
+],
+[
+"cum",
+"a fat pig"
+],
+[
+"cum",
+"a thin sheep"
+],
+[
+"cum",
+"an old horse"
+],
+[
+"cum",
+"a young farmer"
+],
+[
+"cum",
+"a little duckling"
+],
+[
+"cum",
+"a white swan"
+],
+[
+"cum",
+"a grey duckling"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (very thin): a clear scene showing 'very thin'. Panel 2 (very pretty): a clear scene showing 'very pretty'. Panel 3 (a fat pig): a clear scene showing 'a fat pig'. Panel 4 (a thin sheep): a clear scene showing 'a thin sheep'. Panel 5 (an old horse): a clear scene showing 'an old horse'. Panel 6 (a young farmer): a clear scene showing 'a young farmer'. Panel 7 (a little duckling): a clear scene showing 'a little duckling'. Panel 8 (a white swan): a clear scene showing 'a white swan'. Panel 9 (a grey duckling): a clear scene showing 'a grey duckling'."
+},
+{
+"id": "C1T58",
+"items": [
+[
+"cum",
+"the pig is fat and very cute"
+],
+[
+"cum",
+"the big cow gives us milk"
+],
+[
+"cum",
+"a big tree"
+],
+[
+"cum",
+"green grass"
+],
+[
+"cum",
+"a big stone"
+],
+[
+"cum",
+"the moon and the stars"
+],
+[
+"cum",
+"see the sun"
+],
+[
+"cum",
+"a white cloud"
+],
+[
+"cum",
+"bright stars at night"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (the pig is fat and very cute): a clear scene showing 'the pig is fat and very cute'. Panel 2 (the big cow gives us milk): a clear scene showing 'the big cow gives us milk'. Panel 3 (a big tree): a clear scene showing 'a big tree'. Panel 4 (green grass): a clear scene showing 'green grass'. Panel 5 (a big stone): a clear scene showing 'a big stone'. Panel 6 (the moon and the stars): a clear scene showing 'the moon and the stars'. Panel 7 (see the sun): a clear scene showing 'see the sun'. Panel 8 (a white cloud): a clear scene showing 'a white cloud'. Panel 9 (bright stars at night): a clear scene showing 'bright stars at night'."
+},
+{
+"id": "C1T59",
+"items": [
+[
+"cum",
+"go to the mountain"
+],
+[
+"cum",
+"at nine in the evening"
+],
+[
+"cum",
+"walk through the trees"
+],
+[
+"cum",
+"Hi!"
+],
+[
+"cum",
+"the moon and the stars in the sky"
+],
+[
+"cum",
+"go to the mountain on Saturday morning"
+],
+[
+"cum",
+"go to the mountain to see the stars"
+],
+[
+"cum",
+"put my teddy in front"
+],
+[
+"cum",
+"stand behind Leo"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (go to the mountain): a clear scene showing 'go to the mountain'. Panel 2 (at nine in the evening): a clear scene showing 'at nine in the evening'. Panel 3 (walk through the trees): a clear scene showing 'walk through the trees'. Panel 4 (Hi!): a clear scene showing 'Hi!'. Panel 5 (the moon and the stars in the sky): a clear scene showing 'the moon and the stars in the sky'. Panel 6 (go to the mountain on Saturday morning): a clear scene showing 'go to the mountain on Saturday morning'. Panel 7 (go to the mountain to see the stars): a clear scene showing 'go to the mountain to see the stars'. Panel 8 (put my teddy in front): a clear scene showing 'put my teddy in front'. Panel 9 (stand behind Leo): a clear scene showing 'stand behind Leo'."
+},
+{
+"id": "C1T60",
+"items": [
+[
+"cum",
+"behind our house"
+],
+[
+"cum",
+"in front of our house"
+],
+[
+"cum",
+"next to the river"
+],
+[
+"cum",
+"near our house"
+],
+[
+"cum",
+"far from the mountain"
+],
+[
+"cum",
+"there is a tree"
+],
+[
+"cum",
+"between the sofa and the bed"
+],
+[
+"cum",
+"there is a big tree behind our house"
+],
+[
+"cum",
+"put my teddy next to me"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (behind our house): a clear scene showing 'behind our house'. Panel 2 (in front of our house): a clear scene showing 'in front of our house'. Panel 3 (next to the river): a clear scene showing 'next to the river'. Panel 4 (near our house): a clear scene showing 'near our house'. Panel 5 (far from the mountain): a clear scene showing 'far from the mountain'. Panel 6 (there is a tree): a clear scene showing 'there is a tree'. Panel 7 (between the sofa and the bed): a clear scene showing 'between the sofa and the bed'. Panel 8 (there is a big tree behind our house): a clear scene showing 'there is a big tree behind our house'. Panel 9 (put my teddy next to me): a clear scene showing 'put my teddy next to me'."
+},
+{
+"id": "C1T61",
+"items": [
+[
+"cum",
+"where is the cat"
+],
+[
+"cum",
+"eat noodles"
+],
+[
+"cum",
+"eat dumplings"
+],
+[
+"cum",
+"a bowl of soup"
+],
+[
+"cum",
+"meat and vegetables"
+],
+[
+"cum",
+"drink juice"
+],
+[
+"cum",
+"use chopsticks"
+],
+[
+"cum",
+"a cup of tea"
+],
+[
+"cum",
+"here you are"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (where is the cat): a clear scene showing 'where is the cat'. Panel 2 (eat noodles): a clear scene showing 'eat noodles'. Panel 3 (eat dumplings): a clear scene showing 'eat dumplings'. Panel 4 (a bowl of soup): a clear scene showing 'a bowl of soup'. Panel 5 (meat and vegetables): a clear scene showing 'meat and vegetables'. Panel 6 (drink juice): a clear scene showing 'drink juice'. Panel 7 (use chopsticks): a clear scene showing 'use chopsticks'. Panel 8 (a cup of tea): a clear scene showing 'a cup of tea'. Panel 9 (here you are): a clear scene showing 'here you are'."
+},
+{
+"id": "C1T62",
+"items": [
+[
+"cum",
+"put it on the table"
+],
+[
+"cum",
+"thank you very much"
+],
+[
+"cum",
+"on top of the rice"
+],
+[
+"cum",
+"go to a restaurant"
+],
+[
+"cum",
+"meatballs and potatoes"
+],
+[
+"cum",
+"an apple pie"
+],
+[
+"cum",
+"a glass of lemonade"
+],
+[
+"cum",
+"what would you like"
+],
+[
+"cum",
+"eat dumplings with chopsticks"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (put it on the table): a clear scene showing 'put it on the table'. Panel 2 (thank you very much): a clear scene showing 'thank you very much'. Panel 3 (on top of the rice): a clear scene showing 'on top of the rice'. Panel 4 (go to a restaurant): a clear scene showing 'go to a restaurant'. Panel 5 (meatballs and potatoes): a clear scene showing 'meatballs and potatoes'. Panel 6 (an apple pie): a clear scene showing 'an apple pie'. Panel 7 (a glass of lemonade): a clear scene showing 'a glass of lemonade'. Panel 8 (what would you like): a clear scene showing 'what would you like'. Panel 9 (eat dumplings with chopsticks): a clear scene showing 'eat dumplings with chopsticks'."
+},
+{
+"id": "C1T63",
+"items": [
+[
+"cum",
+"there is a river next to our house"
+],
+[
+"cum",
+"I can see the moon and the stars"
+],
+[
+"cum",
+"a round moon"
+],
+[
+"cum",
+"a red lantern"
+],
+[
+"cum",
+"a star lantern"
+],
+[
+"cum",
+"eat mooncakes"
+],
+[
+"cum",
+"share mooncakes"
+],
+[
+"cum",
+"walk with lanterns"
+],
+[
+"cum",
+"an orange pumpkin"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (there is a river next to our house): a clear scene showing 'there is a river next to our house'. Panel 2 (I can see the moon and the stars): a clear scene showing 'I can see the moon and the stars'. Panel 3 (a round moon): a clear scene showing 'a round moon'. Panel 4 (a red lantern): a clear scene showing 'a red lantern'. Panel 5 (a star lantern): a clear scene showing 'a star lantern'. Panel 6 (eat mooncakes): a clear scene showing 'eat mooncakes'. Panel 7 (share mooncakes): a clear scene showing 'share mooncakes'. Panel 8 (walk with lanterns): a clear scene showing 'walk with lanterns'. Panel 9 (an orange pumpkin): a clear scene showing 'an orange pumpkin'."
+},
+{
+"id": "C1T64",
+"items": [
+[
+"cum",
+"a monster costume"
+],
+[
+"cum",
+"a black cat"
+],
+[
+"cum",
+"a little bat"
+],
+[
+"cum",
+"knock on the door"
+],
+[
+"cum",
+"some sweets, please"
+],
+[
+"cum",
+"a star on the tree"
+],
+[
+"cum",
+"a red hat"
+],
+[
+"cum",
+"presents under the tree"
+],
+[
+"cum",
+"open the present"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (a monster costume): a clear scene showing 'a monster costume'. Panel 2 (a black cat): a clear scene showing 'a black cat'. Panel 3 (a little bat): a clear scene showing 'a little bat'. Panel 4 (knock on the door): a clear scene showing 'knock on the door'. Panel 5 (some sweets, please): a clear scene showing 'some sweets, please'. Panel 6 (a star on the tree): a clear scene showing 'a star on the tree'. Panel 7 (a red hat): a clear scene showing 'a red hat'. Panel 8 (presents under the tree): a clear scene showing 'presents under the tree'. Panel 9 (open the present): a clear scene showing 'open the present'."
+},
+{
+"id": "C1T65",
+"items": [
+[
+"cum",
+"a present for you"
+],
+[
+"cum",
+"make a snowman"
+],
+[
+"cum",
+"visit Grandma and Grandpa"
+],
+[
+"cum",
+"new clothes"
+],
+[
+"cum",
+"watch the fireworks"
+],
+[
+"cum",
+"pink peach flowers"
+],
+[
+"cum",
+"in the night sky"
+]
+],
+"refs": [
+"nhan-vat/dan_nhan_vat_net_A.webp"
+],
+"prompt": "A 3x3 grid of 9 separate small illustrations on one square sheet, separated by plain pure-white gutters; each picture has a very pale warm background and is centred in its cell. Correct anatomy: exactly two arms and two legs per person, five fingers on each human hand. No text, no letters, no numbers, no Chinese characters, no labels, no watermark anywhere. Each picture must clearly show its subject to an 8-year-old. Draw in the approved 'Canopy' style shown in the attached reference sheet (style A, slightly grown-up): the children look about 8 years old, head about one fifth of body height, faces slightly less round, clean medium-thin dark-brown outline, soft flat colours with gentle cel shading. When a picture needs one of the cast (Bông, Leo, Anna, Xiaomei, Vũ, Puppy, Mr Nam the teacher), copy hair and outfit exactly from the reference; when it needs another person (parents, workers, strangers), draw a generic person who does NOT look like any cast member. Panel 1 (a present for you): a clear scene showing 'a present for you'. Panel 2 (make a snowman): a clear scene showing 'make a snowman'. Panel 3 (visit Grandma and Grandpa): a clear scene showing 'visit Grandma and Grandpa'. Panel 4 (new clothes): a clear scene showing 'new clothes'. Panel 5 (watch the fireworks): a clear scene showing 'watch the fireworks'. Panel 6 (pink peach flowers): a clear scene showing 'pink peach flowers'. Panel 7 (in the night sky): a clear scene showing 'in the night sky'."
+}
+],
+"reuse": {
+"a board game": "board game",
+"a baseball cap": "baseball cap",
+"a shop": "shop",
+"my dad": "dad",
+"my mom": "mom",
+"my older sister": "older sister",
+"a flower": "flower",
+"a river": "river",
+"a mountain": "mountain",
+"some sweets": "sweets",
+"the lion dance": "lion dance",
+"a Christmas tree": "Christmas tree",
+"a red envelope": "red envelope"
+}
+}

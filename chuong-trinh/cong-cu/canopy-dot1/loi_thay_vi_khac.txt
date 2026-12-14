@@ -1,0 +1,56 @@
+# Lời thầy Nam tiếng Việt: dạng bài mới (2 lần đầu), dạng đề lần đầu, ngữ pháp khó chọn lọc. {en:...}/{zh:...} là clip chèn.
+## dang_bai
+vb01|Bài mới nhé! Con nghe thầy đọc, rồi chạm vào đúng tranh.
+vb02|Bài mới nhé! Con nghe, rồi bấm vào cái micro và nói theo. Nói xong, con nghe lại giọng của mình.
+vb03|Bài mới nhé! Thầy hỏi, con trả lời thành câu. Con bấm micro rồi nói nhé.
+vb04|Bài mới nhé! Mỗi thẻ tiếng Anh có một bạn tiếng Trung. Con tìm cho đúng đôi.
+vb05|Bài mới nhé! Con nghe từ, rồi chọn đúng chữ.
+vb06|Bài mới nhé! Con kéo các từ vào đúng chỗ để thành một câu.
+vb07|Bài mới nhé! Con nghe truyện, rồi trả lời câu hỏi. Trong câu hỏi đã có gợi ý.
+vb08|Bài mới nhé! Đây là hộp ôn tập. Con chơi lại những từ đã học.
+vb09|Bài mới nhé! Con là phiên dịch nhí. Leo nói tiếng Anh, con nói lại bằng tiếng Trung cho bạn Xiaomei.
+vb10|Bài mới nhé! Xiaomei nói tiếng Trung, con nói lại bằng tiếng Anh cho bạn Leo.
+vb11|Bài mới nhé! Con xem tranh, nghe kể chuyện, rồi đoán xem chuyện gì xảy ra.
+vb12|Đây là từ mới để con nghe cho quen. Con chưa cần nhớ đâu, cứ nghe và xem tranh nhé.
+vb13|Bài mới nhé! Con nghe một lần, rồi nói lại đúng câu đó một lần.
+vb14|Bài mới nhé! Hôm nay con nói câu dài. Con nói từng phần, rồi nói cả câu.
+vb15|Bài mới nhé! Con nghe câu tiếng Anh, rồi chọn câu tiếng Trung có cùng nghĩa.
+## dang_de
+vd01|Đây là dạng đề Starters Đọc và viết, phần một. Con nhìn tranh, đọc từ, rồi chọn đúng hay sai.
+vd02|Đây là dạng đề Starters Đọc và viết, phần hai. Con nhìn tranh lớn, đọc câu, rồi chọn có hay không.
+vd03|Đây là dạng đề Starters Đọc và viết, phần ba. Con nhìn tranh, xếp các chữ cái thành từ.
+vd04|Đây là dạng đề Starters Đọc và viết, phần bốn. Con đọc đoạn văn, chọn từ trong khung để điền vào chỗ trống.
+vd05|Đây là dạng đề Starters Đọc và viết, phần năm. Con nhìn tranh, trả lời câu hỏi bằng một từ.
+vd06|Đây là dạng đề Starters Nghe, phần một. Con nghe, rồi nối tên với người trong tranh.
+vd07|Đây là dạng đề Starters Nghe, phần hai. Con nghe, rồi viết tên hoặc con số.
+vd08|Đây là dạng đề Starters Nghe, phần ba. Con nghe, rồi chọn đúng tranh.
+vd09|Đây là dạng đề Starters Nghe, phần bốn. Con nghe, rồi tô màu đúng đồ vật.
+vd10|Đây là dạng đề Starters Nói. Thầy hỏi về tranh, con trả lời ngắn thôi cũng được.
+vd11|Đây là dạng đề nói của kỳ thi tiếng Trung. Con nghe một câu, rồi nói lại câu đó.
+vd12|Đây là dạng đề nói của kỳ thi tiếng Trung, phần hai. Con nghe câu hỏi, rồi trả lời.
+vd13|Đây là dạng đề nghe tiếng Trung. Con nghe, rồi chọn đúng tranh.
+vd14|Đây là dạng đề nghe tiếng Trung. Con nghe, rồi chọn đúng hay sai.
+vd15|Đây là dạng đề đọc tiếng Trung. Con đọc từ, rồi chọn đúng tranh.
+vd16|Đây là dạng đề đọc tiếng Trung. Con đọc câu hỏi, rồi nối với câu trả lời.
+vd17|Đây là bài thi thử. Con làm một mình, không cần vội. Làm xong thầy chấm cho con nhé.
+## ngu_phap
+vn01|Có hai từ "một": trước âm phụ âm dùng {en:a}, như {en:a dog}. Trước âm a, e, i, o, u dùng {en:an}, như {en:an apple}.
+vn02|Cái của tớ là {en:mine}, cái của cậu là {en:yours}. Tiếng Trung là {zh:我的} và {zh:你的}.
+vn03|Hỏi cái này của ai, tiếng Anh hỏi {en:Whose}, tiếng Trung hỏi {zh:谁的}.
+vn04|Ngày thứ nhất là {en:first}, thứ hai là {en:second}, thứ ba là {en:third}.
+vn05|Tiếng Trung nói ngày là {zh:号}, nhưng khi viết thì dùng chữ {zh:日}.
+vn06|Hôm qua thì tiếng Anh dùng {en:was}. Hôm nay thì dùng {en:is}.
+vn07|Sau {en:like}, việc làm thêm i n g: {en:I like singing}.
+vn08|Nói về bạn khác, tiếng Anh thêm s: {en:He likes}, {en:She works}.
+vn09|Muốn nói có một cái gì đó, tiếng Anh nói {en:There is}.
+vn10|{en:every} nghĩa là mỗi: {en:every day}, {en:every morning}.
+vn11|Tiếng Trung nói việc làm trước bằng {zh:先}, việc làm sau bằng {zh:然后}.
+vn12|Tiếng Trung đếm có từ đi kèm: {zh:一张卡片}, {zh:六根蜡烛}, {zh:一只鸭子}.
+vn13|{en:a lot of} nghĩa là rất nhiều: {en:a lot of animals}.
+vn14|Con trai dùng {en:his}, con gái dùng {en:her}. Tiếng Trung đọc giống nhau: {zh:他的}, {zh:她的}.
+vn15|Hỏi lại "còn bạn thì sao", tiếng Trung chỉ cần {zh:你呢}.
+vn16|Đi bằng xe gì, tiếng Anh nói {en:by bus}, không có {en:a}.
+vn17|Tiếng Trung chọn đúng việc cho từng xe: {zh:坐公共汽车}, {zh:骑自行车}, {zh:开车}.
+vn18|Tiếng Anh nói so sánh {en:taller than}. Tiếng Trung nói {zh:比}: {zh:比厨师高}.
+vn19|Câu ra lệnh, tiếng Anh bắt đầu bằng việc làm: {en:Look at the clock}.
+vn20|Có tiếng Anh Anh và Anh Mỹ: {en:shop} và {en:store}, {en:lorry} và {en:truck}. Con dùng từ nào cũng đúng.

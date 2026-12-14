@@ -1,0 +1,788 @@
+{
+ "nguoi_ra": "Người rà độc lập thứ hai (vai giáo viên tiểu học bản ngữ, Phổ thông thoại đại lục)",
+ "ghi_chung": [
+  "Mọi chỗ có 一/不: TTS phải biến điệu (一 + thanh 4 → yí; 一 + thanh 1/2/3 → yì; 不 + thanh 4 → bú); riêng số thứ tự, giờ, ngày (第一, 一点 = 1 giờ, 一号) đọc yī.",
+  "V一V (看一看, 听一听, 说一说...): 一 đọc nhẹ; nghe kiểm vài file.",
+  "Tên Latin (Nam, Leo, Anna, Sue, Canopy, Starters) trong giọng Trung dễ bị đọc lạ; nên nghe kiểm hoặc ghép giọng Anh cho tên.",
+  "哪儿 phải ra một âm nǎr; nếu engine đọc tách thì dùng 哪里 cho bản giọng hoặc thu giọng thật.",
+  "Các clip 二点, 星期七, 去家, 是高, 猪是胖, 树里 là tiếng Trung SAI — chỉ chấp nhận nếu lời Việt nói rõ đây là cách nói sai."
+ ],
+ "loi_thay": [
+  {
+   "id": "k06",
+   "en": "You're a star!",
+   "zh": "你是小明星！",
+   "y_kien": "Không sai, nhưng 小明星 gợi 'ngôi sao nổi tiếng/minh tinh nhí'; giáo viên TQ hay khen trẻ bằng 你真棒 / 你是最棒的. Mức: chỉ là lựa chọn.",
+   "de_xuat": "你是最棒的！ (hoặc giữ 你是小明星！)"
+  },
+  {
+   "id": "k11",
+   "en": "Nice speaking!",
+   "zh": "说得真好！",
+   "y_kien": "Rủi ro TTS: 得 trong bổ ngữ đọc nhẹ 'de', không đọc 'dé/děi'. Câu đúng.",
+   "de_xuat": "giữ; pinyin shuō de zhēn hǎo"
+  },
+  {
+   "id": "k12",
+   "en": "Good listening!",
+   "zh": "听得真认真！",
+   "y_kien": "Rủi ro TTS: 得 = de (nhẹ). Câu đúng, tự nhiên.",
+   "de_xuat": "giữ; pinyin tīng de zhēn rènzhēn"
+  },
+  {
+   "id": "x04",
+   "en": "You get a star today!",
+   "zh": "今天你得到了一颗星星！",
+   "y_kien": "得到了 hơi sách vở và có rủi ro TTS (得 phải đọc dé). Cô giáo bản ngữ thường nói 'tặng con một ngôi sao'.",
+   "de_xuat": "今天送你一颗星星！ (sòng nǐ yì kē xīngxing) — nếu giữ thì pinyin dédào"
+  },
+  {
+   "id": "b09",
+   "en": "Make a sentence. Put the words in order.",
+   "zh": "排一排词语，组成一个句子。",
+   "y_kien": "组成 hơi trên YCT2 và giọng 'bài tập SGK'. Dễ hơn cho trẻ: xếp từ thành câu.",
+   "de_xuat": "把词语排一排，变成一句话。 (hoặc 排一排，说一句话。)"
+  },
+  {
+   "id": "h05",
+   "en": "Where is it?",
+   "zh": "它在哪儿？",
+   "y_kien": "Rủi ro TTS: 哪儿 phải đọc nhi hoá 'nǎr' (một âm), TTS có thể đọc tách 'nǎ ér'. Áp dụng cho mọi câu có 哪儿 (h17, g17, g35, g36, g37).",
+   "de_xuat": "giữ chữ; kiểm file giọng nghe ra nǎr. Nếu TTS đọc tách, dùng 哪里 (nǎlǐ) cho bản giọng"
+  },
+  {
+   "id": "h14",
+   "en": "Can you see it?",
+   "zh": "你看见了吗？",
+   "y_kien": "你看见了吗 = 'Con (đã) thấy chưa?', không hẳn 'Can you see it?'. Dùng được khi chỉ vào tranh; nếu muốn đúng nghĩa 'có thể thấy' thì dùng 能.",
+   "de_xuat": "你能看见吗？ (hoặc 你看到了吗？ nếu chỉ hỏi đã thấy chưa)"
+  },
+  {
+   "id": "h17",
+   "en": "Where are they?",
+   "zh": "他们在哪儿？",
+   "y_kien": "Như h05: 哪儿 = nǎr.",
+   "de_xuat": "giữ; kiểm giọng nǎr"
+  },
+  {
+   "id": "h20",
+   "en": "What would you like?",
+   "zh": "你想吃什么？",
+   "y_kien": "你想吃什么 = 'Con muốn ĂN gì?' — hẹp hơn 'What would you like?'. Đúng nếu chỉ dùng trong bài nhà hàng (Unit 12); nếu dùng chung thì lệch nghĩa.",
+   "de_xuat": "Ngoài bài đồ ăn: 你想要什么？"
+  },
+  {
+   "id": "h27",
+   "en": "What does Leo say?",
+   "zh": "Leo说什么？",
+   "y_kien": "Câu đúng; TTS tên Leo — kiểm giọng.",
+   "de_xuat": "giữ"
+  },
+  {
+   "id": "g01",
+   "en": "Hello! I'm Mr Nam, your new teacher. Welcome to Canopy!",
+   "zh": "你们好！我是Nam老师，你们的新老师。欢迎来到Canopy！",
+   "y_kien": "Câu đúng. Rủi ro TTS: tên Latin 'Nam', 'Canopy' trong giọng Trung dễ bị đọc ngắc/đánh vần. Cũng lưu ý app học một mình: 你们 (các con) vẫn ổn vì là lời chào cả lớp.",
+   "de_xuat": "giữ; nghe kiểm 'Nam老师', 'Canopy' (có thể cắt ghép giọng Anh cho tên)"
+  },
+  {
+   "id": "g02",
+   "en": "Let's remember what we know!",
+   "zh": "我们来复习学过的东西！",
+   "y_kien": "Rủi ro TTS: 东西 = 'đồ vật' đọc dōngxi (xi nhẹ), không phải dōngxī (đông tây). Câu hơi chung chung nhưng đúng.",
+   "de_xuat": "我们来复习学过的东西！ pinyin dōngxi; hoặc gọn hơn 我们来复习一下！"
+  },
+  {
+   "id": "g13",
+   "en": "Unit 4 story time! Talent Day!",
+   "zh": "第四单元故事时间！才艺日！",
+   "y_kien": "才艺日 hiểu được nhưng 才艺 không thuộc YCT và ít dùng một mình; trẻ TQ quen 才艺表演. Chỉ là lựa chọn.",
+   "de_xuat": "才艺表演日！ (hoặc giữ nếu truyện đã dùng 才艺日)"
+  },
+  {
+   "id": "g16",
+   "en": "Unit 5! Today we learn about places.",
+   "zh": "第五单元！今天我们学习地点。",
+   "y_kien": "地点 đúng nhưng hơi trang trọng (từ HSK3+, hay dùng trong văn bản). Với trẻ có thể dùng 地方. Chỉ là lựa chọn; phải khớp với tên chủ đề trong bài.",
+   "de_xuat": "今天我们学习地方的名字。 (hoặc giữ 地点)"
+  },
+  {
+   "id": "g17",
+   "en": "Unit 5 story time! Where are you going?",
+   "zh": "第五单元故事时间！你去哪儿？",
+   "y_kien": "Rủi ro TTS 哪儿 = nǎr.",
+   "de_xuat": "giữ"
+  },
+  {
+   "id": "g19",
+   "en": "Unit 6! Today we learn about jobs.",
+   "zh": "第六单元！今天我们学习职业。",
+   "y_kien": "职业 đúng nhưng trên YCT2; trẻ nói 工作. Chỉ là lựa chọn.",
+   "de_xuat": "今天我们学习各种工作。 (hoặc giữ 职业)"
+  },
+  {
+   "id": "g35",
+   "en": "Unit 11! Today we learn where things are.",
+   "zh": "第十一单元！今天我们学习说东西在哪儿。",
+   "y_kien": "Câu đúng. Rủi ro TTS: 东西 = dōngxi; 哪儿 = nǎr.",
+   "de_xuat": "giữ; kiểm giọng"
+  },
+  {
+   "id": "g36",
+   "en": "Unit 11 story time! Where is Teddy?",
+   "zh": "第十一单元故事时间！小熊在哪儿？",
+   "y_kien": "Teddy → 小熊: đổi tên riêng thành 'gấu nhỏ', được nếu truyện tiếng Trung gọi gấu là 小熊. Rủi ro TTS 哪儿 = nǎr.",
+   "de_xuat": "giữ nếu khớp truyện"
+  },
+  {
+   "id": "g37",
+   "en": "Let's review: where is it?",
+   "zh": "我们来复习：它在哪儿？",
+   "y_kien": "Rủi ro TTS 哪儿 = nǎr.",
+   "de_xuat": "giữ"
+  },
+  {
+   "id": "g38",
+   "en": "Unit 12! Today we go to a restaurant.",
+   "zh": "第十二单元！今天我们去饭店。",
+   "y_kien": "饭店 ở đại lục vừa là 'nhà hàng' vừa là 'khách sạn' (ví dụ 北京饭店 là khách sạn). Với trẻ, 餐厅 / 饭馆 rõ nghĩa 'nhà hàng' hơn. Phải thống nhất với từ trong bài Unit 12.",
+   "de_xuat": "今天我们去餐厅。 (nếu bài học dùng 饭店 thì giữ cho thống nhất)"
+  },
+  {
+   "id": "g40",
+   "en": "Let's review food and the restaurant.",
+   "zh": "我们来复习食物和饭店。",
+   "y_kien": "Như g38: 饭店 có thể hiểu là khách sạn.",
+   "de_xuat": "我们来复习食物和餐厅。 (thống nhất với g38)"
+  },
+  {
+   "id": "g42",
+   "en": "Today we say long sentences.",
+   "zh": "今天我们说长句子。",
+   "y_kien": "Rủi ro TTS: 长句子 — 长 phải đọc cháng (dài), không phải zhǎng.",
+   "de_xuat": "giữ; pinyin cháng jùzi"
+  },
+  {
+   "id": "g43",
+   "en": "Today we practise for the Starters test.",
+   "zh": "今天我们练习Starters考试题。",
+   "y_kien": "Câu đúng; rủi ro TTS với từ Latin 'Starters'.",
+   "de_xuat": "giữ; kiểm giọng"
+  },
+  {
+   "id": "g44",
+   "en": "Today we practise for the YCT test.",
+   "zh": "今天我们练习YCT考试题。",
+   "y_kien": "Câu đúng; 'YCT' TTS có thể đọc từng chữ cái kiểu Anh — chấp nhận được.",
+   "de_xuat": "giữ; kiểm giọng"
+  },
+  {
+   "id": "g48",
+   "en": "Little interpreter day! Help Leo and Xiaomei.",
+   "zh": "小翻译日！帮一帮Leo和小美。",
+   "y_kien": "Câu đúng; TTS tên Leo — kiểm giọng.",
+   "de_xuat": "giữ"
+  },
+  {
+   "id": "g59",
+   "en": "Welcome back! Let's start.",
+   "zh": "欢迎回来！我们开始！",
+   "y_kien": "我们开始！ hơi cụt; người bản ngữ gần như luôn thêm 吧 khi rủ.",
+   "de_xuat": "欢迎回来！我们开始吧！"
+  },
+  {
+   "id": "g60",
+   "en": "You finished Canopy! Congratulations!",
+   "zh": "你学完了Canopy！祝贺你！",
+   "y_kien": "Câu đúng; 了 = le. Rủi ro TTS tên 'Canopy'.",
+   "de_xuat": "giữ"
+  }
+ ],
+ "cau_bai_hoc": [
+  {
+   "id": "zh_302eb8ada8",
+   "zh": "一点",
+   "ngay": [
+    9,
+    12
+   ],
+   "y_kien": "OK nếu là 'một giờ' (ngày 9, 12 thuộc bài thời gian). RỦI RO TTS: 'một giờ' đọc yī diǎn (không biến điệu); TTS hay đọc thành yìdiǎn = 'một chút'. Phải nghe kiểm.",
+   "de_xuat": "giữ; pinyin yī diǎn; nếu TTS đọc yìdiǎn thì thu giọng thật hoặc dùng câu 现在一点 / 一点钟 (yī diǎn zhōng)"
+  },
+  {
+   "id": "zh_81164ca565",
+   "zh": "后",
+   "ngay": [
+    80
+   ],
+   "y_kien": "Có vấn đề: 后 đứng một mình không phải từ trẻ dùng; từ chỉ vị trí cần là 后面 (hoặc 后边). Nếu là 'sau đó' thì là 然后 / 以后. Đọc hòu.",
+   "de_xuat": "后面 (hòumiàn) — hoặc 然后 tuỳ nghĩa tiếng Anh ở ngày 80"
+  },
+  {
+   "id": "zh_1f1c528ba7",
+   "zh": "三日",
+   "ngay": [
+    13
+   ],
+   "y_kien": "Chưa ổn: 三日 là dạng viết/trang trọng, trẻ nói 三号. 三日 đứng riêng còn có thể hiểu 'ba ngày'. Nếu bài muốn dạy chữ 日 trên lịch thì ghi rõ 'viết 日, nói 号'.",
+   "de_xuat": "三号 (sān hào); nếu giữ 日 thì dùng 十二月三日 (viết) kèm 三号 (nói)"
+  },
+  {
+   "id": "zh_bea1280a11",
+   "zh": "星期几，几月几号",
+   "ngay": [
+    17
+   ],
+   "y_kien": "Sai thứ tự ngày tháng: tiếng Trung đi từ lớn đến nhỏ, tháng-ngày rồi mới tới thứ: 几月几号，星期几 (ví dụ 今天几月几号星期几？).",
+   "de_xuat": "几月几号，星期几？"
+  },
+  {
+   "id": "zh_659c5c32a8",
+   "zh": "星期二，十二月三号",
+   "ngay": [
+    17
+   ],
+   "y_kien": "Sai thứ tự như trên: chuẩn là tháng-ngày trước, thứ sau.",
+   "de_xuat": "十二月三号，星期二"
+  },
+  {
+   "id": "zh_e08bd4a36d",
+   "zh": "Anna的生日是明天",
+   "ngay": [
+    20
+   ],
+   "y_kien": "Đúng ngữ pháp. Tự nhiên hơn khi đặt thời gian lên đầu: 明天是Anna的生日. Chỉ là lựa chọn. Rủi ro TTS tên Anna.",
+   "de_xuat": "明天是Anna的生日。 (hoặc giữ)"
+  },
+  {
+   "id": "zh_98ed2a633e",
+   "zh": "喜欢阅读",
+   "ngay": [
+    31
+   ],
+   "y_kien": "Chưa phù hợp trình độ: 阅读 là từ sách vở (HSK4); trẻ 7–10 nói 看书. Nghĩa 'like reading' giữ nguyên.",
+   "de_xuat": "喜欢看书 (xǐhuan kàn shū)"
+  },
+  {
+   "id": "zh_7f4afdb4fe",
+   "zh": "是员工",
+   "ngay": [
+    50,
+    56
+   ],
+   "y_kien": "Có vấn đề: 员工 = 'nhân viên (của một công ty)', từ người lớn, ngoài YCT, ít khi dùng để nói nghề của bố mẹ với trẻ ('bố là 员工' nghe lạ vì không nói nhân viên của đâu). Thiếu chủ ngữ cũng làm cụm khó dùng một mình.",
+   "de_xuat": "在公司工作 (zài gōngsī gōngzuò) hoặc 是公司职员; nếu tiếng Anh là 'office worker' thì 在办公室工作"
+  },
+  {
+   "id": "zh_7367cbf202",
+   "zh": "你感觉怎么样？我很开心。",
+   "ngay": [
+    2
+   ],
+   "y_kien": "OK, đúng và tự nhiên. 感觉 hơi trên YCT2 nhưng thông dụng. Phương án dễ hơn: 你今天开心吗？/你怎么样？",
+   "de_xuat": "giữ (tuỳ chọn: 你今天怎么样？我很开心。)"
+  },
+  {
+   "id": "zh_a9d7a253db",
+   "zh": "我们在蛋糕上加六根蜡烛！",
+   "ngay": [
+    15
+   ],
+   "y_kien": "Chưa tự nhiên: 加 = 'thêm' (như thêm muối), người TQ không nói 加蜡烛. Cắm nến là 插 (chā) ; dễ hơn là 放 (đặt).",
+   "de_xuat": "我们在蛋糕上插六根蜡烛！ (hoặc 放六根蜡烛)"
+  },
+  {
+   "id": "zh_663fcd1001",
+   "zh": "今天星期二，十二月三号。",
+   "ngay": [
+    17,
+    17,
+    38
+   ],
+   "y_kien": "Đúng nghĩa nhưng thứ tự chưa chuẩn: chuẩn nói/viết là ngày tháng trước, thứ sau. 今天星期二。今天十二月三号。 tách hai câu cũng được. (Lưu ý 3/12 là thứ Ba vào năm 2024; nếu truyện ghi năm khác cần khớp lịch.)",
+   "de_xuat": "今天十二月三号，星期二。"
+  },
+  {
+   "id": "zh_7a4bd17abe",
+   "zh": "妈妈说：吃早饭的时候不说话！",
+   "ngay": [
+    25
+   ],
+   "y_kien": "Chưa tự nhiên: mẹ ra lệnh cần 不要/别; 不说话 nghe như mô tả thói quen, không phải lời dặn.",
+   "de_xuat": "妈妈说：吃早饭的时候不要说话！"
+  },
+  {
+   "id": "zh_aac68fa13e",
+   "zh": "我去公园和朋友说话、玩。",
+   "ngay": [
+    44
+   ],
+   "y_kien": "Chưa tự nhiên: liệt kê 说话、玩 sau 和朋友 nghe như dịch từng chữ. Người bản ngữ nói 和朋友一起玩 / 聊天.",
+   "de_xuat": "我去公园和朋友一起玩。 (hoặc 我去公园和朋友聊天、玩。)"
+  },
+  {
+   "id": "zh_fd764cb933",
+   "zh": "看操场！女孩是Sue，她有一个篮球。",
+   "ngay": [
+    109
+   ],
+   "y_kien": "Chưa tự nhiên: 女孩是Sue thiếu chỉ định từ; phải nói 那个女孩 (cô bé đó). 看操场！ dùng được, nhưng tự nhiên hơn: 看，操场上……",
+   "de_xuat": "看操场！那个女孩是Sue，她有一个篮球。 (hoặc 看！操场上的那个女孩是Sue……)"
+  },
+  {
+   "id": "zh_0e2bd8f709",
+   "zh": "在越南，我们有桃花。",
+   "ngay": [
+    120
+   ],
+   "y_kien": "OK về ngữ pháp và văn hoá (hoa đào ngày Tết ở miền Bắc VN). Có thể thêm thời điểm cho rõ: 春节的时候.",
+   "de_xuat": "giữ (tuỳ chọn: 在越南，春节的时候我们有桃花。)"
+  },
+  {
+   "id": "zh_d9f6a3ee2d",
+   "zh": "过生日的时候，我们吃梨，喝青柠汁。",
+   "ngay": [
+    16
+   ],
+   "y_kien": "Văn hoá: với người Hoa, 梨 (lí) đồng âm 离 'chia lìa', tránh dùng trong dịp vui/làm quà; sinh nhật kiểu TQ là 蛋糕, 长寿面. Ngữ pháp đúng. 青柠汁 (nước chanh xanh) ngoài YCT; dễ hơn 果汁. Đây là kiêng nhẹ, chị cân nhắc vì bối cảnh có thể là gia đình Việt.",
+   "de_xuat": "过生日的时候，我们吃蛋糕，喝果汁。 (hoặc đổi 梨 → 苹果/橙子)"
+  },
+  {
+   "id": "zh_69942208cf",
+   "zh": "两个阿姨带来了一个椰子蛋糕和一些梨。",
+   "ngay": [
+    17
+   ],
+   "y_kien": "Ngữ pháp đúng. Văn hoá: mang 梨 làm quà (送梨 = 送离) bị người Hoa kiêng, nhất là trong sinh nhật. 椰子 ngoài YCT (chấp nhận nếu truyện cần). 了 đọc le.",
+   "de_xuat": "两个阿姨带来了一个椰子蛋糕和一些苹果。 (đổi 梨 → 苹果/橙子/香蕉)"
+  }
+ ],
+ "clip_chen": [
+  {
+   "zh": "...",
+   "y_kien": "Không phải chữ Trung; TTS sẽ đọc rỗng hoặc lỗi. Bỏ clip này.",
+   "pinyin": ""
+  },
+  {
+   "zh": "Anna的",
+   "y_kien": "Tên Latin trong giọng Trung dễ đọc sai; 的 = de.",
+   "pinyin": "Anna de"
+  },
+  {
+   "zh": "Leo喝果汁",
+   "y_kien": "Tên Latin Leo — kiểm giọng.",
+   "pinyin": "Leo hē guǒzhī"
+  },
+  {
+   "zh": "一个礼物",
+   "y_kien": "Biến điệu 一: yí gè.",
+   "pinyin": "yí ge lǐwù"
+  },
+  {
+   "zh": "一只鸭子",
+   "y_kien": "Biến điệu 一 trước thanh 1 → yì; 只 = zhī (lượng từ, không đọc zhǐ).",
+   "pinyin": "yì zhī yāzi"
+  },
+  {
+   "zh": "一张卡片",
+   "y_kien": "Biến điệu 一 → yì.",
+   "pinyin": "yì zhāng kǎpiàn"
+  },
+  {
+   "zh": "一棵大树",
+   "y_kien": "Biến điệu 一 → yì.",
+   "pinyin": "yì kē dà shù"
+  },
+  {
+   "zh": "上",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: shàng.",
+   "pinyin": "shàng"
+  },
+  {
+   "zh": "不",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: bù (đứng riêng đọc thanh 4; trước thanh 4 thành bú).",
+   "pinyin": "bù"
+  },
+  {
+   "zh": "不会",
+   "y_kien": "Biến điệu 不 → bú.",
+   "pinyin": "bú huì"
+  },
+  {
+   "zh": "不去",
+   "y_kien": "Biến điệu 不 trước thanh 4 → bú (dễ bị đọc bù).",
+   "pinyin": "bú qù"
+  },
+  {
+   "zh": "不是",
+   "y_kien": "Biến điệu 不 → bú.",
+   "pinyin": "bú shì"
+  },
+  {
+   "zh": "两",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: liǎng.",
+   "pinyin": "liǎng"
+  },
+  {
+   "zh": "个",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: gè (sau số đọc nhẹ ge).",
+   "pinyin": "gè"
+  },
+  {
+   "zh": "中间",
+   "y_kien": "Đa âm: 间 = jiān (không phải jiàn).",
+   "pinyin": "zhōngjiān"
+  },
+  {
+   "zh": "也",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: yě.",
+   "pinyin": "yě"
+  },
+  {
+   "zh": "二点",
+   "y_kien": "SAI: giờ phải nói 两点, không nói 二点. Nếu đây là ví dụ lỗi trong lời giải thích tiếng Việt thì giữ nhưng lời Việt phải nói rõ là sai; nếu không, đổi thành 两点.",
+   "pinyin": "èr diǎn (sai) → 两点 liǎng diǎn"
+  },
+  {
+   "zh": "什么时候",
+   "y_kien": "候 đọc nhẹ.",
+   "pinyin": "shénme shíhou"
+  },
+  {
+   "zh": "先",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: xiān.",
+   "pinyin": "xiān"
+  },
+  {
+   "zh": "几点",
+   "y_kien": "Đa âm: 几 = jǐ (không phải jī).",
+   "pinyin": "jǐ diǎn"
+  },
+  {
+   "zh": "去",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: qù.",
+   "pinyin": "qù"
+  },
+  {
+   "zh": "去商店买东西",
+   "y_kien": "东西 = dōngxi (đồ), không phải dōngxī (đông tây).",
+   "pinyin": "qù shāngdiàn mǎi dōngxi"
+  },
+  {
+   "zh": "去家",
+   "y_kien": "SAI: 'về nhà' là 回家, không nói 去家. Chỉ dùng như ví dụ lỗi.",
+   "pinyin": "qù jiā (sai) → 回家 huí jiā"
+  },
+  {
+   "zh": "号",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: hào (không phải háo).",
+   "pinyin": "hào"
+  },
+  {
+   "zh": "吃",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: chī.",
+   "pinyin": "chī"
+  },
+  {
+   "zh": "吗",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: ma (thanh nhẹ; đứng riêng TTS dễ đọc mǎ/má).",
+   "pinyin": "ma"
+  },
+  {
+   "zh": "和",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: hé (không phải hè/huó).",
+   "pinyin": "hé"
+  },
+  {
+   "zh": "哪儿",
+   "y_kien": "Rủi ro TTS: nhi hoá, một âm nǎr; TTS có thể đọc tách nǎ ér.",
+   "pinyin": "nǎr"
+  },
+  {
+   "zh": "喝",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: hē (không phải hè).",
+   "pinyin": "hē"
+  },
+  {
+   "zh": "在中间",
+   "y_kien": "Đa âm: 间 = jiān.",
+   "pinyin": "zài zhōngjiān"
+  },
+  {
+   "zh": "在房间",
+   "y_kien": "Thiếu phương vị từ: tiếng Trung nói 在房间里.",
+   "pinyin": "zài fángjiān lǐ"
+  },
+  {
+   "zh": "坐",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: zuò.",
+   "pinyin": "zuò"
+  },
+  {
+   "zh": "大",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: dà (không phải dài).",
+   "pinyin": "dà"
+  },
+  {
+   "zh": "天",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: tiān.",
+   "pinyin": "tiān"
+  },
+  {
+   "zh": "太阳在天空中",
+   "y_kien": "Đúng nhưng hơi văn viết; trẻ nói 太阳在天上.",
+   "pinyin": "tàiyáng zài tiānkōng zhōng (tuỳ chọn: 太阳在天上 tàiyáng zài tiān shang)"
+  },
+  {
+   "zh": "家后面有一棵树",
+   "y_kien": "Biến điệu 一 → yì.",
+   "pinyin": "jiā hòumiàn yǒu yì kē shù"
+  },
+  {
+   "zh": "很",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: hěn.",
+   "pinyin": "hěn"
+  },
+  {
+   "zh": "很好玩",
+   "y_kien": "好 = hǎo (không phải hào).",
+   "pinyin": "hěn hǎowán"
+  },
+  {
+   "zh": "很难过",
+   "y_kien": "难 = nán (không phải nàn).",
+   "pinyin": "hěn nánguò"
+  },
+  {
+   "zh": "我",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: wǒ.",
+   "pinyin": "wǒ"
+  },
+  {
+   "zh": "我们一起",
+   "y_kien": "Biến điệu 一 → yì.",
+   "pinyin": "wǒmen yìqǐ"
+  },
+  {
+   "zh": "我家旁边有一条河",
+   "y_kien": "Biến điệu 一 → yì.",
+   "pinyin": "wǒ jiā pángbiān yǒu yì tiáo hé"
+  },
+  {
+   "zh": "我觉得",
+   "y_kien": "Đa âm: 觉 = jué (không phải jiào).",
+   "pinyin": "wǒ juéde"
+  },
+  {
+   "zh": "日",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: rì.",
+   "pinyin": "rì"
+  },
+  {
+   "zh": "星星",
+   "y_kien": "Âm tiết sau đọc nhẹ.",
+   "pinyin": "xīngxing"
+  },
+  {
+   "zh": "星期七",
+   "y_kien": "SAI: không có 星期七; Chủ nhật là 星期天/星期日. Chỉ dùng nếu là ví dụ lỗi có nói rõ.",
+   "pinyin": "xīngqī qī (sai) → 星期天 xīngqītiān"
+  },
+  {
+   "zh": "星期几",
+   "y_kien": "几 = jǐ.",
+   "pinyin": "xīngqī jǐ"
+  },
+  {
+   "zh": "是",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: shì.",
+   "pinyin": "shì"
+  },
+  {
+   "zh": "是高",
+   "y_kien": "SAI: tính từ làm vị ngữ không dùng 是, phải dùng 很 (很高). Chỉ dùng như ví dụ lỗi.",
+   "pinyin": "shì gāo (sai) → 很高 hěn gāo"
+  },
+  {
+   "zh": "月",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: yuè.",
+   "pinyin": "yuè"
+  },
+  {
+   "zh": "有",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: yǒu.",
+   "pinyin": "yǒu"
+  },
+  {
+   "zh": "朵",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: duǒ.",
+   "pinyin": "duǒ"
+  },
+  {
+   "zh": "树上边",
+   "y_kien": "Đúng (khẩu ngữ). 边 nhẹ.",
+   "pinyin": "shù shàngbian"
+  },
+  {
+   "zh": "树里",
+   "y_kien": "Chưa đúng: 'trên cây' (chim, quả) là 树上; 树里 chỉ 'bên trong thân cây', ít dùng. Nếu là ví dụ lỗi thì nói rõ.",
+   "pinyin": "shù lǐ → 树上 shù shang"
+  },
+  {
+   "zh": "根",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: gēn.",
+   "pinyin": "gēn"
+  },
+  {
+   "zh": "棵",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: kē.",
+   "pinyin": "kē"
+  },
+  {
+   "zh": "比",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: bǐ.",
+   "pinyin": "bǐ"
+  },
+  {
+   "zh": "熊",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: xióng.",
+   "pinyin": "xióng"
+  },
+  {
+   "zh": "猪是胖",
+   "y_kien": "SAI: phải là 猪很胖. Chỉ dùng như ví dụ lỗi (cặp với 猪很胖).",
+   "pinyin": "zhū shì pàng (sai) → 猪很胖 zhū hěn pàng"
+  },
+  {
+   "zh": "猫",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: māo.",
+   "pinyin": "māo"
+  },
+  {
+   "zh": "瘦",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: shòu.",
+   "pinyin": "shòu"
+  },
+  {
+   "zh": "的",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: de (thanh nhẹ; đứng riêng TTS dễ đọc dí/dì).",
+   "pinyin": "de"
+  },
+  {
+   "zh": "盒子上边",
+   "y_kien": "Đúng. 边 nhẹ.",
+   "pinyin": "hézi shàngbian"
+  },
+  {
+   "zh": "看",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: kàn (không phải kān).",
+   "pinyin": "kàn"
+  },
+  {
+   "zh": "短",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: duǎn.",
+   "pinyin": "duǎn"
+  },
+  {
+   "zh": "矮",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: ǎi.",
+   "pinyin": "ǎi"
+  },
+  {
+   "zh": "站",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: zhàn.",
+   "pinyin": "zhàn"
+  },
+  {
+   "zh": "第一",
+   "y_kien": "Số thứ tự: 一 đọc yī, không biến điệu.",
+   "pinyin": "dì yī"
+  },
+  {
+   "zh": "给你",
+   "y_kien": "Đa âm: 给 = gěi (không phải jǐ).",
+   "pinyin": "gěi nǐ"
+  },
+  {
+   "zh": "老",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: lǎo.",
+   "pinyin": "lǎo"
+  },
+  {
+   "zh": "胖",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: pàng (không phải pán).",
+   "pinyin": "pàng"
+  },
+  {
+   "zh": "腿",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: tuǐ.",
+   "pinyin": "tuǐ"
+  },
+  {
+   "zh": "花",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: huā.",
+   "pinyin": "huā"
+  },
+  {
+   "zh": "谁的",
+   "y_kien": "谁 đọc shéi (khẩu ngữ, phổ biến) hoặc shuí; nên thống nhất shéi.",
+   "pinyin": "shéi de"
+  },
+  {
+   "zh": "车",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: chē (không phải jū).",
+   "pinyin": "chē"
+  },
+  {
+   "zh": "还",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: hái (không phải huán).",
+   "pinyin": "hái"
+  },
+  {
+   "zh": "还是",
+   "y_kien": "Đa âm: 还 = hái.",
+   "pinyin": "háishi"
+  },
+  {
+   "zh": "这个农场",
+   "y_kien": "个 đọc nhẹ.",
+   "pinyin": "zhège nóngchǎng"
+  },
+  {
+   "zh": "都",
+   "y_kien": "RỦI RO TTS cao (đa âm/thanh nhẹ). Đọc đúng: dōu (không phải dū).",
+   "pinyin": "dōu"
+  },
+  {
+   "zh": "里",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: lǐ.",
+   "pinyin": "lǐ"
+  },
+  {
+   "zh": "长寿面",
+   "y_kien": "Đa âm: 长 = cháng (không phải zhǎng).",
+   "pinyin": "chángshòumiàn"
+  },
+  {
+   "zh": "饭",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: fàn.",
+   "pinyin": "fàn"
+  },
+  {
+   "zh": "骑",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: qí.",
+   "pinyin": "qí"
+  },
+  {
+   "zh": "鸡",
+   "y_kien": "Chữ đơn, kiểm cách đọc. Đọc đúng: jī.",
+   "pinyin": "jī"
+  }
+ ],
+ "can_cu": [
+  "CC-CEDICT (pycccedict) tra 员工, 阅读, 饭店 (restaurant/hotel), 话筒, 打钩, 青柠, 椰子, 才艺; jieba tách từ; pypinyin sinh pinyin",
+  "https://flexiclasses.com/grammar/date-in-chinese/ (thứ tự lớn→nhỏ, ví dụ 今天几月几号星期几)",
+  "https://human.libretexts.org/Bookshelves/Languages/Chinese/Introductory_Chinese_Grammar_I_-_under_construction/02%3A_Grammatical_Structures/2.01%3A_Basics/2.04%3A_Simple_%22noun___adjective%22_sentences (danh từ + 很 + tính từ, không dùng 是)",
+  "https://resources.allsetlearning.com/chinese/grammar/很"
+ ]
+}

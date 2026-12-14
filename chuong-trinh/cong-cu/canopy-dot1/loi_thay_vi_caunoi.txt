@@ -1,0 +1,121 @@
+# Lời thầy Nam tiếng Việt: ghi chú Cầu nối (mỗi ngày 1 câu). {en:...} và {zh:...} là clip chèn (cùng giọng Puck), câu Việt không chứa pinyin.
+1|Hai tiếng đều trả lời bằng con số. Tiếng Anh nói {en:six years old}, tiếng Trung chỉ cần {zh:六岁}.
+2|Tiếng Anh nói {en:I'm happy}, tiếng Trung nói {zh:我很开心}. Tiếng Trung dùng {zh:很}, không dùng {zh:是}.
+3|Tiếng Anh nói {en:on the bed}, tiếng Trung nói {zh:在床上}. Chữ {zh:上} đứng sau đồ vật.
+4|Tiếng Anh thêm s: {en:two apples}. Tiếng Trung không đổi, chỉ thêm {zh:个}: {zh:两个苹果}.
+5|Tiếng Anh mỗi thứ có một tên riêng. Tiếng Trung nói {zh:星期} rồi thêm số: {en:Monday} là {zh:星期一}, {en:Tuesday} là {zh:星期二}.
+6|Chủ nhật là {zh:星期天}, không có {zh:星期七} đâu nhé. Sách và lịch còn viết {zh:星期日}. Tiếng Anh nói {en:on Sunday}, tiếng Trung chỉ cần {zh:星期天}.
+7|Tháng tiếng Anh có tên riêng, tháng tiếng Trung là số cộng {zh:月}. {en:October} là {zh:十月}.
+8|Tiếng Anh nói {en:look at}, tiếng Trung chỉ cần {zh:看}, không cần thêm gì.
+9|Bảy giờ là {zh:七点}. Nhưng hai giờ là {zh:两点}, không nói {zh:二点}.
+10|Tiếng Anh đặt {en:not} sau {en:is}: {en:It's not}. Tiếng Trung đặt {zh:不} trước {zh:是}: {zh:不是}.
+11|Câu hỏi có hay không: tiếng Anh đưa {en:Is} lên đầu câu. Tiếng Trung giữ nguyên câu, thêm {zh:吗} ở cuối.
+12|Muốn nói "không phải", tiếng Anh dùng {en:not}, tiếng Trung dùng {zh:不是}. Nói giờ thì hai là {zh:两}.
+13|Hôm qua, hôm nay, ngày mai tiếng Trung đều có chữ {zh:天}. Ngày mùng ba là {zh:三号}.
+14|Tiếng Anh để {en:When} ở đầu câu. Trong câu này, tiếng Trung để {zh:什么时候} ở cuối câu, đúng chỗ câu trả lời.
+15|Tiếng Anh thêm s: {en:six candles}. Tiếng Trung không đổi, thêm {zh:根}: {zh:六根蜡烛}.
+16|{en:In China} là {zh:在中国}, đều đứng đầu câu. Mì sinh nhật tiếng Trung là {zh:长寿面}, nghĩa là mì sống lâu.
+17|Tiếng Trung nói tháng trước, ngày sau: {en:December third} là {zh:十二月三号}.
+18|Tiếng Anh đổi {en:was} và {en:is} theo hôm qua, hôm nay. Tiếng Trung không đổi gì cả.
+19|Hai tiếng đều nói lời chúc trước, tên sau. {en:Happy birthday} là {zh:生日快乐}.
+20|Tiếng Anh để {en:Is} ở đầu câu, tiếng Trung để {zh:吗} ở cuối câu. {en:in June} là {zh:六月}.
+21|Tiếng Anh để giờ ở cuối câu. Tiếng Trung để giờ trước việc làm: {zh:我早上七点起床}.
+22|{en:breakfast} là {zh:早饭}, {en:lunch} là {zh:午饭}, đều có chữ {zh:饭}.
+23|{en:in the evening} ở cuối câu tiếng Anh. Tiếng Trung để {zh:晚上} trước giờ: {zh:晚上九点}.
+24|Tiếng Anh nói {en:in his room} ở cuối câu. Tiếng Trung để {zh:在房间} trước việc làm.
+25|{en:On Saturday} là {zh:星期六}, đứng đầu câu, tiếng Trung không cần {en:on}.
+26|Hai việc nối nhau: tiếng Anh cần {en:and}, tiếng Trung chỉ cần ngắt hơi một chút.
+27|Nói về bạn khác, tiếng Anh thêm s: {en:goes}. Tiếng Trung {zh:去} không đổi.
+28|Tiếng Anh nói giờ ở cuối câu. Tiếng Trung nói {zh:九点} trước {zh:起床}.
+29|Tiếng Anh thêm i n g: {en:singing}. Tiếng Trung {zh:唱歌} không đổi.
+30|Xem ti vi dùng mắt: {zh:看电视}. Nghe nhạc dùng tai: {zh:听音乐}.
+31|Tiếng Anh nói {en:with her mum} ở cuối câu. Tiếng Trung để {zh:和妈妈} trước việc làm.
+32|{en:I think} là {zh:我觉得}. Tiếng Trung nói {zh:很好玩}, không dùng {zh:是}.
+33|Tiếng Anh chơi gì cũng nói {en:play}. Tiếng Trung chọn {zh:打篮球} cho bóng rổ, {zh:踢足球} cho bóng đá.
+34|Tiếng Anh để {en:Do} ở đầu câu, tiếng Trung để {zh:吗} ở cuối. Trả lời không thích thì nói {zh:不喜欢}.
+35|{en:doesn't like} là {zh:不喜欢}. Tiếng Trung không cần thêm gì như {en:does}.
+36|{en:or} là {zh:还是}, đứng giữa hai việc. Tiếng Trung không có {en:Do} ở đầu.
+37|Tiếng Anh hỏi {en:What day} ở đầu câu. Tiếng Trung để {zh:星期几} đúng chỗ câu trả lời {zh:星期一}.
+38|Hai tiếng đều nói tháng trước, ngày sau: {en:June eighth} là {zh:六月八号}.
+39|Tiếng Anh hỏi {en:What time} ở đầu câu. Tiếng Trung để {zh:几点} trước việc làm.
+40|Tiếng Anh để {en:What} ở đầu câu. Tiếng Trung để {zh:什么} ở cuối câu, đúng chỗ câu trả lời.
+41|Đi về nhà, tiếng Trung nói {zh:回家}, không nói {zh:去家}.
+42|Tiếng Anh nói có cái gì trước, rồi mới nói ở đâu. Tiếng Trung nói chỗ trước: {zh:街上有电影院}.
+43|Tiếng Anh cần {en:to}: {en:go to the shop to buy things}. Tiếng Trung đặt hai việc liền nhau: {zh:去商店买东西}.
+44|{en:first} là {zh:先}, {en:then} là {zh:然后}. {en:First} đứng đầu câu, còn {zh:先} đứng sau {zh:我}.
+45|Thời gian đứng đầu câu ở cả hai tiếng. Tiếng Anh cần {en:on}, tiếng Trung không cần.
+46|Về nhà ăn tối: tiếng Trung không cần {en:to}, nói {zh:回家吃晚饭}.
+47|{en:every day} là {zh:每天}. Tiếng Trung thêm {zh:都} ở sau.
+48|{en:doesn't go} là {zh:不去}. {en:doesn't} và {zh:不} đều đứng trước việc làm.
+49|Tiếng Anh nói {en:a dentist}, có {en:a}. Tiếng Trung chỉ nói {zh:牙医}.
+50|Tiếng Anh đưa {en:Is} lên đầu câu. Tiếng Trung giữ nguyên câu, thêm {zh:吗} ở cuối.
+51|Tiếng Anh nói việc trước, nơi sau. Tiếng Trung nói nơi trước: {zh:在学校工作}.
+52|{en:my} là {zh:我的}. Hai câu đi cùng thứ tự: {en:I love my job} và {zh:我爱我的工作}.
+53|Người thân thì tiếng Trung không cần {zh:的}: {zh:我妈妈}.
+54|Tiếng Anh để {en:at a hospital} ở cuối. Tiếng Trung để {zh:在医院} ở giữa câu.
+55|{en:Anna's} là {zh:Anna的}. Tiếng Trung để {zh:哪儿} đúng chỗ câu trả lời.
+56|Của ai: tiếng Anh thêm {en:'s}, tiếng Trung thêm {zh:的}. Tiếng Trung không cần {en:a}.
+57|Nhiều xe tiếng Trung có chung chữ {zh:车}: {zh:汽车}, {zh:火车}, {zh:自行车}.
+58|Tiếng Anh có hai từ {en:lorry} và {en:truck}. Tiếng Trung thường nói {zh:卡车}.
+59|Tiếng Anh nói {en:by bike} ở cuối câu. Tiếng Trung nói {zh:骑自行车} trước {zh:去}. Xe đạp thì {zh:骑}, xe buýt thì {zh:坐}.
+60|Đi bộ, tiếng Anh nói {en:walk to}, không nói {en:by walk}. Tiếng Trung nói {zh:走路去}.
+61|{en:take a train} là {zh:坐火车}, đứng trước {zh:去}. Tên thành phố {zh:北京} tiếng Anh là {en:Beijing}.
+62|Tiếng Anh thêm s: {en:drives}. Tiếng Trung {zh:开车} không đổi.
+63|Về nhà: tiếng Anh không cần {en:to}, tiếng Trung không cần {zh:去}. Nói {zh:回家}.
+64|Tiếng Anh để {en:How does} ở đầu câu. Tiếng Trung để {zh:怎么} trước {zh:去}.
+65|Tiếng Anh để {en:what} ở đầu câu. Tiếng Trung để {zh:什么} đúng chỗ câu trả lời.
+66|Mẹo nhớ: {zh:熊猫} là {zh:熊} con gấu cộng {zh:猫} con mèo.
+67|Tiếng Trung nói {zh:很高}, không nói {zh:是高}. Người thấp là {zh:矮}, cái đuôi ngắn là {zh:短}.
+68|{en:but} là {zh:可是}, {en:its} là {zh:它的}.
+69|{en:has got} là {zh:有}, {en:hasn't got} là {zh:没有}. Tiếng Anh thêm s: {en:legs}, tiếng Trung {zh:腿} không đổi.
+70|Mẹo nhớ: {zh:大象} có chữ {zh:大}, nghĩa là to.
+71|Tiếng Anh để {en:too} ở cuối câu. Tiếng Trung để {zh:也} trước {zh:很}.
+72|Tả con vật: tiếng Anh dùng {en:is}, tiếng Trung dùng {zh:很}.
+73|Ôn lại: tiếng Trung không cần {en:a} trước nghề, và nói {zh:在医院} trước {zh:工作}.
+74|Ôn lại: {en:has got} là {zh:有}, {en:hasn't got} là {zh:没有}.
+75|Hai tiếng đều trả lời ngắn được: {en:At the hospital} là {zh:在医院}.
+76|Ôn lại: {en:doesn't} là {zh:不}, cùng đứng trước việc làm.
+77|Mỗi tiếng có tiếng kêu riêng: lợn kêu {en:oink} và {zh:哼哼}. Tiếng Anh nói {en:two sheep}, không thêm s.
+78|Tả con vật: tiếng Trung dùng {zh:很}, không dùng {zh:是}: {zh:鸭子很可爱}.
+79|{en:fat} và {en:thin} là {zh:胖} và {zh:瘦}. Tiếng Trung nói {zh:猪很胖}, không nói {zh:猪是胖}.
+80|{zh:老} dùng cho người và con vật. {zh:年轻} thường dùng cho người. Vịt con là {zh:小鸭子}.
+81|{en:first} là {zh:第一}. {en:in the middle} là {zh:在中间}, không cần {zh:是}.
+82|{en:ours} là {zh:我们的}, đều đứng cuối câu. Tiếng Trung thêm {zh:个}: {zh:这个农场}.
+83|Truyện {en:The Ugly Duckling} tiếng Trung là {zh:丑小鸭}. {en:is sad} là {zh:很难过}.
+84|Câu này hai tiếng cùng thứ tự: {en:You are my friend} và {zh:你是我的朋友}.
+85|Tiếng Trung đếm cây bằng {zh:棵}: {zh:一棵大树}. Đếm hoa bằng {zh:朵}.
+86|{en:too} và {zh:还} đều là thêm nữa. {en:too} ở cuối câu, {zh:还} ở giữa câu.
+87|Cái gì ở đâu: {zh:太阳在天空中}. Tiếng Anh thêm s: {en:stars}, tiếng Trung {zh:星星} không đổi.
+88|{en:at night} là {zh:晚上}, {en:in the day} là {zh:白天}, đều đứng đầu câu được.
+89|Thời gian đứng đầu câu ở cả hai tiếng. Tiếng Trung không cần {en:on}.
+90|Xin phép: tiếng Anh đưa {en:Can} lên đầu câu. Tiếng Trung nói {zh:可以}, thêm {zh:吗} ở cuối.
+91|{en:in the day} là {zh:白天}. {en:can see} là {zh:可以看见}.
+92|{en:doesn't pick} là {zh:不摘}. Tiếng Anh thêm s: {en:flowers}, tiếng Trung {zh:花} không đổi.
+93|Tiếng Anh nói vị trí trước, đồ vật sau: {en:on top of the box}. Tiếng Trung nói đồ vật trước: {zh:盒子上边}.
+94|Câu ra lệnh mở đầu bằng việc làm: {en:Stand} là {zh:站}. {en:Stand behind me} là {zh:站在我后面}.
+95|Tiếng Anh nói cái cây trước. Tiếng Trung nói nơi trước rồi mới {zh:有}: {zh:家后面有一棵树}.
+96|Con mèo trên cây: {en:in the tree} là {zh:树上}, không nói {zh:树里}.
+97|{en:between} đứng trước hai đồ vật. {zh:中间} đứng sau hai đồ vật.
+98|Tiếng Anh nói {en:in the box}, tiếng Trung nói {zh:盒子里}. Chữ {zh:里} đứng sau đồ vật.
+99|{en:There is} là {zh:有}, đứng sau chỗ. {en:our house} là {zh:我们家}.
+100|{en:in front of} là {zh:前面}, {en:behind} là {zh:后面}. Tiếng Trung nói chỗ trước, rồi mới nói có cái gì.
+101|Tiếng Trung chọn {zh:吃} cho món ăn, {zh:喝} cho món uống. Ăn súp là {zh:喝汤}.
+102|{en:menu} là {zh:菜单}. Tiếng Trung thường bỏ {en:his}: {zh:Leo喝果汁}.
+103|{en:Here you are} là {zh:给你}. {en:Thank you} là {zh:谢谢}.
+104|{en:I'd like} là {zh:我想}, đứng đầu câu. Cảm ơn nhiều là {zh:太谢谢你了}.
+105|{en:and} là {zh:和}, nối hai món ăn. Tiếng Anh thêm s: {en:potatoes}, tiếng Trung {zh:土豆} không đổi.
+106|{en:chicken} vừa là con gà vừa là thịt gà. Tiếng Trung tách ra: {zh:鸡} là con gà, {zh:鸡肉} là thịt gà.
+107|Tiếng Anh để {en:What} ở đầu câu. Tiếng Trung để {zh:什么} ở cuối câu.
+108|{en:can't} là {zh:不会}, đứng trước việc làm. {en:helps him} là {zh:帮他}.
+109|Ôn lại: tiếng Anh để giờ ở cuối câu, tiếng Trung để giờ trước việc làm.
+110|Ôn lại: tiếng Trung không cần {en:a} trước nghề, và nói {zh:在医院} trước {zh:工作}.
+111|Ôn lại: tả con vật, tiếng Anh dùng {en:is}, tiếng Trung dùng {zh:很}.
+112|Ôn lại: tiếng Trung nói nơi trước, rồi {zh:有}, rồi đồ vật: {zh:我家旁边有一条河}.
+113|Tết Trung thu tiếng Trung là {zh:中秋节}. Mặt trăng là {zh:月亮}.
+114|Rủ nhau cùng làm: {en:Let's} là {zh:我们一起}.
+115|Mèo đen: hai tiếng đều nói màu trước con vật: {en:black cat} và {zh:黑猫}.
+116|Ôn lại lời lịch sự: {en:Here you are} là {zh:给你}, {en:Thank you} là {zh:谢谢}.
+117|Ôn lại vị trí: {en:on top of the tree} là {zh:树上边}. Đồ vật đứng trước chữ chỉ vị trí.
+118|Hai câu cùng thứ tự: ai, cho, ai, cái gì. Tiếng Trung thêm {zh:个}: {zh:一个礼物}.
+119|Lì xì tiếng Trung là {zh:红包}. Chúc năm mới là {zh:新年好}.
+120|{en:look at} là {zh:看}, tiếng Trung không cần {en:at}.

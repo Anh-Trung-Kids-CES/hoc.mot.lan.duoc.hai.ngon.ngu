@@ -1,0 +1,794 @@
+[
+ {
+  "id": "zh_d5babb0ab9",
+  "text": "数一数",
+  "van_de": "数 đa âm: shǔ (đếm, động từ) / shù (con số). 数一数 = shǔ yi shǔ; 一 giữa động từ lặp đọc nhẹ.",
+  "sua": "数一数",
+  "pinyin": "shǔ yi shǔ",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 数 shǔ \"to count\"; mẫu V一V"
+ },
+ {
+  "id": "zh_302eb8ada8",
+  "text": "一点",
+  "van_de": "Từ lẻ 一点 nghĩa \"1 giờ\" nhưng đứng một mình máy sẽ đọc yìdiǎn = \"một chút\". Thêm 钟 để không nhầm; nếu giữ 一点 thì phải nghe kiểm là yī diǎn.",
+  "sua": "一点钟",
+  "pinyin": "yī diǎn zhōng",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki/LibreTexts: giờ = số + 点(钟); 一点儿 yìdiǎnr = một chút"
+ },
+ {
+  "id": "zh_9f15541ba5",
+  "text": "长寿面",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "长寿面",
+  "pinyin": "cháng shòu miàn",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_c3781ffb96",
+  "text": "曲棍球",
+  "van_de": "曲 đa âm: qū (cong) / qǔ (bài hát). 曲棍球 phải đọc qūgùnqiú.",
+  "sua": "曲棍球",
+  "pinyin": "qū gùn qiú",
+  "muc_do": "nghe_kiem",
+  "can_cu": "hbreader/ChinesePod: 曲棍球 qūgùnqiú"
+ },
+ {
+  "id": "zh_28f11a71d8",
+  "text": "爱好",
+  "van_de": "爱好 đọc àihào (好 thanh 4). Máy có thể đọc hǎo (thanh 3) = \"tốt\".",
+  "sua": "爱好",
+  "pinyin": "ài hào",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 爱好 ài hào \"to like; hobby\"; 好 hào = to be fond of"
+ },
+ {
+  "id": "zh_ae5b286b85",
+  "text": "东西",
+  "van_de": "东西 = \"đồ vật\" đọc dōngxi (西 thanh nhẹ); đọc dōngxī là \"đông tây\".",
+  "sua": "东西",
+  "pinyin": "dōng xi",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 东西 dōngxi \"thing\"; dōngxī \"east and west\""
+ },
+ {
+  "id": "zh_106a9f9b29",
+  "text": "都",
+  "van_de": "都 đa âm: dōu (đều) / dū (thủ đô). Từ lẻ không có ngữ cảnh, phải nghe kiểm là dōu.",
+  "sua": "都",
+  "pinyin": "dōu",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 都 dōu \"all\"; dū \"capital\""
+ },
+ {
+  "id": "zh_208a06a0df",
+  "text": "转",
+  "van_de": "转 đa âm: zhuàn (quay tròn – bánh xe quay) / zhuǎn (rẽ, chuyển). Ngày 60 cạnh 轮子 → zhuàn.",
+  "sua": "转",
+  "pinyin": "zhuàn",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 转 zhuàn \"to revolve\"; zhuǎn \"to turn, change\""
+ },
+ {
+  "id": "zh_1f1ad15d01",
+  "text": "呢",
+  "van_de": "Trợ từ 呢 đứng một mình: máy có thể đọc ní (呢子 = vải dạ). Đọc đúng là ne (thanh nhẹ). Nếu được, nên thu trong khung \"你呢？\".",
+  "sua": "呢",
+  "pinyin": "ne",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 呢 ne (particle) / ní \"woolen cloth\""
+ },
+ {
+  "id": "zh_81164ca565",
+  "text": "后",
+  "van_de": "Chữ lẻ 后 không thành từ có nghĩa rõ khi nghe một mình (sau? đằng sau? hoàng hậu?). Cùng ngày 80 có cụm 后来 (sau đó, trong truyện vịt con) nên đề xuất 后来; nếu nghĩa là \"đằng sau\" thì dùng 后面. Chị kiểm nghĩa tiếng Anh đi kèm.",
+  "sua": "后来",
+  "pinyin": "hòu lái",
+  "muc_do": "nen_sua",
+  "can_cu": "CC-CEDICT: 后来 hòulái \"afterwards\"; 后面 hòumiàn \"behind\""
+ },
+ {
+  "id": "zh_cec70b0edd",
+  "text": "还",
+  "van_de": "还 đa âm: hái (còn, vẫn) / huán (trả lại). Từ lẻ, phải nghe kiểm là hái.",
+  "sua": "还",
+  "pinyin": "hái",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 还 hái \"still, also\"; huán \"to return\""
+ },
+ {
+  "id": "zh_2cf8453333",
+  "text": "教",
+  "van_de": "教 đa âm: jiāo (dạy, động từ) / jiào (giáo dục, trong 教室). Từ lẻ nghĩa \"dạy\" → jiāo; máy hay đọc jiào.",
+  "sua": "教",
+  "pinyin": "jiāo",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 教 jiāo \"to teach\"; jiào trong 教室, 教育"
+ },
+ {
+  "id": "zh_65d144efde",
+  "text": "我们数一数",
+  "van_de": "数一数 phải là shǔ yi shǔ (đếm), không phải shù.",
+  "sua": "我们数一数",
+  "pinyin": "wǒ men shǔ yi shǔ",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 数 shǔ \"to count\""
+ },
+ {
+  "id": "zh_1f1c528ba7",
+  "text": "三日",
+  "van_de": "Khi nói ngày trong khẩu ngữ dùng 号; 日 là dạng viết. Các mục khác của bài đều dùng 号 (三号, 八号) → thống nhất.",
+  "sua": "三号",
+  "pinyin": "sān hào",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\": 号 dùng khi nói, 日 khi viết"
+ },
+ {
+  "id": "zh_bea1280a11",
+  "text": "星期几，几月几号",
+  "van_de": "Trật tự ngày tháng tiếng Trung là 月 → 号 → 星期 (từ lớn đến nhỏ). Đảo lại nghe không chuẩn.",
+  "sua": "几月几号，星期几",
+  "pinyin": "jǐ yuè jǐ hào, xīng qī jǐ",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\": năm-tháng-ngày-thứ"
+ },
+ {
+  "id": "zh_659c5c32a8",
+  "text": "星期二，十二月三号",
+  "van_de": "Như trên: tháng-ngày trước, thứ sau.",
+  "sua": "十二月三号，星期二",
+  "pinyin": "shí èr yuè sān hào, xīng qī èr",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\""
+ },
+ {
+  "id": "zh_5a4e6361bb",
+  "text": "明天是",
+  "van_de": "Mảnh khung câu 明天是 bị cắt cụt, nghe như nói dở. Câu đầy đủ 明天是星期三 đã có (mục cụm khác) → bỏ.",
+  "sua": "",
+  "pinyin": "míng tiān shì",
+  "muc_do": "nen_sua",
+  "can_cu": "Không phải đơn vị nói hoàn chỉnh"
+ },
+ {
+  "id": "zh_e08bd4a36d",
+  "text": "Anna的生日是明天",
+  "van_de": "Đúng ngữ pháp nhưng người bản ngữ thường nói \"明天是Anna的生日\" (đưa thời gian lên đầu); câu này đã có ở mục câu ngày 17.",
+  "sua": "明天是Anna的生日",
+  "pinyin": "míng tiān shì Anna de shēng rì",
+  "muc_do": "nen_sua",
+  "can_cu": "Trạng ngữ thời gian thường đứng đầu câu (Grammar Wiki \"Time words\")"
+ },
+ {
+  "id": "zh_d11c3be2ca",
+  "text": "我的爱好",
+  "van_de": "爱好 đọc àihào (好 thanh 4). Máy có thể đọc hǎo (thanh 3) = \"tốt\".",
+  "sua": "我的爱好",
+  "pinyin": "wǒ de ài hào",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 爱好 ài hào \"to like; hobby\"; 好 hào = to be fond of"
+ },
+ {
+  "id": "zh_98ed2a633e",
+  "text": "喜欢阅读",
+  "van_de": "阅读 là từ sách vở (HSK4), trẻ không nói \"我喜欢阅读\"; trẻ nói 看书. (Từ lẻ 阅读 đang là từ lõi do chị chọn – nếu giữ thì cũng chỉ nên để làm từ nhận biết.)",
+  "sua": "喜欢看书",
+  "pinyin": "xǐ huan kàn shū",
+  "muc_do": "nen_sua",
+  "can_cu": "HSK: 阅读 cấp 4; 看书 cấp 1"
+ },
+ {
+  "id": "zh_d2c2bbac24",
+  "text": "你的爱好是什么",
+  "van_de": "爱好 đọc àihào (好 thanh 4). Máy có thể đọc hǎo (thanh 3) = \"tốt\".",
+  "sua": "你的爱好是什么",
+  "pinyin": "nǐ de ài hào shì shén me",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 爱好 ài hào \"to like; hobby\"; 好 hào = to be fond of"
+ },
+ {
+  "id": "zh_d869956b43",
+  "text": "先……然后………………",
+  "van_de": "Khung cấu trúc 先……然后…… có chuỗi dấu ………… thừa: TTS không đọc được hoặc đọc \"xiān rán hòu\" vô nghĩa. Bỏ; nếu cần audio thì dùng câu mẫu như 我先去商店，然后去公园。 (đã có).",
+  "sua": "",
+  "pinyin": "xiān rán hòu",
+  "muc_do": "loi",
+  "can_cu": "Không phải lời nói được"
+ },
+ {
+  "id": "zh_7f4afdb4fe",
+  "text": "是员工",
+  "van_de": "员工 = \"nhân viên (của công ty)\" (HSK5), không phải tên nghề, lạ với trẻ 7–10 khi đứng cạnh 护士/农民/消防员. Nếu tiếng Anh là \"worker\" thì dùng 工人; nếu là \"staff\" thì nên bỏ.",
+  "sua": "是工人",
+  "pinyin": "shì gōng rén",
+  "muc_do": "nen_sua",
+  "can_cu": "CC-CEDICT: 员工 \"staff, personnel\"; 工人 \"worker\""
+ },
+ {
+  "id": "zh_31d121d767",
+  "text": "很长",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "很长",
+  "pinyin": "hěn cháng",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_f1e0ff298b",
+  "text": "有长脖子",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng. (有长脖子 ngữ pháp được, khẩu ngữ hay nói 脖子很长).",
+  "sua": "有长脖子",
+  "pinyin": "yǒu cháng bó zi",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_9002183728",
+  "text": "长颈鹿的脖子很长",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "长颈鹿的脖子很长",
+  "pinyin": "cháng jǐng lù de bó zi hěn cháng",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_4dadad4543",
+  "text": "去商店买东西",
+  "van_de": "东西 (đồ) đọc dōngxi, thanh nhẹ.",
+  "sua": "去商店买东西",
+  "pinyin": "qù shāng diàn mǎi dōng xi",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 东西 dōngxi \"thing\""
+ },
+ {
+  "id": "zh_189d42f21e",
+  "text": "哼哼",
+  "van_de": "Tiếng lợn kêu 哼哼 hēnghēng – từ tượng thanh, máy hay đọc lệch. Nghe kiểm.",
+  "sua": "哼哼",
+  "pinyin": "hēng hēng",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 哼 hēng \"to snort\""
+ },
+ {
+  "id": "zh_f89f2e35ac",
+  "text": "哞",
+  "van_de": "Tiếng bò 哞 phải là mōu (thanh 1); máy dễ đọc móu.",
+  "sua": "哞",
+  "pinyin": "mōu",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 哞 mōu \"moo\""
+ },
+ {
+  "id": "zh_d67d997381",
+  "text": "咩",
+  "van_de": "Tiếng dê/cừu 咩 phải là miē (thanh 1).",
+  "sua": "咩",
+  "pinyin": "miē",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 咩 miē \"bleat\""
+ },
+ {
+  "id": "zh_21aceb2755",
+  "text": "嘎嘎",
+  "van_de": "Tiếng vịt 嘎嘎 gāgā – tượng thanh, nghe kiểm.",
+  "sua": "嘎嘎",
+  "pinyin": "gā gā",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 嘎嘎 gāgā \"quack\""
+ },
+ {
+  "id": "zh_854fdfaa7b",
+  "text": "第一个-",
+  "van_de": "Thừa dấu gạch \"-\" ở cuối (sót ký hiệu).",
+  "sua": "第一个",
+  "pinyin": "dì yī ge",
+  "muc_do": "loi",
+  "can_cu": "Ký hiệu lạ"
+ },
+ {
+  "id": "zh_d2b9d755ac",
+  "text": "一楼",
+  "van_de": "Số tầng 一楼 đọc yī lóu (số thứ tự, không biến điệu); máy có thể đọc yì lóu.",
+  "sua": "一楼",
+  "pinyin": "yī lóu",
+  "muc_do": "nghe_kiem",
+  "can_cu": "Quy tắc biến điệu 一: không biến khi là số thứ tự"
+ },
+ {
+  "id": "zh_b31f674d05",
+  "text": "喝汤,果汁,茶",
+  "van_de": "Dùng dấu phẩy Latin \",\" giữa các món; liệt kê trong tiếng Trung dùng dấu 、 để máy ngắt đúng.",
+  "sua": "喝汤、果汁、茶",
+  "pinyin": "hē tāng, guǒ zhī, chá",
+  "muc_do": "nen_sua",
+  "can_cu": "Quy tắc dấu câu GB/T 15834: 顿号 cho liệt kê"
+ },
+ {
+  "id": "zh_469921cef6",
+  "text": "脖子很长",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "脖子很长",
+  "pinyin": "bó zi hěn cháng",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_7367cbf202",
+  "text": "你感觉怎么样？我很开心。",
+  "van_de": "感觉 (HSK4) cao hơn YCT2; với trẻ hỏi 你怎么样？ là đủ và tự nhiên.",
+  "sua": "你怎么样？我很开心。",
+  "pinyin": "nǐ zěn me yàng? wǒ hěn kāi xīn.",
+  "muc_do": "nen_sua",
+  "can_cu": "HSK: 感觉 cấp 4; 怎么样 cấp 1"
+ },
+ {
+  "id": "zh_7dbf83f77d",
+  "text": "我们数一数！一、二、三，太好了！",
+  "van_de": "数一数 = shǔ yi shǔ; khi đếm 一、二、三 thì 一 đọc yī (không biến điệu).",
+  "sua": "我们数一数！一、二、三，太好了！",
+  "pinyin": "wǒ men shǔ yi shǔ! yī, èr, sān, tài hǎo le!",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 数 shǔ \"to count\""
+ },
+ {
+  "id": "zh_faff43c864",
+  "text": "不对，现在一点。",
+  "van_de": "一点 ở đây là \"1 giờ\" → yī diǎn; máy có thể đọc yìdiǎn (\"một chút\").",
+  "sua": "不对，现在一点。",
+  "pinyin": "bú duì, xiàn zài yī diǎn.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "Giờ = số + 点"
+ },
+ {
+  "id": "zh_b2397c5416",
+  "text": "现在不是两点，是一点。",
+  "van_de": "一点 = \"1 giờ\" → yī diǎn.",
+  "sua": "现在不是两点，是一点。",
+  "pinyin": "xiàn zài bú shì liǎng diǎn, shì yī diǎn.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "Giờ = số + 点"
+ },
+ {
+  "id": "zh_a9d7a253db",
+  "text": "我们在蛋糕上加六根蜡烛！",
+  "van_de": "加 (thêm) nghe không tự nhiên với nến; người bản ngữ nói 插蜡烛 (cắm nến). 插 khó với trẻ nên đề xuất 放 (đặt) – vẫn tự nhiên, trong tầm YCT.",
+  "sua": "我们在蛋糕上放六根蜡烛！",
+  "pinyin": "wǒ men zài dàn gāo shang fàng liù gēn là zhú!",
+  "muc_do": "nen_sua",
+  "can_cu": "Collocation: 插蜡烛 / 点蜡烛; 加 dùng cho 加糖, 加水"
+ },
+ {
+  "id": "zh_e5fd514d91",
+  "text": "长寿面很长。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "长寿面很长。",
+  "pinyin": "cháng shòu miàn hěn cháng.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_d9f6a3ee2d",
+  "text": "过生日的时候，我们吃梨，喝青柠汁。",
+  "van_de": "Không sai ngữ pháp. Lưu ý văn hoá: người Trung tránh 梨 dịp vui (梨 lí đồng âm 离 \"chia lìa\", nhất là 分梨/送梨). Đứng cạnh câu \"在中国…吃长寿面\" dễ khiến phụ huynh hiểu là phong tục. Nếu tranh cho phép thì đổi sang 苹果 (平安).",
+  "sua": "过生日的时候，我们吃苹果，喝青柠汁。",
+  "pinyin": "guò shēng rì de shí hou, wǒ men chī píng guǒ, hē qīng níng zhī.",
+  "muc_do": "nen_sua",
+  "can_cu": "Tục kỵ 分梨 = 分离 (zdic: 梨 lí)"
+ },
+ {
+  "id": "zh_663fcd1001",
+  "text": "今天星期二，十二月三号。",
+  "van_de": "Trật tự chuẩn: tháng-ngày trước, thứ sau.",
+  "sua": "今天十二月三号，星期二。",
+  "pinyin": "jīn tiān shí èr yuè sān hào, xīng qī èr.",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\""
+ },
+ {
+  "id": "zh_7c03e659fa",
+  "text": "Leo喜欢玩滑板。我喜欢曲棍球。",
+  "van_de": "曲棍球 đọc qūgùnqiú (曲 thanh 1).",
+  "sua": "Leo喜欢玩滑板。我喜欢曲棍球。",
+  "pinyin": "Leo xǐ huan wán huá bǎn. wǒ xǐ huan qū gùn qiú.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "hbreader/ChinesePod: 曲棍球 qūgùnqiú"
+ },
+ {
+  "id": "zh_69942208cf",
+  "text": "两个阿姨带来了一个椰子蛋糕和一些梨。",
+  "van_de": "Như câu 703: mang lê (送梨) đến sinh nhật là điều người Trung kiêng. Nếu tranh cho phép, đổi 苹果.",
+  "sua": "两个阿姨带来了一个椰子蛋糕和一些苹果。",
+  "pinyin": "liǎng ge ā yí dài lái le yí ge yē zi dàn gāo hé yì xiē píng guǒ.",
+  "muc_do": "nen_sua",
+  "can_cu": "Tục kỵ 送梨 (梨 = 离)"
+ },
+ {
+  "id": "zh_7a4bd17abe",
+  "text": "妈妈说：吃早饭的时候不说话！",
+  "van_de": "Lời mẹ nhắc (câu mệnh lệnh có dấu !) nên dùng 别 (đừng); 不说话 nghe như kể sự việc.",
+  "sua": "妈妈说：吃早饭的时候别说话！",
+  "pinyin": "mā ma shuō: chī zǎo fàn de shí hou bié shuō huà!",
+  "muc_do": "nen_sua",
+  "can_cu": "Grammar Wiki: 别 + V cho mệnh lệnh phủ định"
+ },
+ {
+  "id": "zh_a75471399f",
+  "text": "你的爱好是什么？",
+  "van_de": "爱好 đọc àihào (好 thanh 4). Máy có thể đọc hǎo (thanh 3) = \"tốt\".",
+  "sua": "你的爱好是什么？",
+  "pinyin": "nǐ de ài hào shì shén me?",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 爱好 ài hào \"to like; hobby\"; 好 hào = to be fond of"
+ },
+ {
+  "id": "zh_8e2989f605",
+  "text": "我的爱好是画画。",
+  "van_de": "爱好 đọc àihào (好 thanh 4). Máy có thể đọc hǎo (thanh 3) = \"tốt\".",
+  "sua": "我的爱好是画画。",
+  "pinyin": "wǒ de ài hào shì huà huà.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 爱好 ài hào \"to like; hobby\"; 好 hào = to be fond of"
+ },
+ {
+  "id": "zh_984f315c30",
+  "text": "Leo打曲棍球。",
+  "van_de": "曲棍球 đọc qūgùnqiú.",
+  "sua": "Leo打曲棍球。",
+  "pinyin": "Leo dǎ qū gùn qiú.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "hbreader: 曲棍球 qūgùnqiú"
+ },
+ {
+  "id": "zh_8b45ea2e03",
+  "text": "Leo喜欢跳舞。Leo喜欢什么？A唱歌B跳舞C看书",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "Leo喜欢跳舞。Leo喜欢什么？",
+  "pinyin": "Leo xǐ huan tiào wǔ. Leo xǐ huan shén me?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_989c6917f3",
+  "text": "Anna喜欢唱歌。Anna喜欢什么？A唱歌B跳舞C看书",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "Anna喜欢唱歌。Anna喜欢什么？",
+  "pinyin": "Anna xǐ huan chàng gē. Anna xǐ huan shén me?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_61d7d0537c",
+  "text": "Xiaomei喜欢看书，不喜欢唱歌。Xiaomei不喜欢什么？A看书B画画C唱歌",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "Xiaomei喜欢看书，不喜欢唱歌。Xiaomei不喜欢什么？",
+  "pinyin": "Xiaomei xǐ huan kàn shū, bù xǐ huan chàng gē. Xiaomei bù xǐ huan shén me?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_1e49a1d7e3",
+  "text": "Bông觉得画画很好玩。Bông觉得什么好玩？A画画B做饭C看电视",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "Bông觉得画画很好玩。Bông觉得什么好玩？",
+  "pinyin": "Bông jué de huà huà hěn hǎo wán. Bông jué de shén me hǎo wán?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_fdf3888c47",
+  "text": "你的爱好是什么？我喜欢画画。",
+  "van_de": "爱好 đọc àihào (好 thanh 4). Máy có thể đọc hǎo (thanh 3) = \"tốt\".",
+  "sua": "你的爱好是什么？我喜欢画画。",
+  "pinyin": "nǐ de ài hào shì shén me? wǒ xǐ huan huà huà.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 爱好 ài hào \"to like; hobby\"; 好 hào = to be fond of"
+ },
+ {
+  "id": "zh_aac68fa13e",
+  "text": "我去公园和朋友说话、玩。",
+  "van_de": "\"说话、玩\" ghép hai động từ bằng dấu 、 nghe gượng; trẻ bản ngữ nói 和朋友玩 (hoặc 聊天、玩, nhưng 聊天 cao hơn).",
+  "sua": "我去公园和朋友玩。",
+  "pinyin": "wǒ qù gōng yuán hé péng you wán.",
+  "muc_do": "nen_sua",
+  "can_cu": "Liệt kê động từ trơ bằng 、 hiếm trong khẩu ngữ"
+ },
+ {
+  "id": "zh_b3e8190df8",
+  "text": "对不起！——没关系！别担心！",
+  "van_de": "Có dấu gạch \"——\" đánh dấu đổi người nói; một giọng TTS đọc cả hai lượt. Bỏ dấu gạch, hoặc tách 2 mục (对不起！ / 没关系！别担心！) để thu 2 giọng.",
+  "sua": "对不起！没关系！别担心！",
+  "pinyin": "duì bu qǐ! méi guān xi! bié dān xīn!",
+  "muc_do": "nen_sua",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_e420903135",
+  "text": "我滑滑板去公园，很容易！",
+  "van_de": "滑滑板 = huá huábǎn (trượt ván); hai chữ 滑 liền nhau, máy có thể đọc dính/sai nhịp.",
+  "sua": "我滑滑板去公园，很容易！",
+  "pinyin": "wǒ huá huá bǎn qù gōng yuán, hěn róng yì!",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 滑板 huábǎn; 滑 huá"
+ },
+ {
+  "id": "zh_e80a766ab6",
+  "text": "公共汽车很长，汽车很短。我很矮，哥哥很高。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "公共汽车很长，汽车很短。我很矮，哥哥很高。",
+  "pinyin": "gōng gòng qì chē hěn cháng, qì chē hěn duǎn. wǒ hěn ǎi, gē ge hěn gāo.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_f5150a9d31",
+  "text": "猴子很小，可是它的尾巴很长。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "猴子很小，可是它的尾巴很长。",
+  "pinyin": "hóu zi hěn xiǎo, kě shì tā de wěi ba hěn cháng.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_78d3179a2b",
+  "text": "大象的鼻子很长。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "大象的鼻子很长。",
+  "pinyin": "dà xiàng de bí zi hěn cháng.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_80c76f5e37",
+  "text": "它的脖子很长。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "它的脖子很长。",
+  "pinyin": "tā de bó zi hěn cháng.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_0ba1317339",
+  "text": "蛇很长，可是不高。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "蛇很长，可是不高。",
+  "pinyin": "shé hěn cháng, kě shì bù gāo.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_b4ef30360f",
+  "text": "长颈鹿真高！——请再说一次。——长颈鹿真高！——对了！",
+  "van_de": "Hội thoại 2–3 lượt dính trong một mục với dấu \"——\": một giọng đọc hết. Nên tách theo lượt; tối thiểu bỏ dấu gạch. Lưu ý 长颈鹿 cháng.",
+  "sua": "长颈鹿真高！请再说一次。长颈鹿真高！对了！",
+  "pinyin": "cháng jǐng lù zhēn gāo! qǐng zài shuō yí cì. cháng jǐng lù zhēn gāo! duì le!",
+  "muc_do": "nen_sua",
+  "can_cu": "Định dạng hội thoại; CC-CEDICT 长颈鹿 chángjǐnglù"
+ },
+ {
+  "id": "zh_9bbc2a4b67",
+  "text": "大象有长鼻子。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "大象有长鼻子。",
+  "pinyin": "dà xiàng yǒu cháng bí zi.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_3759dac474",
+  "text": "我们先在动物园的商店买东西，然后去看狮子。",
+  "van_de": "东西 (đồ) đọc dōngxi.",
+  "sua": "我们先在动物园的商店买东西，然后去看狮子。",
+  "pinyin": "wǒ men xiān zài dòng wù yuán de shāng diàn mǎi dōng xi, rán hòu qù kàn shī zi.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 东西 dōngxi \"thing\""
+ },
+ {
+  "id": "zh_27178b6ffd",
+  "text": "它不高。它很长。它没有腿。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "它不高。它很长。它没有腿。",
+  "pinyin": "tā bù gāo. tā hěn cháng. tā méi yǒu tuǐ.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_816a6c6666",
+  "text": "大象有长鼻子，蛇没有腿。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "大象有长鼻子，蛇没有腿。",
+  "pinyin": "dà xiàng yǒu cháng bí zi, shé méi yǒu tuǐ.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_104388c965",
+  "text": "长颈鹿很高，它的脖子很长。",
+  "van_de": "Chữ 长 đa âm (cháng = dài / zhǎng = lớn lên). Cụm 很长 rất dễ bị máy đọc zhǎng (chính bộ chuyển pinyin pypinyin cũng ra hěn zhǎng). Ở đây phải là cháng.",
+  "sua": "长颈鹿很高，它的脖子很长。",
+  "pinyin": "cháng jǐng lù hěn gāo, tā de bó zi hěn cháng.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 长 cháng \"long\", zhǎng \"to grow\"; 长颈鹿 chángjǐnglù, 长寿面 chángshòumiàn"
+ },
+ {
+  "id": "zh_7e967ffd92",
+  "text": "你怎么去上学？—我走路去。",
+  "van_de": "Dấu \"—\" trước câu trả lời: bỏ để máy không ngắt/đọc lạ; nếu cần 2 giọng thì tách.",
+  "sua": "你怎么去上学？我走路去。",
+  "pinyin": "nǐ zěn me qù shàng xué? wǒ zǒu lù qù.",
+  "muc_do": "nen_sua",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_45cc178d05",
+  "text": "猴子的尾巴很长。对蛇有腿。不对",
+  "van_de": "Dính đáp án đúng/sai vào câu: \"很长。对蛇有腿。不对\" → máy đọc \"duì shé yǒu tuǐ. bú duì\", nghe thành \"đúng con rắn có chân. không đúng\". Bỏ 对/不对 (đáp án để riêng). Chú ý 长 cháng.",
+  "sua": "猴子的尾巴很长。蛇有腿。",
+  "pinyin": "hóu zi de wěi ba hěn cháng. shé yǒu tuǐ.",
+  "muc_do": "loi",
+  "can_cu": "Lỗi trộn đáp án; CC-CEDICT 长 cháng"
+ },
+ {
+  "id": "zh_555424398a",
+  "text": "A没关系。B他很高。C买东西。D没有。E和朋友一起去。我是学生。",
+  "van_de": "Dãy đáp án nối (A没关系。B他很高。C买东西。D没有。E和朋友一起去。) + câu mẫu 我是学生。 – không phải một câu nói. Bỏ; nếu cần audio thì mỗi lựa chọn là một mục riêng.",
+  "sua": "",
+  "pinyin": "A méi guān xi. B tā hěn gāo. C mǎi dōng xi. D méi yǒu. E hé péng you yì qǐ qù. wǒ shì xué sheng.",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi"
+ },
+ {
+  "id": "zh_6dd4b73595",
+  "text": "哎呀！——别担心！",
+  "van_de": "Bỏ dấu \"——\" (đổi người nói); nếu cần 2 giọng thì tách.",
+  "sua": "哎呀！别担心！",
+  "pinyin": "āi yā! bié dān xīn!",
+  "muc_do": "nen_sua",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_e20f3946d6",
+  "text": "小猪说：哼哼！",
+  "van_de": "Tiếng lợn 哼哼 hēnghēng – tượng thanh, nghe kiểm.",
+  "sua": "小猪说：哼哼！",
+  "pinyin": "xiǎo zhū shuō: hēng hēng!",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 哼 hēng"
+ },
+ {
+  "id": "zh_57661b0667",
+  "text": "女：谁是第一个？男：小猪是第一个。",
+  "van_de": "Có nhãn người nói \"女：/男：\" hoặc \"A：/B：\" ngay trong lời: TTS sẽ đọc thành \"nǚ… nán…\". Bỏ nhãn; nếu cần 2 giọng thì tách 2 mục.",
+  "sua": "谁是第一个？小猪是第一个。",
+  "pinyin": "shéi shì dì yī ge? xiǎo zhū shì dì yī ge.",
+  "muc_do": "loi",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_50e45fa48c",
+  "text": "男：马在哪儿？女：马在中间。",
+  "van_de": "Có nhãn người nói \"女：/男：\" hoặc \"A：/B：\" ngay trong lời: TTS sẽ đọc thành \"nǚ… nán…\". Bỏ nhãn; nếu cần 2 giọng thì tách 2 mục.",
+  "sua": "马在哪儿？马在中间。",
+  "pinyin": "mǎ zài nǎr? mǎ zài zhōng jiān.",
+  "muc_do": "loi",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_66f421c112",
+  "text": "水母在哪儿？A海边B大海里C河里",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "水母在哪儿？",
+  "pinyin": "shuǐ mǔ zài nǎr?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_63ad88f49b",
+  "text": "星期六你们去哪儿？A山上B九点C太阳",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "星期六你们去哪儿？",
+  "pinyin": "xīng qī liù nǐ men qù nǎr?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_d6e8240590",
+  "text": "女：猫在哪儿？男：猫在沙发和床中间。",
+  "van_de": "Có nhãn người nói \"女：/男：\" hoặc \"A：/B：\" ngay trong lời: TTS sẽ đọc thành \"nǚ… nán…\". Bỏ nhãn; nếu cần 2 giọng thì tách 2 mục.",
+  "sua": "猫在哪儿？猫在沙发和床中间。",
+  "pinyin": "māo zài nǎr? māo zài shā fā hé chuáng zhōng jiān.",
+  "muc_do": "loi",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_d68e0358d1",
+  "text": "小熊在哪儿？A盒子里B很忙C再见",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "小熊在哪儿？",
+  "pinyin": "xiǎo xióng zài nǎr?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_9611c447f7",
+  "text": "你想吃什么？A饺子B星期一C很近",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "你想吃什么？",
+  "pinyin": "nǐ xiǎng chī shén me?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_fd764cb933",
+  "text": "看操场！女孩是Sue，她有一个篮球。",
+  "van_de": "\"看操场！女孩是Sue\" cụt và thiếu chỉ định: người bản ngữ nói 看，操场上的女孩是Sue / 操场上那个女孩是Sue.",
+  "sua": "看，操场上的女孩是Sue，她有一个篮球。",
+  "pinyin": "kàn, cāo chǎng shang de nǚ hái shì Sue, tā yǒu yí ge lán qiú.",
+  "muc_do": "nen_sua",
+  "can_cu": "Danh từ chỉ người xác định cần 那个/定语"
+ },
+ {
+  "id": "zh_c66dc3f380",
+  "text": "你的爱好是什么？我喜欢唱歌。",
+  "van_de": "爱好 đọc àihào (好 thanh 4). Máy có thể đọc hǎo (thanh 3) = \"tốt\".",
+  "sua": "你的爱好是什么？我喜欢唱歌。",
+  "pinyin": "nǐ de ài hào shì shén me? wǒ xǐ huan chàng gē.",
+  "muc_do": "nghe_kiem",
+  "can_cu": "CC-CEDICT: 爱好 ài hào \"to like; hobby\"; 好 hào = to be fond of"
+ },
+ {
+  "id": "zh_3be11b86f0",
+  "text": "女：你的爱好是什么？男：我喜欢画画。",
+  "van_de": "Có nhãn người nói \"女：/男：\" hoặc \"A：/B：\" ngay trong lời: TTS sẽ đọc thành \"nǚ… nán…\". Bỏ nhãn; nếu cần 2 giọng thì tách 2 mục. Chú ý 爱好 àihào.",
+  "sua": "你的爱好是什么？我喜欢画画。",
+  "pinyin": "nǐ de ài hào shì shén me? wǒ xǐ huan huà huà.",
+  "muc_do": "loi",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_587372f4c0",
+  "text": "你爸爸做什么工作？A医生B公园C星期天",
+  "van_de": "Câu hỏi thi dính đáp án lựa chọn \"A…B…C…\": TTS sẽ đọc cả chữ cái A, B, C liền với đáp án, nghe như một câu vô nghĩa. Chỉ thu câu hỏi; mỗi đáp án (nếu cần) là một mục riêng.",
+  "sua": "你爸爸做什么工作？",
+  "pinyin": "nǐ bà ba zuò shén me gōng zuò?",
+  "muc_do": "loi",
+  "can_cu": "Lỗi định dạng mục thi, không phải lỗi tiếng Trung"
+ },
+ {
+  "id": "zh_3b83737f78",
+  "text": "A：你怎么去上学？B：我坐公共汽车去。",
+  "van_de": "Có nhãn người nói \"女：/男：\" hoặc \"A：/B：\" ngay trong lời: TTS sẽ đọc thành \"nǚ… nán…\". Bỏ nhãn; nếu cần 2 giọng thì tách 2 mục.",
+  "sua": "你怎么去上学？我坐公共汽车去。",
+  "pinyin": "nǐ zěn me qù shàng xué? wǒ zuò gōng gòng qì chē qù.",
+  "muc_do": "loi",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_8cc7d0dd52",
+  "text": "香肠。她喝什么？",
+  "van_de": "Một mục dính 2 lượt lời (câu trả lời 香肠。 của lượt trước + câu hỏi mới 她喝什么？). Đọc được, nhưng nên tách 2 mục để khớp hội thoại/2 giọng.",
+  "sua": "香肠。她喝什么？",
+  "pinyin": "xiāng cháng. tā hē shén me?",
+  "muc_do": "nen_sua",
+  "can_cu": "Định dạng hội thoại"
+ },
+ {
+  "id": "zh_1d0a53c9df",
+  "text": "Bông星星在树上边。",
+  "van_de": "Dính tên \"Bông\" vào đầu câu không có quan hệ ngữ pháp: \"Bông星星在树上边\" = \"Bông ngôi sao ở trên cây\" (vô nghĩa). Nếu ý là \"ngôi sao của Bông\" thì là Bông的星星在树上边。",
+  "sua": "星星在树上边。",
+  "pinyin": "xīng xing zài shù shàng bian.",
+  "muc_do": "loi",
+  "can_cu": "Thiếu 的 / sót chữ"
+ },
+ {
+  "id": "zh_0e2bd8f709",
+  "text": "在越南，我们有桃花。",
+  "van_de": "\"我们有桃花\" (chúng tôi có hoa đào) nghe cụt, không nói được ý phong tục. Đề xuất nói rõ dịp Tết và động từ cụ thể (买/看).",
+  "sua": "在越南，过年的时候我们买桃花。",
+  "pinyin": "zài yuè nán, guò nián de shí hou wǒ men mǎi táo huā.",
+  "muc_do": "nen_sua",
+  "can_cu": "Độ tự nhiên – thiếu ngữ cảnh thời gian"
+ }
+]

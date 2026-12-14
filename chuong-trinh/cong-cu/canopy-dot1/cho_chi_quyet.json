@@ -1,0 +1,155 @@
+[
+ {
+  "id": "zh_302eb8ada8",
+  "text": "一点",
+  "van_de": "Từ lẻ 一点 nghĩa \"1 giờ\" nhưng đứng một mình máy sẽ đọc yìdiǎn = \"một chút\". Thêm 钟 để không nhầm; nếu giữ 一点 thì phải nghe kiểm là yī diǎn.",
+  "sua": "一点钟",
+  "pinyin": "yī diǎn zhōng",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki/LibreTexts: giờ = số + 点(钟); 一点儿 yìdiǎnr = một chút"
+ },
+ {
+  "id": "zh_81164ca565",
+  "text": "后",
+  "van_de": "Chữ lẻ 后 không thành từ có nghĩa rõ khi nghe một mình (sau? đằng sau? hoàng hậu?). Cùng ngày 80 có cụm 后来 (sau đó, trong truyện vịt con) nên đề xuất 后来; nếu nghĩa là \"đằng sau\" thì dùng 后面. Chị kiểm nghĩa tiếng Anh đi kèm.",
+  "sua": "后来",
+  "pinyin": "hòu lái",
+  "muc_do": "nen_sua",
+  "can_cu": "CC-CEDICT: 后来 hòulái \"afterwards\"; 后面 hòumiàn \"behind\""
+ },
+ {
+  "id": "zh_1f1c528ba7",
+  "text": "三日",
+  "van_de": "Khi nói ngày trong khẩu ngữ dùng 号; 日 là dạng viết. Các mục khác của bài đều dùng 号 (三号, 八号) → thống nhất.",
+  "sua": "三号",
+  "pinyin": "sān hào",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\": 号 dùng khi nói, 日 khi viết"
+ },
+ {
+  "id": "zh_bea1280a11",
+  "text": "星期几，几月几号",
+  "van_de": "Trật tự ngày tháng tiếng Trung là 月 → 号 → 星期 (từ lớn đến nhỏ). Đảo lại nghe không chuẩn.",
+  "sua": "几月几号，星期几",
+  "pinyin": "jǐ yuè jǐ hào, xīng qī jǐ",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\": năm-tháng-ngày-thứ"
+ },
+ {
+  "id": "zh_659c5c32a8",
+  "text": "星期二，十二月三号",
+  "van_de": "Như trên: tháng-ngày trước, thứ sau.",
+  "sua": "十二月三号，星期二",
+  "pinyin": "shí èr yuè sān hào, xīng qī èr",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\""
+ },
+ {
+  "id": "zh_e08bd4a36d",
+  "text": "Anna的生日是明天",
+  "van_de": "Đúng ngữ pháp nhưng người bản ngữ thường nói \"明天是Anna的生日\" (đưa thời gian lên đầu); câu này đã có ở mục câu ngày 17.",
+  "sua": "明天是Anna的生日",
+  "pinyin": "míng tiān shì Anna de shēng rì",
+  "muc_do": "nen_sua",
+  "can_cu": "Trạng ngữ thời gian thường đứng đầu câu (Grammar Wiki \"Time words\")"
+ },
+ {
+  "id": "zh_98ed2a633e",
+  "text": "喜欢阅读",
+  "van_de": "阅读 là từ sách vở (HSK4), trẻ không nói \"我喜欢阅读\"; trẻ nói 看书. (Từ lẻ 阅读 đang là từ lõi do chị chọn – nếu giữ thì cũng chỉ nên để làm từ nhận biết.)",
+  "sua": "喜欢看书",
+  "pinyin": "xǐ huan kàn shū",
+  "muc_do": "nen_sua",
+  "can_cu": "HSK: 阅读 cấp 4; 看书 cấp 1"
+ },
+ {
+  "id": "zh_7f4afdb4fe",
+  "text": "是员工",
+  "van_de": "员工 = \"nhân viên (của công ty)\" (HSK5), không phải tên nghề, lạ với trẻ 7–10 khi đứng cạnh 护士/农民/消防员. Nếu tiếng Anh là \"worker\" thì dùng 工人; nếu là \"staff\" thì nên bỏ.",
+  "sua": "是工人",
+  "pinyin": "shì gōng rén",
+  "muc_do": "nen_sua",
+  "can_cu": "CC-CEDICT: 员工 \"staff, personnel\"; 工人 \"worker\""
+ },
+ {
+  "id": "zh_7367cbf202",
+  "text": "你感觉怎么样？我很开心。",
+  "van_de": "感觉 (HSK4) cao hơn YCT2; với trẻ hỏi 你怎么样？ là đủ và tự nhiên.",
+  "sua": "你怎么样？我很开心。",
+  "pinyin": "nǐ zěn me yàng? wǒ hěn kāi xīn.",
+  "muc_do": "nen_sua",
+  "can_cu": "HSK: 感觉 cấp 4; 怎么样 cấp 1"
+ },
+ {
+  "id": "zh_a9d7a253db",
+  "text": "我们在蛋糕上加六根蜡烛！",
+  "van_de": "加 (thêm) nghe không tự nhiên với nến; người bản ngữ nói 插蜡烛 (cắm nến). 插 khó với trẻ nên đề xuất 放 (đặt) – vẫn tự nhiên, trong tầm YCT.",
+  "sua": "我们在蛋糕上放六根蜡烛！",
+  "pinyin": "wǒ men zài dàn gāo shang fàng liù gēn là zhú!",
+  "muc_do": "nen_sua",
+  "can_cu": "Collocation: 插蜡烛 / 点蜡烛; 加 dùng cho 加糖, 加水"
+ },
+ {
+  "id": "zh_663fcd1001",
+  "text": "今天星期二，十二月三号。",
+  "van_de": "Trật tự chuẩn: tháng-ngày trước, thứ sau.",
+  "sua": "今天十二月三号，星期二。",
+  "pinyin": "jīn tiān shí èr yuè sān hào, xīng qī èr.",
+  "muc_do": "nen_sua",
+  "can_cu": "Chinese Grammar Wiki \"Dates\""
+ },
+ {
+  "id": "zh_7a4bd17abe",
+  "text": "妈妈说：吃早饭的时候不说话！",
+  "van_de": "Lời mẹ nhắc (câu mệnh lệnh có dấu !) nên dùng 别 (đừng); 不说话 nghe như kể sự việc.",
+  "sua": "妈妈说：吃早饭的时候别说话！",
+  "pinyin": "mā ma shuō: chī zǎo fàn de shí hou bié shuō huà!",
+  "muc_do": "nen_sua",
+  "can_cu": "Grammar Wiki: 别 + V cho mệnh lệnh phủ định"
+ },
+ {
+  "id": "zh_aac68fa13e",
+  "text": "我去公园和朋友说话、玩。",
+  "van_de": "\"说话、玩\" ghép hai động từ bằng dấu 、 nghe gượng; trẻ bản ngữ nói 和朋友玩 (hoặc 聊天、玩, nhưng 聊天 cao hơn).",
+  "sua": "我去公园和朋友玩。",
+  "pinyin": "wǒ qù gōng yuán hé péng you wán.",
+  "muc_do": "nen_sua",
+  "can_cu": "Liệt kê động từ trơ bằng 、 hiếm trong khẩu ngữ"
+ },
+ {
+  "id": "zh_fd764cb933",
+  "text": "看操场！女孩是Sue，她有一个篮球。",
+  "van_de": "\"看操场！女孩是Sue\" cụt và thiếu chỉ định: người bản ngữ nói 看，操场上的女孩是Sue / 操场上那个女孩是Sue.",
+  "sua": "看，操场上的女孩是Sue，她有一个篮球。",
+  "pinyin": "kàn, cāo chǎng shang de nǚ hái shì Sue, tā yǒu yí ge lán qiú.",
+  "muc_do": "nen_sua",
+  "can_cu": "Danh từ chỉ người xác định cần 那个/定语"
+ },
+ {
+  "id": "zh_0e2bd8f709",
+  "text": "在越南，我们有桃花。",
+  "van_de": "\"我们有桃花\" (chúng tôi có hoa đào) nghe cụt, không nói được ý phong tục. Đề xuất nói rõ dịp Tết và động từ cụ thể (买/看).",
+  "sua": "在越南，过年的时候我们买桃花。",
+  "pinyin": "zài yuè nán, guò nián de shí hou wǒ men mǎi táo huā.",
+  "muc_do": "nen_sua",
+  "can_cu": "Độ tự nhiên – thiếu ngữ cảnh thời gian"
+ },
+ {
+  "id": "zh_d9f6a3ee2d",
+  "text": "过生日的时候，我们吃梨，喝青柠汁。",
+  "van_de": "Không sai ngữ pháp. Lưu ý văn hoá: người Trung tránh 梨 dịp vui (梨 lí đồng âm 离 \"chia lìa\", nhất là 分梨/送梨). Đứng cạnh câu \"在中国…吃长寿面\" dễ khiến phụ huynh hiểu là phong tục. Nếu tranh cho phép thì đổi sang 苹果 (平安).",
+  "sua": "过生日的时候，我们吃苹果，喝青柠汁。",
+  "pinyin": "guò shēng rì de shí hou, wǒ men chī píng guǒ, hē qīng níng zhī.",
+  "muc_do": "nen_sua",
+  "can_cu": "Tục kỵ 分梨 = 分离 (zdic: 梨 lí)"
+ },
+ {
+  "id": "zh_69942208cf",
+  "text": "两个阿姨带来了一个椰子蛋糕和一些梨。",
+  "van_de": "Như câu 703: mang lê (送梨) đến sinh nhật là điều người Trung kiêng. Nếu tranh cho phép, đổi 苹果.",
+  "sua": "两个阿姨带来了一个椰子蛋糕和一些苹果。",
+  "pinyin": "liǎng ge ā yí dài lái le yí ge yē zi dàn gāo hé yì xiē píng guǒ.",
+  "muc_do": "nen_sua",
+  "can_cu": "Tục kỵ 送梨 (梨 = 离)"
+ }
+]

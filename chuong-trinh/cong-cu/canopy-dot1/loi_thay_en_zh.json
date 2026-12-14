@@ -1,0 +1,844 @@
+{
+ "ghi_chu": "Lời thầy Nam (Mr Nam · Nam老师) web Canopy, Anh trước Trung sau. Giọng Puck cho cả ba tiếng. Bản nháp 14/12/2026, tiếng Trung chờ tra từ điển + người duyệt.",
+ "khen": [
+  [
+   "k01",
+   "Great job!",
+   "真棒！"
+  ],
+  [
+   "k02",
+   "Well done!",
+   "做得好！"
+  ],
+  [
+   "k03",
+   "Excellent!",
+   "太好了！"
+  ],
+  [
+   "k04",
+   "Super!",
+   "真厉害！"
+  ],
+  [
+   "k05",
+   "Good thinking!",
+   "想得真好！"
+  ],
+  [
+   "k06",
+   "You're a star!",
+   "你是小明星！"
+  ],
+  [
+   "k07",
+   "Fantastic!",
+   "好极了！"
+  ],
+  [
+   "k08",
+   "Brilliant!",
+   "你真聪明！"
+  ],
+  [
+   "k09",
+   "I'm proud of you!",
+   "老师为你骄傲！"
+  ],
+  [
+   "k10",
+   "You did it!",
+   "你做到了！"
+  ],
+  [
+   "k11",
+   "Nice speaking!",
+   "说得真好！"
+  ],
+  [
+   "k12",
+   "Good listening!",
+   "听得真认真！"
+  ],
+  [
+   "k13",
+   "Beautiful voice!",
+   "你的声音真好听！"
+  ],
+  [
+   "k14",
+   "You remembered it!",
+   "你记住了！"
+  ],
+  [
+   "k15",
+   "Keep going, you're doing great!",
+   "加油，你做得很好！"
+  ]
+ ],
+ "dung": [
+  [
+   "d01",
+   "That's right!",
+   "对了！"
+  ],
+  [
+   "d02",
+   "Yes, correct!",
+   "对，答对了！"
+  ],
+  [
+   "d03",
+   "Right answer!",
+   "答对了！"
+  ],
+  [
+   "d04",
+   "Yes! Good!",
+   "是的！很好！"
+  ],
+  [
+   "d05",
+   "Correct! Next one.",
+   "对了！下一个。"
+  ],
+  [
+   "d06",
+   "Two in a row!",
+   "连对两个！"
+  ],
+  [
+   "d07",
+   "Five in a row! Wow!",
+   "连对五个！哇！"
+  ],
+  [
+   "d08",
+   "All correct!",
+   "全对了！"
+  ]
+ ],
+ "sai": [
+  [
+   "s01",
+   "Not quite. Try again!",
+   "不太对，再试一次！"
+  ],
+  [
+   "s02",
+   "Oops! Try again.",
+   "哎呀！再试一次。"
+  ],
+  [
+   "s03",
+   "Listen again.",
+   "再听一遍。"
+  ],
+  [
+   "s04",
+   "Look again.",
+   "再看一看。"
+  ],
+  [
+   "s05",
+   "Almost! One more time.",
+   "就差一点点！再来一次。"
+  ],
+  [
+   "s06",
+   "That's OK. Let's look together.",
+   "没关系，我们一起看一看。"
+  ],
+  [
+   "s07",
+   "Here is the answer. Say it with me.",
+   "这是答案，跟我一起说。"
+  ],
+  [
+   "s08",
+   "Don't worry. You can do it!",
+   "别担心，你可以的！"
+  ]
+ ],
+ "nhac": [
+  [
+   "n01",
+   "Your turn!",
+   "轮到你了！"
+  ],
+  [
+   "n02",
+   "Say it with me.",
+   "跟我一起说。"
+  ],
+  [
+   "n03",
+   "Listen.",
+   "听一听。"
+  ],
+  [
+   "n04",
+   "Look.",
+   "看一看。"
+  ],
+  [
+   "n05",
+   "Say it again, a little louder.",
+   "再说一遍，大声一点。"
+  ],
+  [
+   "n06",
+   "Tap the microphone and speak.",
+   "点一下话筒，说一说。"
+  ],
+  [
+   "n07",
+   "Listen to yourself.",
+   "听一听你说的话。"
+  ],
+  [
+   "n08",
+   "Ready? Go!",
+   "准备好了吗？开始！"
+  ],
+  [
+   "n09",
+   "Take your time.",
+   "慢慢来。"
+  ],
+  [
+   "n10",
+   "Let's read it together.",
+   "我们一起读。"
+  ]
+ ],
+ "xong": [
+  [
+   "x01",
+   "Good! Let's go to the next part.",
+   "很好！我们来做下一部分。"
+  ],
+  [
+   "x02",
+   "You finished this part!",
+   "这一部分做完了！"
+  ],
+  [
+   "x03",
+   "You finished today. See you tomorrow!",
+   "今天学完了，明天见！"
+  ],
+  [
+   "x04",
+   "Here is a star for you today!",
+   "今天送你一颗星星！"
+  ]
+ ],
+ "dan": [
+  [
+   "b01",
+   "Quick review! Listen and choose.",
+   "快速复习！听一听，选一选。"
+  ],
+  [
+   "b02",
+   "Look at the cards. Listen and say.",
+   "看卡片，听一听，说一说。"
+  ],
+  [
+   "b03",
+   "Listen and touch the picture.",
+   "听一听，点一点图片。"
+  ],
+  [
+   "b04",
+   "Listen and say.",
+   "听一听，说一说。"
+  ],
+  [
+   "b05",
+   "Listen to the question. Answer it.",
+   "听问题，回答问题。"
+  ],
+  [
+   "b06",
+   "English and Chinese! Find the pairs.",
+   "英语和中文！找一找，连一连。"
+  ],
+  [
+   "b07",
+   "Listen and choose the word.",
+   "听一听，选词语。"
+  ],
+  [
+   "b08",
+   "Match the picture and the word.",
+   "图片和词语，连一连。"
+  ],
+  [
+   "b09",
+   "Make a sentence. Put the words in order.",
+   "排一排词语，组成一个句子。"
+  ],
+  [
+   "b10",
+   "Listen to the story.",
+   "听故事。"
+  ],
+  [
+   "b11",
+   "Listen to the story. Then answer the questions.",
+   "听故事，然后回答问题。"
+  ],
+  [
+   "b12",
+   "Review box! Let's play again.",
+   "复习一下！我们再玩一次。"
+  ],
+  [
+   "b13",
+   "Little interpreter! Listen in English, say it in Chinese.",
+   "小翻译！听英语，说中文。"
+  ],
+  [
+   "b14",
+   "Little interpreter! Listen in Chinese, say it in English.",
+   "小翻译！听中文，说英语。"
+  ],
+  [
+   "b15",
+   "Picture story! Look and listen.",
+   "看图听故事。"
+  ],
+  [
+   "b16",
+   "New words! Just listen and enjoy.",
+   "新词语！听一听就好。"
+  ],
+  [
+   "b17",
+   "Look and read. Choose yes or no.",
+   "看一看，读一读，选“对”或者“不对”。"
+  ],
+  [
+   "b18",
+   "Look at the letters. Make the word.",
+   "看字母，拼一拼。"
+  ],
+  [
+   "b19",
+   "Read the text. Choose a word.",
+   "读一读，选词填空。"
+  ],
+  [
+   "b20",
+   "Listen and draw lines.",
+   "听一听，连一连。"
+  ],
+  [
+   "b21",
+   "Listen and write.",
+   "听一听，写一写。"
+  ],
+  [
+   "b22",
+   "Listen and tick the box.",
+   "听一听，打钩。"
+  ],
+  [
+   "b23",
+   "Listen and colour.",
+   "听一听，涂颜色。"
+  ],
+  [
+   "b24",
+   "Look at the picture and answer.",
+   "看图片，回答问题。"
+  ],
+  [
+   "b25",
+   "Listen once. Then say it again.",
+   "听一遍，再说一遍。"
+  ],
+  [
+   "b26",
+   "Listen and choose the right picture.",
+   "听一听，选出对的图片。"
+  ],
+  [
+   "b27",
+   "Read and choose the right picture.",
+   "读一读，选出对的图片。"
+  ],
+  [
+   "b28",
+   "Read and match the question and the answer.",
+   "读一读，问题和回答连一连。"
+  ],
+  [
+   "b29",
+   "Test time! Do your best.",
+   "考试时间！加油！"
+  ],
+  [
+   "b30",
+   "Speaking time! Look at the picture and talk.",
+   "说话时间！看图片，说一说。"
+  ]
+ ],
+ "hoi": [
+  [
+   "h01",
+   "What's this?",
+   "这是什么？"
+  ],
+  [
+   "h02",
+   "What's that?",
+   "那是什么？"
+  ],
+  [
+   "h03",
+   "What colour is it?",
+   "这是什么颜色？"
+  ],
+  [
+   "h04",
+   "How many?",
+   "有几个？"
+  ],
+  [
+   "h05",
+   "Where is it?",
+   "它在哪儿？"
+  ],
+  [
+   "h06",
+   "Who is this?",
+   "这是谁？"
+  ],
+  [
+   "h07",
+   "What day is it today?",
+   "今天星期几？"
+  ],
+  [
+   "h08",
+   "What time is it?",
+   "现在几点？"
+  ],
+  [
+   "h09",
+   "What is he doing?",
+   "他在做什么？"
+  ],
+  [
+   "h10",
+   "What is she doing?",
+   "她在做什么？"
+  ],
+  [
+   "h11",
+   "What do you like?",
+   "你喜欢什么？"
+  ],
+  [
+   "h12",
+   "Do you like it?",
+   "你喜欢吗？"
+  ],
+  [
+   "h13",
+   "Is it big or small?",
+   "它大还是小？"
+  ],
+  [
+   "h14",
+   "Do you see it?",
+   "你看见了吗？"
+  ],
+  [
+   "h15",
+   "Which one?",
+   "哪一个？"
+  ],
+  [
+   "h16",
+   "What animal is this?",
+   "这是什么动物？"
+  ],
+  [
+   "h17",
+   "Where are they?",
+   "他们在哪儿？"
+  ],
+  [
+   "h18",
+   "How do you go to school?",
+   "你怎么去上学？"
+  ],
+  [
+   "h19",
+   "What is his job?",
+   "他做什么工作？"
+  ],
+  [
+   "h20",
+   "What would you like?",
+   "你想要什么？"
+  ],
+  [
+   "h21",
+   "Yes or no?",
+   "对不对？"
+  ],
+  [
+   "h22",
+   "Is it right?",
+   "对吗？"
+  ],
+  [
+   "h23",
+   "What's next?",
+   "下一个是什么？"
+  ],
+  [
+   "h24",
+   "What can you hear?",
+   "你听到了什么？"
+  ],
+  [
+   "h25",
+   "How do you say it in Chinese?",
+   "用中文怎么说？"
+  ],
+  [
+   "h26",
+   "How do you say it in English?",
+   "用英语怎么说？"
+  ],
+  [
+   "h27",
+   "What does Leo say?",
+   "Leo说什么？"
+  ],
+  [
+   "h28",
+   "What does Xiaomei say?",
+   "小美说什么？"
+  ],
+  [
+   "h29",
+   "Who is it?",
+   "是谁？"
+  ],
+  [
+   "h30",
+   "When is it?",
+   "什么时候？"
+  ]
+ ],
+ "ngay": [
+  [
+   "g01",
+   "Hello! I'm Mr Nam, your new teacher. Welcome to Canopy!",
+   "你们好！我是Nam老师，你们的新老师。欢迎来到Canopy！"
+  ],
+  [
+   "g02",
+   "Let's remember what we know!",
+   "我们来复习学过的东西！"
+  ],
+  [
+   "g03",
+   "Unit 1! Today we learn about days and months.",
+   "第一单元！今天我们学习星期和月份。"
+  ],
+  [
+   "g04",
+   "Unit 1 story time! Is it Sunday?",
+   "第一单元故事时间！今天星期天吗？"
+  ],
+  [
+   "g05",
+   "Let's review days, months and time.",
+   "我们来复习星期、月份和时间。"
+  ],
+  [
+   "g06",
+   "Unit 2! Today we learn about dates and birthdays.",
+   "第二单元！今天我们学习日期和生日。"
+  ],
+  [
+   "g07",
+   "Unit 2 story time! Happy birthday!",
+   "第二单元故事时间！生日快乐！"
+  ],
+  [
+   "g08",
+   "Let's review dates and birthdays.",
+   "我们来复习日期和生日。"
+  ],
+  [
+   "g09",
+   "Unit 3! Today we learn about my day.",
+   "第三单元！今天我们学习我的一天。"
+  ],
+  [
+   "g10",
+   "Unit 3 story time! What time do you get up?",
+   "第三单元故事时间！你几点起床？"
+  ],
+  [
+   "g11",
+   "Let's review my day.",
+   "我们来复习我的一天。"
+  ],
+  [
+   "g12",
+   "Unit 4! Today we learn about hobbies.",
+   "第四单元！今天我们学习爱好。"
+  ],
+  [
+   "g13",
+   "Unit 4 story time! Talent Day!",
+   "第四单元故事时间！才艺日！"
+  ],
+  [
+   "g14",
+   "Let's review hobbies.",
+   "我们来复习爱好。"
+  ],
+  [
+   "g15",
+   "Big review! Units 1 to 4.",
+   "大复习！第一到第四单元。"
+  ],
+  [
+   "g16",
+   "Unit 5! Today we learn about places.",
+   "第五单元！今天我们学习地点。"
+  ],
+  [
+   "g17",
+   "Unit 5 story time! Where are you going?",
+   "第五单元故事时间！你去哪儿？"
+  ],
+  [
+   "g18",
+   "Let's review places.",
+   "我们来复习地点。"
+  ],
+  [
+   "g19",
+   "Unit 6! Today we learn about jobs.",
+   "第六单元！今天我们学习职业。"
+  ],
+  [
+   "g20",
+   "Unit 6 story time! Job Day!",
+   "第六单元故事时间！职业日！"
+  ],
+  [
+   "g21",
+   "Let's review jobs.",
+   "我们来复习职业。"
+  ],
+  [
+   "g22",
+   "Unit 7! Today we learn about transport.",
+   "第七单元！今天我们学习交通工具。"
+  ],
+  [
+   "g23",
+   "Unit 7 story time! By bus or by bike?",
+   "第七单元故事时间！坐公共汽车还是骑自行车？"
+  ],
+  [
+   "g24",
+   "Let's review transport.",
+   "我们来复习交通工具。"
+  ],
+  [
+   "g25",
+   "Unit 8! Today we go to the zoo.",
+   "第八单元！今天我们去动物园。"
+  ],
+  [
+   "g26",
+   "Unit 8 story time! At the zoo.",
+   "第八单元故事时间！在动物园。"
+  ],
+  [
+   "g27",
+   "Let's review zoo animals.",
+   "我们来复习动物园里的动物。"
+  ],
+  [
+   "g28",
+   "Big review! Units 5 to 8.",
+   "大复习！第五到第八单元。"
+  ],
+  [
+   "g29",
+   "Unit 9! Today we go to the farm.",
+   "第九单元！今天我们去农场。"
+  ],
+  [
+   "g30",
+   "Unit 9 story time! The Ugly Duckling.",
+   "第九单元故事时间！丑小鸭。"
+  ],
+  [
+   "g31",
+   "Let's review farm animals.",
+   "我们来复习农场里的动物。"
+  ],
+  [
+   "g32",
+   "Unit 10! Today we learn about nature.",
+   "第十单元！今天我们学习大自然。"
+  ],
+  [
+   "g33",
+   "Unit 10 story time! Day and night.",
+   "第十单元故事时间！白天和晚上。"
+  ],
+  [
+   "g34",
+   "Let's review nature.",
+   "我们来复习大自然。"
+  ],
+  [
+   "g35",
+   "Unit 11! Today we learn where things are.",
+   "第十一单元！今天我们学习说东西在哪儿。"
+  ],
+  [
+   "g36",
+   "Unit 11 story time! Where is Teddy?",
+   "第十一单元故事时间！小熊在哪儿？"
+  ],
+  [
+   "g37",
+   "Let's review: where is it?",
+   "我们来复习：它在哪儿？"
+  ],
+  [
+   "g38",
+   "Unit 12! Today we go to a restaurant.",
+   "第十二单元！今天我们去饭店。"
+  ],
+  [
+   "g39",
+   "Unit 12 story time! What would you like?",
+   "第十二单元故事时间！你想吃什么？"
+  ],
+  [
+   "g40",
+   "Let's review food and the restaurant.",
+   "我们来复习食物和饭店。"
+  ],
+  [
+   "g41",
+   "New words today! Listen and look.",
+   "今天有新词语！听一听，看一看。"
+  ],
+  [
+   "g42",
+   "Today we say long sentences.",
+   "今天我们说长句子。"
+  ],
+  [
+   "g43",
+   "Today we practise for the Starters test.",
+   "今天我们练习Starters考试题。"
+  ],
+  [
+   "g44",
+   "Today we practise for the YCT test.",
+   "今天我们练习YCT考试题。"
+  ],
+  [
+   "g45",
+   "Today is a speaking day. Let's talk!",
+   "今天是说话日。我们来说一说！"
+  ],
+  [
+   "g46",
+   "Today is a story day. Let's read!",
+   "今天是故事日。我们来读故事！"
+  ],
+  [
+   "g47",
+   "Today is a review day. You know a lot!",
+   "今天是复习日。你已经会很多了！"
+  ],
+  [
+   "g48",
+   "Little interpreter day! Help Leo and Xiaomei.",
+   "小翻译日！帮一帮Leo和小美。"
+  ],
+  [
+   "g49",
+   "Test day! Do your best. Mr Nam believes in you.",
+   "考试日！加油！Nam老师相信你。"
+  ],
+  [
+   "g50",
+   "Final review! Units 1 to 3.",
+   "总复习！第一到第三单元。"
+  ],
+  [
+   "g51",
+   "Final review! Units 4 to 6.",
+   "总复习！第四到第六单元。"
+  ],
+  [
+   "g52",
+   "Final review! Units 7 to 9.",
+   "总复习！第七到第九单元。"
+  ],
+  [
+   "g53",
+   "Final review! Units 10 to 12.",
+   "总复习！第十到第十二单元。"
+  ],
+  [
+   "g54",
+   "Festival time! Mid-Autumn Festival.",
+   "节日时间！中秋节。"
+  ],
+  [
+   "g55",
+   "Festival time! Halloween.",
+   "节日时间！万圣节。"
+  ],
+  [
+   "g56",
+   "Festival time! Christmas.",
+   "节日时间！圣诞节。"
+  ],
+  [
+   "g57",
+   "Festival time! Lunar New Year.",
+   "节日时间！春节。"
+  ],
+  [
+   "g58",
+   "Today we just listen and enjoy.",
+   "今天我们只听一听，开心就好！"
+  ],
+  [
+   "g59",
+   "Welcome back! Let's start.",
+   "欢迎回来！我们开始！"
+  ],
+  [
+   "g60",
+   "You finished Canopy! Congratulations!",
+   "你学完了Canopy！祝贺你！"
+  ]
+ ]
+}
