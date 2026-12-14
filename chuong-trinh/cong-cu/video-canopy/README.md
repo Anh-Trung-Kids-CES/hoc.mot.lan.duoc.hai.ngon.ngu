@@ -12,7 +12,7 @@ Mỗi buổi học của Unit 1–12 có một video, mã C01–C48. Cả 48 vid
 ## Giọng đọc (chị Duyên chốt 14/12/2026, thay cho Gemini Flash TTS)
 - Tiếng Trung đi trước: lấy giọng người đọc thật, cắt từ nguồn có sẵn (video Lingo Cub/CES, Little Fox Chinese, 碰碰狐, Mr Sun Mandarin…) bằng skill cắt giọng thật; nội dung từ, cụm, câu bám theo đúng lời nguồn đọc.
 - Tiếng Anh đi theo câu Trung đã cắt được.
-- Mục không có giọng Trung thật (7 video C04, C07, C11, C14, C30, C47, C48; 9 truyện CES; từ lẻ): dùng giọng API trả phí, tự nhiên. Đề xuất Azure Speech (giọng zh-CN có giọng trẻ em, chỉnh thanh điệu từng chữ bằng pinyin trong SSML); chờ chị tạo tài khoản và gửi key + vùng.
+- Mục không có giọng Trung thật (7 video C04, C07, C11, C14, C30, C47, C48; 9 truyện CES; từ lẻ): dùng Gemini Flash TTS như các khoá trước (giữ giọng nhân vật cũ), kiểm thanh điệu bằng nhận dạng giọng nói và tạo lại câu sai. Azure Speech chỉ dùng dự phòng cho từ nào Gemini đọc sai mãi (chị chốt 14/12).
 - Giọng dẫn Anh, giọng dẫn Trung và giọng từng nhân vật giữ cố định cho cả 48 video.
 
 ## Tệp
