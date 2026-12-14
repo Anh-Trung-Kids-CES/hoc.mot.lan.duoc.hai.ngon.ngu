@@ -1384,34 +1384,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Months, Months",
-    "ten_zh": "一月一，三月三",
-    "kieu": "đếm",
-    "khung_en": "___ – number ___!",
-    "khung_zh": "___，___！",
-    "tu_en": [
-     "january",
-     "march",
-     "june",
-     "october",
-     "december",
-     "month",
-     "calendar",
-     "which"
-    ],
-    "tu_zh": [
-     "一月",
-     "三月",
-     "六月",
-     "十月",
-     "十二月",
-     "年",
-     "日历",
-     "对",
-     "不对"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "Days Of The Week",
+    "ten_zh": "星期歌",
+    "nguon_en": "Days Of The Week – Super Simple Songs – https://www.youtube.com/watch?v=vcMmiR7jWQc",
+    "nguon_zh": "星期歌 – KidsMusicTime – https://www.youtube.com/watch?v=NWKDy67BbwA",
+    "ghi_chu": "",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -1587,7 +1567,7 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
@@ -1596,12 +1576,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -2932,28 +2911,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Kick and Hit",
-    "ten_zh": "踢踢踢",
-    "kieu": "cặp đối lập",
-    "khung_en": "Football? Kick! Hockey? Hit!",
-    "khung_zh": "足球？踢！___？___！",
-    "tu_en": [
-     "kick",
-     "hit",
-     "football",
-     "hockey",
-     "soccer",
-     "sport",
-     "long"
-    ],
-    "tu_zh": [
-     "足球",
-     "踢",
-     "运动",
-     "多少"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67)"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "When is your birthday?",
+    "ten_zh": "CẦN TÌM: bài tiếng Trung về ngày tháng, sinh nhật (几月几号)",
+    "nguon_en": "When is your birthday? – Loonytricky – https://www.youtube.com/watch?v=4NGo0iMis-c",
+    "nguon_zh": "CẦN TÌM: bài tiếng Trung về ngày tháng, sinh nhật (几月几号)",
+    "ghi_chu": "",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T5",
@@ -3147,7 +3112,7 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè",
+    "T4 Bài hát có sẵn",
     "T5 Bài tiếng Trung riêng"
    ],
    "on_xoan_oc": [
@@ -3159,12 +3124,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -4432,35 +4396,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Morning, Evening",
-    "ten_zh": "早上，晚上",
-    "kieu": "cặp đối lập",
-    "khung_en": "In the morning, I ___. In the evening, I ___.",
-    "khung_zh": "早上我___，晚上我___。",
-    "tu_en": [
-     "wake up",
-     "sleep",
-     "wash",
-     "face",
-     "evening",
-     "bath",
-     "take",
-     "phone",
-     "tablet"
-    ],
-    "tu_zh": [
-     "早上",
-     "晚上",
-     "起床",
-     "睡觉",
-     "洗脸",
-     "洗澡",
-     "刷牙",
-     "说话",
-     "每天"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "This Is the Way 2",
+    "ten_zh": "早晨洗漱歌 2 (Morning Wash and Rinse Song 2)",
+    "nguon_en": "This Is the Way 2 – Little Fox",
+    "nguon_zh": "早晨洗漱歌 2 (Morning Wash and Rinse Song 2) – Little Fox",
+    "ghi_chu": "cùng giai điệu; lớp Canopy Lingo Cub đã dùng",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -4631,11 +4574,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U2 T2 bài hát",
-    "U1 T4 vè"
+    "U1 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -4643,12 +4586,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -6030,28 +5972,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Catch the Ball!",
-    "ten_zh": "接球！一二三！",
-    "kieu": "đếm",
-    "khung_en": "Catch the ball – one, two, ___!",
-    "khung_zh": "接球，接球，一二___！",
-    "tu_en": [
-     "catch",
-     "ball",
-     "baseball cap",
-     "bat",
-     "baseball",
-     "with",
-     "talent"
-    ],
-    "tu_zh": [
-     "接球",
-     "游戏",
-     "觉得",
-     "才艺"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức, có dòng đếm làm đệm"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "What Do You Do on Tuesdays?",
+    "ten_zh": "你每个星期二做什么？– Little Fox (Learning Songs 2)",
+    "nguon_en": "What Do You Do on Tuesdays? – Little Fox (Learning Songs 2)",
+    "nguon_zh": "你每个星期二做什么？– Little Fox (Learning Songs 2)",
+    "ghi_chu": "cùng giai điệu; lớp Canopy Lingo Cub đã dùng",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -6220,11 +6148,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U3 T2 bài hát",
-    "U2 T4 vè"
+    "U2 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -6232,12 +6160,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -7486,34 +7413,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "How Many People?",
-    "ten_zh": "有几个人？",
-    "kieu": "đếm",
-    "khung_en": "How many people in the ___? ___!",
-    "khung_zh": "___里有几个人？___！",
-    "tu_en": [
-     "park",
-     "zoo",
-     "shop",
-     "restaurant",
-     "library",
-     "busy",
-     "dark",
-     "afternoon",
-     "home"
-    ],
-    "tu_zh": [
-     "人",
-     "公园",
-     "动物园",
-     "饭店",
-     "图书馆",
-     "零",
-     "家人",
-     "下午"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "Where Are You Going? Places Song",
+    "ten_zh": "你去哪里？Where are you going?",
+    "nguon_en": "Where Are You Going? Places Song – Fun Kids English – https://www.youtube.com/watch?v=FxRGkjkVTGA",
+    "nguon_zh": "你去哪里？Where are you going? – Coolong Chinese – https://www.youtube.com/watch?v=Bh013yaanCo",
+    "ghi_chu": "không chọn Little Fox 'Where Were You Yesterday?' vì thì quá khứ thuộc Larva",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -7682,11 +7589,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U4 T2 bài hát",
-    "U3 T4 vè"
+    "U3 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -7694,12 +7601,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -8739,38 +8645,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "How Many Doctors?",
-    "ten_zh": "几个医生？",
-    "kieu": "đếm",
-    "khung_en": "How many ___s? One, two, three!",
-    "khung_zh": "几个___？一二三！",
-    "tu_en": [
-     "job",
-     "doctor",
-     "chef",
-     "dentist",
-     "nurse",
-     "farmer",
-     "employee",
-     "work",
-     "don't worry",
-     "oh dear",
-     "love"
-    ],
-    "tu_zh": [
-     "工作",
-     "医生",
-     "厨师",
-     "牙医",
-     "员工",
-     "护士",
-     "别担心",
-     "大家",
-     "都",
-     "农民"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức, có dòng đếm làm đệm"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "Jobs Song: What Do You Do?",
+    "ten_zh": "职业 小警察 & 小医生",
+    "nguon_en": "Jobs Song: What Do You Do? – Fun Kids English – https://www.youtube.com/watch?v=ckKQclquAXU",
+    "nguon_zh": "职业 小警察 & 小医生 – Baobei Chinese – https://www.youtube.com/watch?v=KXUQKIClmW0",
+    "ghi_chu": "",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T5",
@@ -8962,12 +8844,12 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè",
+    "T4 Bài hát có sẵn",
     "T5 Bài tiếng Trung riêng"
    ],
    "on_xoan_oc": [
     "U5 T2 bài hát",
-    "U4 T4 vè"
+    "U4 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -8975,12 +8857,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -10117,38 +9998,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Up, Down, Big, Small",
-    "ten_zh": "大卡车，小汽车",
-    "kieu": "cặp đối lập",
-    "khung_en": "The ___ is big, the ___ is small!",
-    "khung_zh": "___大，___小！",
-    "tu_en": [
-     "lorry",
-     "truck",
-     "taxi",
-     "helicopter",
-     "plane",
-     "ship",
-     "round",
-     "easy",
-     "drive",
-     "beijing",
-     "shanghai"
-    ],
-    "tu_zh": [
-     "卡车",
-     "出租车",
-     "直升机",
-     "飞机",
-     "船",
-     "开",
-     "走",
-     "上班",
-     "北京",
-     "上海"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "Vehicles | Word Power",
+    "ten_zh": "交通工具 | 單詞兒歌",
+    "nguon_en": "Vehicles | Word Power – Pinkfong",
+    "nguon_zh": "交通工具 | 單詞兒歌 – 碰碰狐 (Pinkfong)",
+    "ghi_chu": "cùng giai điệu; lớp Canopy Lingo Cub đã dùng; thêm: How Are You Going There? / 你怎么去那里？– Little Fox",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -10304,11 +10161,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U6 T2 bài hát",
-    "U5 T4 vè"
+    "U5 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -10316,12 +10173,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -11396,31 +11252,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "A Lot of Animals",
-    "ten_zh": "很多动物",
-    "kieu": "đếm",
-    "khung_en": "One ___, two ___s – a lot of animals!",
-    "khung_zh": "一只___，两只___，很多很多动物！",
-    "tu_en": [
-     "a lot of",
-     "animal",
-     "elephant",
-     "tiger",
-     "monkey",
-     "panda",
-     "have got",
-     "swing"
-    ],
-    "tu_zh": [
-     "动物",
-     "大象",
-     "老虎",
-     "猴子",
-     "熊猫",
-     "可是"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức, có dòng đếm làm đệm"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "Let's Go To The Zoo",
+    "ten_zh": "Zoo Animals 动物园动物",
+    "nguon_en": "Let's Go To The Zoo – Super Simple Songs – https://www.youtube.com/watch?v=OwRmivbNgQk",
+    "nguon_zh": "Zoo Animals 动物园动物 – Galaxy Kids Chinese – https://www.youtube.com/watch?v=oMkR6NC7cz0",
+    "ghi_chu": "",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -11569,11 +11408,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U7 T2 bài hát",
-    "U6 T4 vè"
+    "U6 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -11581,12 +11420,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -12863,36 +12701,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Number One, the Chicken!",
-    "ten_zh": "第一是小鸡",
-    "kieu": "đếm",
-    "khung_en": "Number ___, the ___!",
-    "khung_zh": "第___是___！",
-    "tu_en": [
-     "chicken",
-     "cow",
-     "pig",
-     "sheep",
-     "horse",
-     "middle",
-     "barn",
-     "mat"
-    ],
-    "tu_zh": [
-     "第一",
-     "鸡",
-     "牛",
-     "猪",
-     "羊",
-     "马",
-     "中间",
-     "旁边",
-     "墙",
-     "谷仓",
-     "垫子"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "Old MacDonald Had A Farm",
+    "ten_zh": "麦叔叔有个农场",
+    "nguon_en": "Old MacDonald Had A Farm – Super Simple Songs – https://www.youtube.com/watch?v=_6HzoUcx3eo",
+    "nguon_zh": "麦叔叔有个农场 – Giggling Panda – https://www.youtube.com/watch?v=eI1fsaFL5_w",
+    "ghi_chu": "cùng giai điệu",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T5",
@@ -13092,12 +12908,12 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè",
+    "T4 Bài hát có sẵn",
     "T5 Bài tiếng Trung riêng"
    ],
    "on_xoan_oc": [
     "U8 T2 bài hát",
-    "U7 T4 vè"
+    "U7 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -13105,12 +12921,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -14392,36 +14207,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Day and Night",
-    "ten_zh": "白天和晚上",
-    "kieu": "cặp đối lập",
-    "khung_en": "In the day – ___! At night – ___!",
-    "khung_zh": "白天有___，晚上有___！",
-    "tu_en": [
-     "in the day",
-     "at night",
-     "sun",
-     "moon",
-     "star",
-     "sky",
-     "sea",
-     "beach",
-     "jellyfish",
-     "night"
-    ],
-    "tu_zh": [
-     "白天",
-     "太阳",
-     "月亮",
-     "星星",
-     "天空",
-     "大海",
-     "海边",
-     "水母",
-     "可以"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "The Sun, Moon & Stars Song",
+    "ten_zh": "The Nature Song 大自然",
+    "nguon_en": "The Sun, Moon & Stars Song – English Through Music – https://www.youtube.com/watch?v=iF_ukhQrsiE",
+    "nguon_zh": "The Nature Song 大自然 – Cool Panda Chinese Learning – https://www.youtube.com/watch?v=H2L43Sb7VSY",
+    "ghi_chu": "",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -14591,11 +14384,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U9 T2 bài hát",
-    "U8 T4 vè"
+    "U8 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -14603,12 +14396,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -15775,32 +15567,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "Near, Far",
-    "ten_zh": "近近远远",
-    "kieu": "cặp đối lập",
-    "khung_en": "My house is near. The ___ is far!",
-    "khung_zh": "我家很近，___很远！",
-    "tu_en": [
-     "near",
-     "far",
-     "front",
-     "behind",
-     "house",
-     "there",
-     "fine"
-    ],
-    "tu_zh": [
-     "近",
-     "远",
-     "前面",
-     "后面",
-     "家",
-     "有",
-     "忙",
-     "再"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "In Front of, Behind, Between",
+    "ten_zh": "CẦN TÌM: bài tiếng Trung về vị trí 上面/下面/前面/后面/旁边",
+    "nguon_en": "In Front of, Behind, Between – Maple Leaf Learning – https://www.youtube.com/watch?v=xERTESWbqhU",
+    "nguon_zh": "CẦN TÌM: bài tiếng Trung về vị trí 上面/下面/前面/后面/旁边",
+    "ghi_chu": "",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -15970,11 +15744,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U10 T2 bài hát",
-    "U9 T4 vè"
+    "U9 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -15982,12 +15756,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
@@ -17250,33 +17023,14 @@
    },
    {
     "id": "T4",
-    "loai": "Vè",
-    "ten_en": "One Dumpling, Two Dumplings",
-    "ten_zh": "一个饺子，两个饺子",
-    "kieu": "đếm",
-    "khung_en": "One ___, two ___s – I can help him!",
-    "khung_zh": "一个___，两个___，我来帮他！",
-    "tu_en": [
-     "dumpling",
-     "meatballs",
-     "chopsticks",
-     "help",
-     "him",
-     "ask",
-     "will",
-     "much"
-    ],
-    "tu_zh": [
-     "饺子",
-     "肉丸",
-     "筷子",
-     "用",
-     "来",
-     "问",
-     "太……了",
-     "得"
-    ],
-    "yeu_cau": "Theo ng.t. 65: 4 dòng × 4 phách, dòng đều (~7 âm tiết), vần AABB vào từ có nghĩa (tiếng Trung cùng vận mẫu), không dòng đệm số đếm, có mở → trao đổi → đóng, gọi – đáp vòng lớp có ô tên con; từ trong vè dạy trước (ng.t. 67). Cần viết lại: mới có 1 dòng công thức, có dòng đếm làm đệm"
+    "loai": "Bài hát có sẵn (thay vè – chị chốt 14/12/2026)",
+    "ten_en": "What Do You Want To Eat?",
+    "ten_zh": "CẦN TÌM: bài tiếng Trung về gọi món, đồ ăn",
+    "nguon_en": "What Do You Want To Eat? – Dream English Kids – https://www.youtube.com/watch?v=yUw3-im44qY",
+    "nguon_zh": "CẦN TÌM: bài tiếng Trung về gọi món, đồ ăn",
+    "ghi_chu": "",
+    "trang_thai": "ứng viên – kiểm lời từng bài (Claude in Chrome) và tra tiếng Trung trước khi dùng; phát trong web, không mở YouTube",
+    "cach_dung": "web: nghe – hát theo trong trang; lớp: mở đầu/kết buổi, hát lại bài unit cũ để ôn"
    },
    {
     "id": "T6",
@@ -17443,11 +17197,11 @@
     "T1 Truyện khung",
     "T2 Bài hát vận động",
     "T3 Big book mẫu câu",
-    "T4 Vè"
+    "T4 Bài hát có sẵn"
    ],
    "on_xoan_oc": [
     "U11 T2 bài hát",
-    "U10 T4 vè"
+    "U10 T4 bài hát"
    ],
    "thoi_luong": "6–8 phút (bộ của unit) + 1–2 bài unit cũ",
    "bac": "giữa",
@@ -17455,12 +17209,11 @@
    "noi_dung": "thêm bản đọc to truyện khung và truyện anh em"
   },
   "reader": {
-   "van_ban": [
-    "T1",
-    "T6"
-   ],
-   "in": "A5, mã QR tới 2 bản audio (cùng reader có tiếng hiệu lật trang; nghe ngấm tốc độ tự nhiên)",
-   "cach_dung": "chỉ tay theo dòng chữ khi nghe, cả chữ Hán đã quen"
+   "loai": "Reader tuần riêng (NL-5), không phải truyện unit",
+   "so_luong": "1 cuốn mỗi tuần (2 cuốn mỗi unit, ~28 cuốn cả khoá)",
+   "noi_dung": "truyện riêng kiểu Little Fox, dùng lại từ unit này và các unit trước; chưa viết",
+   "in": "chỉ bản in A4 ngang (2 trang A5), Anh rồi pinyin + chữ Hán; mã QR tới audio: cả truyện tiếng Anh trước, rồi cả truyện tiếng Trung; không đưa lên web",
+   "truyen_unit": "T1 và T6 vẫn nằm trên web (truyện khung, truyện anh em)"
   },
   "bo_hoc_tai_nha": {
    "flashcard_en": [
