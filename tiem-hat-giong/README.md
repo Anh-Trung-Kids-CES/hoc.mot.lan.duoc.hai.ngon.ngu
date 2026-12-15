@@ -10,6 +10,8 @@ Trò chơi hai phần cho phụ huynh có con 4 đến 10 tuổi (CES Vietnam).
 ## Xem nhanh toàn bộ nội dung
 Thêm `#xem-truoc` vào cuối link, hoặc bấm "Xem trước toàn bộ, không cần đăng nhập" ở khung đứt nét phía trên. Mọi màn dùng dữ liệu mẫu, không lưu, không gửi gì.
 
+Muốn chơi thử thẳng Phần 2 (không đăng nhập, không làm quizz): thêm `#phan-2` vào cuối link. Bé mẫu là bé Nấm; chơi trọn một mùa 6 tháng rồi xem sổ cuối mùa, không lưu và không gửi gì.
+
 ## Trước khi chạy thật (sửa trong `CONFIG` ở đầu phần script)
 - `ENDPOINT`: địa chỉ Apps Script nhận dữ liệu. Để trống là bản xem thử.
 - `ZALO_URL`, `PRIVACY_CONTACT`, `RETENTION`, `EXTRA_RUN_FEE`: link Zalo, đầu mối xin xoá dữ liệu, thời hạn lưu, phí mở thêm lượt.
