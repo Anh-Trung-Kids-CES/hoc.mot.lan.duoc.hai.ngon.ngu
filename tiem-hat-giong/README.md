@@ -2,7 +2,7 @@
 
 Trò chơi hai phần cho phụ huynh có con 4 đến 10 tuổi (CES Vietnam).
 - Phần 1 · Quizz: một ngày mở tiệm hạt giống, ba mẹ nhận ra khí chất và thói quen học của con.
-- Phần 2 · Game: ba mẹ thử đổi môi trường và thói quen đồng hành trong số ô giờ có hạn, rồi tua nhanh 6 tháng để so hai chậu cây (giữ nguyên và sau khi đổi).
+- Phần 2 · Game phố nhà bé: một mùa 6 tháng gồm 12 tình huống (mỗi hai tuần một lần, tuần 1 đến tuần 23). Mỗi lần có một việc của bé ghé phố, ba mẹ chọn 1 trong 3 cách đồng hành, cây của bé phản ứng ngay, mặt trời và tuần trôi sang tình huống sau. Cuối mùa có sổ: số "hạt hợp nhịp" trên 24, giai đoạn của cây, ba nét (nhịp năng lượng, độ nhạy cảm xúc, tự điều khiển và tập trung) và những tình huống nên chọn khác. Chơi lại được; Phần 1 miễn phí, Phần 2 có 2 mùa miễn phí.
 
 ## Cấu trúc
 - `index.html`: toàn bộ trò chơi, một file. Chưa có máy chủ nên tài khoản chỉ lưu trong trình duyệt.
@@ -15,4 +15,8 @@ Thêm `#xem-truoc` vào cuối link, hoặc bấm "Xem trước toàn bộ, khô
 - `ZALO_URL`, `PRIVACY_CONTACT`, `RETENTION`, `EXTRA_RUN_FEE`: link Zalo, đầu mối xin xoá dữ liệu, thời hạn lưu, phí mở thêm lượt.
 - Câu đồng ý dùng dữ liệu của trẻ em cần rà pháp lý trước khi chạy thật.
 
-Luật chia nhóm, các mốc 1, 3, 6 tháng, số ô giờ và hình chậu cây do người soạn tự viết, chưa kiểm định. Đây là gợi ý để ba mẹ quan sát, không phải dự đoán về con.
+## Dữ liệu gửi đi (nếu bật `ENDPOINT`)
+Mỗi dòng có 62 cột. Phần 2 thêm 5 cột cuối: `game_diem`, `game_hop_E`, `game_hop_N`, `game_hop_C`, `game_lech`. Nếu làm Google Sheet cho sale thì hàng tiêu đề phải khớp 62 cột này. Phiên bản luật: `game3-2026-12-15`.
+
+## Giới hạn
+Luật chia nhóm, 12 tình huống, cách tính "hợp nhịp" (so lựa chọn của ba mẹ với mức khí chất ba mẹ đã mô tả ở Phần 1), các ngưỡng giai đoạn của cây và hình cây do người soạn tự viết, chưa kiểm định. "Hợp nhịp" chỉ là tương đối với những gì ba mẹ nói ở Phần 1; đây không phải điểm chấm ba mẹ hay con, cũng không phải dự đoán về con. Chơi lại có thể đoán ra lựa chọn "hợp" hơn; đây là hạn chế đã biết.

@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex">
 <style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Tiệm hạt giống của con</title>
-<meta name="description" content="Trò chơi tiếng Việt cho cha mẹ có con khoảng 4 đến 10 tuổi, gồm hai phần. Phần 1 là quizz một ngày mở tiệm hạt giống: nhập hạt ở chợ sỉ, đón khách ở quầy, cân nhịp nhà, rồi xem sổ cuối ngày về khí chất và thói quen học của con. Phần 2 là game thử đổi: chọn thêm thói quen đồng hành trong số ô giờ có hạn, rồi xem tua nhanh 6 tháng với hai chậu cây, một chậu giữ nguyên và một chậu sau khi đổi. Có chế độ xem trước mọi màn hình bằng dữ liệu mẫu, không cần đăng nhập. Có người dẫn nét mảnh. Còn gọi là quiz khí chất, game quản lý, mô phỏng thói quen.">
+<meta name="description" content="Trò chơi tiếng Việt cho cha mẹ có con khoảng 4 đến 10 tuổi, gồm hai phần. Phần 1 là quizz một ngày mở tiệm hạt giống: nhập hạt ở chợ sỉ, đón khách ở quầy, cân nhịp nhà, rồi xem sổ cuối ngày về khí chất và thói quen học của con. Phần 2 là game phố nhà bé: trong 6 tháng có 12 tình huống ghé phố, ba mẹ chọn cách đồng hành, khách đi vào phố, cây của bé phản ứng và lớn dần. Có chế độ xem trước mọi màn hình bằng dữ liệu mẫu, không cần đăng nhập. Có người dẫn nét mảnh. Còn gọi là quiz khí chất, game quản lý, mô phỏng thói quen.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;800&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
 <style>
 :root{
@@ -268,25 +268,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .plant.w-nang.s3 .L3{transform:rotate(14deg)}
 .wx{width:30px;height:30px;display:block}
 
-.ghud{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:grid;grid-template-columns:auto auto auto minmax(0,1fr) auto;align-items:center;gap:4px 8px;margin-bottom:16px;padding:8px 12px;border:2.5px solid var(--line);border-radius:16px;background:var(--card);box-shadow:0 4px 0 var(--shadow)}
-.ghud .gp{display:grid;justify-items:center;gap:0}
-.ghud .gp .plant{width:44px}
-.ghud .cap{font:700 11px/1.2 var(--f-body);color:var(--muted);white-space:nowrap}
-.ghud .gp.up .plant{animation:pop .5s ease-out}
-.ghud .arr{font:800 18px var(--f-display);color:var(--muted)}
-.ghud .gtx{display:grid;min-width:0;font-size:12.5px;line-height:1.35}
-.ghud .gtx b{font-size:13.5px}
-.ghud .gtx span{color:var(--muted)}
-.ghud .gb{display:grid;justify-items:center;padding:4px 10px;border:2.5px solid var(--line);border-radius:12px;background:var(--m-tint);font-size:11px;font-weight:700;line-height:1.3}
-.ghud .gb b{font:800 17px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
 
-.tl{list-style:none;margin:0 0 16px;padding:0;display:grid;grid-template-columns:repeat(4,1fr);position:relative}
-.tl::before{content:"";position:absolute;left:12.5%;right:12.5%;top:11px;border-top:3px dashed var(--line);opacity:.35}
-.tl li{position:relative;display:grid;justify-items:center;gap:4px;font-size:12.5px;font-weight:600;color:var(--muted);text-align:center}
-.tl i{display:block;width:22px;height:22px;border-radius:50%;border:2.5px solid var(--line);background:var(--card);transition:background .3s,box-shadow .3s}
-.tl li.done,.tl li.now{color:var(--ink)}
-.tl li.done i{background:var(--c)}
-.tl li.now i{background:var(--primary);box-shadow:0 0 0 4px var(--soft)}
 
 .street{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
 .stall{position:relative;display:grid;justify-items:center;align-content:start;gap:3px;padding:0 2px 7px;border:2.5px dashed var(--line);border-radius:12px;background:var(--card);font:700 11.5px/1.25 var(--f-body);text-align:center;opacity:.6;transition:opacity .35s,background .35s}
@@ -306,13 +288,6 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .potcol figcaption{font:700 13.5px var(--f-body)}
 .potcol .plant{width:min(100%,104px)}
 .potnote{font-size:12.5px;font-weight:600;color:var(--muted);text-align:center;min-height:1.5em}
-.says{margin-top:12px;padding:10px 12px;border:2.5px solid var(--line);border-radius:14px;background:var(--soft);font-size:14.5px;line-height:1.5;min-height:10.5em}
-.says p{margin:0 0 8px}
-.says p:last-child{margin:0}
-.says .at{font:800 15px var(--f-display)}
-.says .miss{color:var(--muted);font-size:13.5px}
-.chk.fx.dis{opacity:.55}
-@media (max-width:360px){.ghud .gtx span{display:none}}
 
 /* ---- xem trước toàn bộ bằng dữ liệu mẫu ---- */
 .pvbar{position:fixed;left:0;right:0;bottom:0;z-index:40;display:grid;gap:6px;padding:8px max(16px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:var(--card);color:var(--ink);border-top:2.5px solid var(--line)}
@@ -328,6 +303,115 @@ body.pvon .shell{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
 .hubgrp .pill.num{min-width:46px;padding:8px 0;text-align:center}
 .banner .link{padding:2px 0;font-size:13.5px}
 .need{flex:1 1 200px;min-width:0;font:700 15px/1.45 var(--f-body);color:var(--ink)}
+
+/* ===== Phần 2: phố nhà bé, 12 tình huống trong 6 tháng ===== */
+@keyframes fadein{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes bump{0%{transform:translateY(0)}35%{transform:translateY(-5px)}100%{transform:translateY(0)}}
+@keyframes wig{0%,100%{transform:rotate(0)}25%{transform:rotate(-8deg)}75%{transform:rotate(8deg)}}
+@keyframes sag{0%{transform:none}40%{transform:translateY(3px) scaleY(.88)}100%{transform:none}}
+@keyframes hop{0%,100%{transform:translateY(0)}40%{transform:translateY(-9px)}}
+@keyframes leg{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
+@keyframes rain{0%{transform:translateY(-4px);opacity:0}30%{opacity:1}100%{transform:translateY(36px);opacity:0}}
+@keyframes drift{from{transform:translateX(-70px)}to{transform:translateX(760px)}}
+
+.gh2{position:sticky;top:env(safe-area-inset-top,0px);z-index:9;display:grid;grid-template-columns:58px minmax(0,1fr) auto;align-items:center;gap:4px 12px;margin-bottom:16px;padding:8px 12px;border:2.5px solid var(--line);border-radius:16px;background:var(--card);box-shadow:0 4px 0 var(--shadow)}
+.gh2 .gp{position:relative;display:grid;justify-items:center}
+.gh2 .gp .plant{width:48px}
+.gh2 .gp .cap{font:700 10.5px/1.2 var(--f-body);color:var(--muted);white-space:nowrap}
+.gh2 .gp.r2 .plant{animation:pop .55s ease-out}
+.gh2 .gp.r1 .plant{animation:wig .6s ease-in-out}
+.gh2 .gp.r0 .plant{animation:sag .7s ease-out}
+.gh2 .gp .tipfloat{right:auto;left:50%;transform:translateX(-50%);top:-6px;white-space:nowrap;padding:0 8px;font-size:12px}
+.gh2 .drops{position:absolute;left:0;right:0;top:-4px;height:42px;pointer-events:none;display:none}
+.gh2 .gp.r0 .drops{display:block}
+.drops i{position:absolute;top:0;width:3px;height:9px;border-radius:3px;background:var(--c);animation:rain .8s linear 2}
+.drops i:nth-child(1){left:22%}
+.drops i:nth-child(2){left:48%;animation-delay:.2s}
+.drops i:nth-child(3){left:72%;animation-delay:.4s}
+.gh2 .gt{display:grid;gap:2px;min-width:0}
+.gh2 .gt b{font:800 17px/1.2 var(--f-display)}
+.gh2 .gt b.tick{animation:pop .3s ease-out}
+.gh2 .gt>span{font-size:12.5px;line-height:1.35;color:var(--muted)}
+.gdots{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px;max-width:196px;list-style:none;margin:4px 0 0;padding:0}
+.gdots li{position:relative;box-sizing:border-box;width:100%;max-width:15px;height:auto;aspect-ratio:1/1;border-radius:50%;border:2px solid var(--line);background:var(--card)}
+.gdots li.now{background:var(--primary);box-shadow:0 0 0 3px var(--soft)}
+.gdots li.f2{background:var(--c)}
+.gdots li.f1{background:linear-gradient(90deg,var(--e) 50%,var(--card) 50%)}
+.gdots li.f0{background:var(--card);border-style:dashed;border-color:var(--n)}
+.gh2 .gr{display:grid;justify-items:center;gap:3px}
+.gh2 .gb{display:grid;justify-items:center;padding:3px 10px;border:2.5px solid var(--line);border-radius:12px;background:var(--m-tint);font-size:11px;font-weight:700;line-height:1.2}
+.gh2 .gb b{font:800 17px/1.1 var(--f-display);font-variant-numeric:tabular-nums}
+
+.stage{position:relative;overflow:hidden;border:2.5px solid var(--line);border-radius:16px;background:var(--soft)}
+.sky{position:relative;height:50px;overflow:hidden}
+.sun{position:absolute;top:9px;left:calc(5% + var(--p,0) * 78%);width:28px;height:28px;border-radius:50%;background:var(--e);border:2.5px solid var(--line);transition:left 1s ease-in-out;z-index:1}
+.cl{position:absolute;left:0;width:46px;height:17px;border-radius:99px;background:var(--card);border:2px solid var(--line);animation:drift 24s linear infinite}
+.cl.c1{top:8px}
+.cl.c2{top:28px;width:34px;height:14px;animation-duration:32s;animation-delay:-15s}
+.stage .street{padding:0 8px 8px;gap:5px}
+.stage .stall{font-size:11px;overflow-wrap:anywhere}
+.stall.now{animation:bump .5s ease-out}
+.road{position:relative;height:52px;border-top:2.5px solid var(--line);background:var(--card)}
+.road::after{content:"";position:absolute;left:0;right:0;top:34px;border-top:3px dashed var(--soft)}
+.walker{position:absolute;bottom:3px;width:36px;height:44px;margin-left:-18px;z-index:2;transition:left 1.1s cubic-bezier(.45,.05,.3,1)}
+.walker svg{display:block;width:36px;height:44px;overflow:visible}
+.walker .wb{stroke:var(--line);stroke-width:2.5}
+.walker .wi{fill:none;stroke:var(--stamp-ink);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.walker .lg{transform-box:fill-box;transform-origin:50% 0}
+.walker .lg rect{fill:var(--card);stroke:var(--line);stroke-width:2}
+.walker.go .lg1{animation:leg .3s ease-in-out infinite alternate}
+.walker.go .lg2{animation:leg .3s ease-in-out infinite alternate-reverse}
+.walker.hop svg{animation:hop .5s ease-out 2}
+.walker.sad svg{animation:sag .7s ease-out}
+
+.sitbox{margin-top:14px}
+.sit-t{font:800 22px/1.2 var(--f-display);margin:8px 0 4px}
+.sit-s{font-size:16px;margin-bottom:12px}
+.sitbox .opts{gap:10px}
+.opt b{font-weight:700}
+.opt small{display:block;margin-top:2px;font-size:14px;line-height:1.45;font-weight:400;color:inherit;opacity:.85}
+.opt.off{opacity:.5;box-shadow:none}
+.opt:disabled{cursor:default}
+.opt:disabled:hover{background:var(--card)}
+.opt.sel:disabled:hover{background:var(--sc)}
+.react{margin-top:14px;padding:12px 14px;border:2.5px solid var(--line);border-radius:14px;background:var(--soft);animation:fadein .35s ease-out}
+.react.f2{background:var(--c-tint)}
+.react.f1{background:var(--e-tint)}
+.react.f0{background:var(--n-tint)}
+.react p{margin:0;font-size:15px;line-height:1.55}
+.react .actions{margin-top:12px}
+.st.f2{background:var(--c-tint)}
+.st.f1{background:var(--e-tint)}
+.st.f0{background:var(--n-tint)}
+
+.how{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;counter-reset:how}
+.how li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:center;font-size:15.5px}
+.how li::before{counter-increment:how;content:counter(how);width:30px;height:30px;border-radius:50%;border:2px solid var(--line);background:var(--st);display:grid;place-items:center;font:800 14px var(--f-display)}
+.pro{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.pro li{display:grid;gap:1px;padding:8px 12px;border:2.5px solid var(--line);border-radius:12px;background:var(--st)}
+.pro li b{font:700 14px var(--f-body)}
+.pro li span{font-size:15px}
+.growrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:12px}
+.growrow figure{margin:0;display:grid;justify-items:center;align-content:end;gap:2px;font:600 11.5px/1.25 var(--f-body);text-align:center}
+.growrow .plant{width:min(100%,60px)}
+
+.sitlist{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:8px}
+.sitlist li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 10px;align-items:baseline;padding-bottom:8px;border-bottom:2px dashed var(--soft)}
+.sitlist li:last-child{border-bottom:0;padding-bottom:0}
+.sitlist .wk{font:700 12.5px var(--f-body);color:var(--muted);white-space:nowrap}
+.sitlist .row{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center;min-width:0}
+.sitlist small{grid-column:2;font-size:13.5px;line-height:1.45;color:var(--muted)}
+.dimrows{display:grid;gap:10px;margin-top:14px}
+.dimrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:3px 10px;align-items:baseline}
+.dimrow b{font:700 15px var(--f-body)}
+.dimrow span{font:800 17px var(--f-display);font-variant-numeric:tabular-nums}
+.dimrow .meter{grid-column:1/-1}
+.dimrow.e .meter i{background:var(--e)}
+.dimrow.n .meter i{background:var(--n)}
+.dimrow.c .meter i{background:var(--c)}
+@media (max-width:360px){.gh2 .gt>span{font-size:12px}.sit-t{font-size:20px}.gdots li{border-width:1.5px}.gdots li.now{box-shadow:0 0 0 2px var(--soft)}.stage .street{padding:0 6px 8px;gap:4px}.stage .stall{font-size:10px;padding:0 1px 6px}.stage .stall svg{width:20px;height:20px}}
+@media (max-width:340px){.stage .street{padding:0 4px 8px;gap:3px}.stage .stall{font-size:9.5px;letter-spacing:-.15px}}
+.pots.one{grid-template-columns:minmax(0,200px);justify-content:center}
 </style>
 
 <main class="shell">
@@ -345,9 +429,9 @@ const CONFIG = {
   ORG: 'CES Vietnam',
   PRIVACY_CONTACT: '',     // Cách để phụ huynh xin xoá thông tin (số Zalo hoặc email). Để trống = nhắn cho cô tư vấn. Cần điền trước khi chạy thật.
   RETENTION: '',           // Thời hạn lưu, ví dụ "12 tháng kể từ lần chơi cuối". Để trống = chưa hiện câu này. Cần điền trước khi chạy thật.
-  FREE_RUNS: 2,            // Số lần tua nhanh miễn phí ở phần 2 (phần 1 không tính). Từ lần kế tiếp phải xin mở thêm.
+  FREE_RUNS: 2,            // Số mùa 6 tháng miễn phí ở phần 2 (phần 1 không tính). Từ mùa kế tiếp phải xin mở thêm.
   EXTRA_RUN_FEE: '',       // Phí dự kiến để mở thêm lượt, ví dụ "49k cho 3 lượt". Để trống = chưa nêu giá. Bản này chưa có cổng thanh toán.
-  RULES_VERSION: 'game2-2026-12-15'
+  RULES_VERSION: 'game3-2026-12-15'
 };
 
 /* ======================= Dữ liệu ======================= */
@@ -823,7 +907,8 @@ function fixesFor(st,id){
   return FACTORS.filter(f=>on.indexOf(f.id)<0 && (id==='light' ? f.load<0 : f.prov.indexOf(id)>=0)).map(f=>({id:f.id,t:f.t,g:f.g}));
 }
 
-/* ======================= Phần 2 · Game: thử đổi, tua nhanh 6 tháng =======================
+/* ======================= Điều kiện, mốc 1-3-6 tháng, thói quen gợi ý =======================
+   Phần 1 dùng cho đường đi ngược. Chợ sỉ ô giờ của game cũ đã bỏ khỏi luồng game; phần dưới còn lại vì đường đi ngược vẫn cần.
    Ô giờ, chi phí của từng thói quen, năm góc trong nhà và cách đổi mốc thành chậu cây là luật tự soạn, chưa kiểm định.
    Chậu cây chỉ minh hoạ điều kiện đủ hay thiếu, không dự đoán con. Mỗi hình mẫu đều đạt được chỉ bằng việc tự làm ở nhà trong số ô giờ này. */
 const SLOTS = 6;
@@ -840,6 +925,98 @@ function condOk(st,P,id){ return !!CND[id].f(st,loadOf(st,P)) || provided(st,id)
 function zonesOf(st,P){ return ZONES.map(z=>condOk(st,P,z.cond)); }
 /* Chậu cây ở mốc k (0 là tuần 1, 1 là 1 tháng, 2 là 3 tháng, 3 là 6 tháng): đếm liên tiếp các mốc đã đủ điều kiện, từ mốc đầu đến mốc k. */
 function stageAt(ev,k){ let s=0; for(let i=0;i<k && i<ev.miles.length;i++){ if(ev.miles[i].ok) s=i+1; else break; } return s; }
+
+/* ======================= Phần 2 · Game: phố nhà bé, 6 tháng, 12 tình huống =======================
+   Mỗi tình huống có 3 cách đồng hành, đánh số 0, 1, 2. Cách số k hợp nhất với bé ở mức k của đúng nét khí chất đó
+   (mức tính từ câu trả lời của ba mẹ ở phần 1). Hợp nhịp được 2 hạt, lệch một bậc được 1 hạt, lệch hai bậc được 0 hạt.
+   Luật này do người soạn tự viết, chưa kiểm định. Cây chỉ minh hoạ, không dự đoán về con. */
+const lcFirst = s => s.charAt(0).toLowerCase()+s.slice(1);
+const levelWord = (dim,lvl) => lvl===0 ? lcFirst(DIMS[dim].ends[0]) : lvl===2 ? lcFirst(DIMS[dim].ends[1]) : 'ở giữa hai đầu, khá cân bằng';
+const SITS = [
+  {id:'e1', dim:'E', zone:'out',   t:'Công viên đông người', s:'Cuối tuần cả nhà đến công viên. Người đông, tiếng ồn nhiều. Bé đứng lại nhìn quanh.', o:[
+    {t:'Đứng cùng con xem một lúc',            d:'Chờ con quan sát, rồi cùng làm quen một góc yên.'},
+    {t:'Cùng con chọn một trò rồi ra chơi',    d:'Gợi ý hai, ba trò, con chọn một.'},
+    {t:'Để con chạy ra chơi, ba mẹ theo sau',  d:'Con tự tìm bạn, tìm trò. Ba mẹ đứng gần.'}]},
+  {id:'n1', dim:'N', zone:'free',  t:'Thua một ván chơi', s:'Bé chơi một trò thi đua, thua một ván và bật khóc.', o:[
+    {t:'Chờ một chút rồi rủ con chơi ván khác', d:'Con nhanh dịu, không cần nói nhiều.'},
+    {t:'Gọi tên cảm xúc rồi cùng chơi lại',     d:'“Con tiếc nhỉ.” Rồi cùng nghĩ cách chơi ván sau.'},
+    {t:'Ở yên bên con cho đến khi con dịu',     d:'Ôm hoặc ngồi cạnh, chưa bàn chuyện thắng thua. Nói sau.'}]},
+  {id:'c1', dim:'C', zone:'talk',  t:'Không muốn đọc sách trước khi ngủ', s:'Đến giờ đọc sách trước khi ngủ, bé nói: “Con không muốn đọc.”', o:[
+    {t:'Ngồi đọc cùng con, giờ giấc cố định',   d:'Mỗi tối vài trang, ba mẹ đọc trước, con đọc theo.'},
+    {t:'Cho con chọn sách, mỗi người một trang', d:'Ba mẹ đọc một trang, con đọc một trang.'},
+    {t:'Để con tự chọn đọc hay nghe',           d:'Con tự đặt số trang. Hôm sau ba mẹ hỏi con đọc được gì.'}]},
+  {id:'e2', dim:'E', zone:'study', t:'Vừa về nhà đã đến giờ làm bài', s:'Bé vừa tan học về. Đã đến giờ làm bài.', o:[
+    {t:'Cho con 15 phút yên tĩnh rồi vào bài',  d:'Con cần chậm lại và khởi động từ từ.'},
+    {t:'Uống nước, nghỉ ngắn rồi vào bài',      d:'Khoảng 5 phút là đủ.'},
+    {t:'Cho con vận động 10 phút trước khi ngồi học', d:'Chạy nhảy, đạp xe, xả bớt sức rồi mới ngồi.'}]},
+  {id:'n3', dim:'N', zone:'peers', t:'Bị bạn trêu ở lớp', s:'Bé về nhà và kể hôm nay bị bạn trêu ở lớp.', o:[
+    {t:'Nghe, nói đó là chuyện thường, gợi ý cách đáp', d:'“Con nói: mình không thích đâu nhé.”'},
+    {t:'Nghe hết, hỏi con thấy thế nào, cùng nghĩ cách đáp', d:'Hai, ba cách, con chọn một cách để thử.'},
+    {t:'Nghe thật kỹ, đợi con dịu rồi mới bàn cách', d:'Công nhận con đã buồn, hẹn nói tiếp vào hôm sau.'}]},
+  {id:'c2', dim:'C', zone:'study', t:'Làm dở bài rồi bỏ đi chơi', s:'Bé làm được nửa bài thì bỏ bút đi chơi.', o:[
+    {t:'Chia bài thành bước nhỏ, ngồi cạnh nhắc', d:'Khen mỗi khi xong một bước.'},
+    {t:'Hẹn giờ 10 phút, nhắc một lần',           d:'Hết giờ, con tự quay lại bài.'},
+    {t:'Hỏi con định làm tiếp lúc nào',           d:'Con tự hẹn. Ba mẹ xem lại cuối buổi.'}]},
+  {id:'e3', dim:'E', zone:'peers', t:'Sinh nhật bạn đông và ồn', s:'Bé được mời đi sinh nhật bạn. Có nhiều trẻ, nhạc to.', o:[
+    {t:'Đến sớm, ở cạnh con lúc đầu',           d:'Sẵn sàng về sớm nếu con muốn.'},
+    {t:'Giới thiệu con với một bạn rồi lùi ra', d:'Ba mẹ ngồi gần, con tự nhập cuộc.'},
+    {t:'Để con hoà vào ngay',                   d:'Ba mẹ ngồi ngoài, chỉ vào khi con cần.'}]},
+  {id:'n2', dim:'N', zone:'study', t:'Làm sai bài, xé giấy', s:'Bé làm sai một bài, bực mình và xé tờ giấy.', o:[
+    {t:'Nhẹ nhàng: “sai thì sửa nhé”',          d:'Cho con làm lại luôn.'},
+    {t:'Nghỉ vài phút, rồi cùng xem chỗ sai',   d:'Gọi tên cảm xúc trước, bài sau.'},
+    {t:'Cho con rời bàn để dịu hẳn',            d:'Lát sau mới xem lại và chỉ ra một chỗ sai.'}]},
+  {id:'c3', dim:'C', zone:'free',  t:'Xin chơi thêm quá giờ', s:'Hết giờ chơi, bé xin: “Cho con thêm một chút nữa.”', o:[
+    {t:'Báo trước 5 phút, hết giờ là dừng',     d:'Hẹn giờ bằng đồng hồ, cùng thu dọn.'},
+    {t:'Báo trước, cho thêm một lần đã thoả thuận', d:'Nói rõ “thêm một lần thôi”.'},
+    {t:'Để con tự nhìn đồng hồ và tự dừng',     d:'Ba mẹ nhắc một lần, con tự quyết.'}]},
+  {id:'e4', dim:'E', zone:'talk',  t:'Tối hỏi chuyện trong ngày', s:'Buổi tối ba mẹ hỏi: “Hôm nay ở lớp có gì vui?”', o:[
+    {t:'Hỏi một câu nhỏ, chờ con nghĩ',         d:'Im lặng một lúc cũng được.'},
+    {t:'Hỏi hai câu cụ thể rồi nghe',           d:'Chẳng hạn: “Con chơi với ai?”'},
+    {t:'Để con kể thoải mái, ba mẹ nghe',       d:'Con nói nhiều cũng được. Cuối cùng ba mẹ gom lại ý chính.'}]},
+  {id:'n4', dim:'N', zone:'out',   t:'Không muốn chia đồ chơi', s:'Ở sân chơi, bạn xin mượn món đồ chơi mới của bé. Bé ôm chặt và bắt đầu cáu.', o:[
+    {t:'Nhắc luật chia nhau, để con tự quyết',  d:'Con thường làm theo sau vài giây.'},
+    {t:'Hỏi con lo điều gì, hẹn cho mượn 5 phút', d:'Hẹn trả lại rõ ràng.'},
+    {t:'Đưa con ra chỗ yên, hứa giữ món đó',    d:'Nói rõ món này vẫn là của con, cho con chọn một món khác để chia.'}]},
+  {id:'c4', dim:'C', zone:'talk',  t:'Xem điện thoại quá giờ', s:'Bé mê xem video, đã quá thời gian dự kiến.', o:[
+    {t:'Dựng nếp rõ: giờ cố định, ba mẹ tắt',  d:'Chuyển ngay sang một việc cụ thể.'},
+    {t:'Nhắc một lần rồi cùng chọn việc tiếp theo', d:'Dựa vào thoả thuận miệng.'},
+    {t:'Cùng đặt quy tắc, giao con tự canh giờ', d:'Tối cùng xem lại hôm nay con làm được tới đâu.'}]}
+];
+const SIT_N = SITS.length;
+const GAME_MAX = SIT_N*2;
+const DIM_MAX = SITS.filter(s=>s.dim==='E').length*2;
+const FIT_NAME = ['Chưa sát','Gần hợp','Hợp nhịp'];
+const weekOf = i => 1+2*i;                         /* tình huống thứ i rơi vào tuần 1, 3, 5, ... 23 trong 24 tuần */
+const monthOf = w => Math.min(6,Math.ceil(w/4));
+const fitOf = (opt,lvl) => 2-Math.abs(opt-lvl);
+function scoreGame(picks,levels){
+  const byDim={E:0,N:0,C:0}, fits=[]; let total=0;
+  SITS.forEach((s,i)=>{ const f = picks[i]==null ? 0 : fitOf(picks[i],levels[s.dim]); fits.push(f); total+=f; byDim[s.dim]+=f; });
+  return {total:total, byDim:byDim, fits:fits};
+}
+const gameStage = sc => sc>=20?3 : sc>=15?2 : sc>=9?1 : 0;
+function reactText(s,pick,lvl){
+  const f=fitOf(pick,lvl), w=levelWord(s.dim,lvl), best='«'+s.o[lvl].t+'»';
+  if(f===2) return 'Theo phần 1, bé '+w+'. Cách này đi đúng nhịp đó.';
+  if(f===1) return 'Theo phần 1, bé '+w+'. Cách này dùng được. Hợp hơn là '+best+'.';
+  return 'Theo phần 1, bé '+w+', nên cách này dễ làm con thêm khó. Hợp hơn là '+best+'.';
+}
+const DIM_TIP = {
+  E:['Với bé khởi động chậm, cho con thời gian quan sát và đi cùng con vào chỗ mới thường nhẹ nhàng hơn là đẩy con ra ngay.',
+     'Bé khá cân bằng. Ba mẹ nhìn con hôm đó: con đang muốn nhập cuộc hay muốn đứng xem.',
+     'Với bé hăng hái, cho con chỗ xả sức trước khi ngồi yên, và giao những việc cần vận động.'],
+  N:['Với bé cảm xúc nhẹ, một lời công nhận ngắn rồi quay lại việc thường là đủ.',
+     'Gọi tên cảm xúc rồi cùng tìm cách là hợp với bé ở mức giữa.',
+     'Với bé cảm xúc mạnh, ở bên bình tĩnh và chờ con dịu rồi mới nói thường hiệu quả hơn nói ngay.'],
+  C:['Với bé cần hỗ trợ để giữ nhịp, chia việc thành bước nhỏ, giờ giấc rõ và có ba mẹ ở gần giúp con bắt đầu.',
+     'Nhắc nhẹ, hẹn giờ rồi lùi dần là hợp với bé ở mức giữa.',
+     'Với bé tự giữ nhịp tốt, cho con tự đặt kế hoạch và tự canh giờ, ba mẹ xem lại cuối buổi.']
+};
+function endTip(g,levels){
+  const low=['E','N','C'].slice().sort((a,b)=>g.byDim[a]-g.byDim[b])[0];
+  if(g.byDim[low]>=DIM_MAX*0.75) return {t:'Ba mẹ bắt nhịp khá khớp', b:'Cả ba nét đều khớp với cách ba mẹ đã mô tả bé. Ba mẹ giữ nhịp này và quan sát xem con có đổi theo tuổi không.'};
+  return {t:'Nhịp còn lệch: '+DIMS[low].name, b:DIM_TIP[low][levels[low]]+' Nếu chơi lại, ba mẹ thử đổi cách ở các tình huống thuộc nét này.'};
+}
 
 function newSid(){ return Math.random().toString(36).slice(2,10); }
 /* Độ nặng là ước lượng tương đối từ cách chia hạt, không phải số giờ thật của con. */
@@ -904,7 +1081,7 @@ function buildRow(st,P,form,meta){
   const al=st.alloc, lab=(i)=>famVal(st,i).t;
   const hab=QUESTIONS.filter(q=>q.habit);
   const fx=(st.factors||[]).map(id=>FACTOR_MAP[id]).filter(Boolean);
-  const role={me:'Mẹ',ba:'Ba',khac:'Người thân khác'}[form.role]||form.role;
+  const role={me:'Mẹ',ba:'Ba',khac:'Người thân khác'}[form.role]||form.role, gm=meta.game||null;
   return {
     thoi_diem: meta.ts, phien_ban: CONFIG.RULES_VERSION, nguon: meta.src||'',
     nguoi_choi: role, ten: form.name.trim(), zalo: normPhone(form.zalo), con_biet_danh: form.nick.trim(), con_tuoi: Number(form.age), nhom_tuoi: st.age,
@@ -920,7 +1097,9 @@ function buildRow(st,P,form,meta){
     ket_noi: st.links.map(id=>LINKS.find(l=>l.id===id).t).join('; '),
     toi_ngoi_cung: lab(0), ngoai_ngu_cua_con: lab(1), ba_me_ngoai_ngu: lab(2), so_con: lab(3), mong_sau_1_nam: lab(4), vai_tro_muon: lab(5), ngan_sach: lab(6),
     luot: meta.luot||1, ma_phien: meta.sid||'', dieu_kien_du: ev.met+'/'+ev.total, do_nang: LOAD_NAME[ev.load.lvl],
-    su_kien: meta.event||'luot', ma_tai_khoan: meta.acc||'', yeu_to_them: fx.map(f=>f.t).join('; '), yeu_to_ces: fx.filter(f=>f.g!=='free').map(f=>f.t).join('; ')
+    su_kien: meta.event||'luot', ma_tai_khoan: meta.acc||'', yeu_to_them: fx.map(f=>f.t).join('; '), yeu_to_ces: fx.filter(f=>f.g!=='free').map(f=>f.t).join('; '),
+    game_diem: gm?gm.score:'', game_hop_E: gm?gm.byDim.E:'', game_hop_N: gm?gm.byDim.N:'', game_hop_C: gm?gm.byDim.C:'',
+    game_lech: gm?['E','N','C'].filter(k=>gm.byDim[k]<=DIM_MAX/2).map(k=>DIMS[k].name).join('; '):''
   };
 }
 function rowToText(r){ return Object.keys(r).map(k=>k+': '+r[k]).join('\n'); }
@@ -940,7 +1119,8 @@ if(typeof document==='undefined'){
   globalThis.__engine={CONFIG,DIMS,ALLOC,LINKS,QUESTIONS,FAMILY,LEVELS,COMBOS,CARD_ADVICE,CARD_NAME,SALE_GROUPS,RES,STEPS,
     levelOf,shuffle,computeProfile,segments,advice,openerFor,normPhone,validateForm,buildRow,rowToText,famVal,sumObj,
     GOALS,CND,PACE,LOAD_NAME,loadOf,evalGoal,runDiff,linkText,
-    FACTORS,FACTOR_GROUPS,FACTOR_MAP,CND_SHORT,fixesFor,ageGroup,buildContactRow,buildDeleteRow,newSid,SLOTS,FACTOR_COST,slotsUsed,ZONES,condOk,zonesOf,stageAt};
+    FACTORS,FACTOR_GROUPS,FACTOR_MAP,CND_SHORT,fixesFor,ageGroup,buildContactRow,buildDeleteRow,newSid,SLOTS,FACTOR_COST,slotsUsed,ZONES,condOk,zonesOf,stageAt,
+    SITS,SIT_N,GAME_MAX,DIM_MAX,FIT_NAME,weekOf,monthOf,fitOf,scoreGame,gameStage,reactText,levelWord,lcFirst,DIM_TIP,endTip};
 }
 
 /* ======================= Giao diện ======================= */
@@ -995,9 +1175,10 @@ function mount(){
 
   const S={pos:0, age:'', nick:'', alloc:blankAlloc(), links:[], factors:[], ans:Array(QUESTIONS.length).fill(null), fam:Array(FAMILY.length).fill(null),
            order:[], locked:false, showRes:false, form:blankForm(), errs:{}, sent:'idle', row:null,
-           acct:null, runs:[], extra:0, reqSent:false, pv:null, view:'main', hatOpen:false, showLogin:false, loginZalo:'', confirmDel:false, sid:newSid(), closing:false, scratched:false, flash:false, g:{stage:'market',stop:0,scratched:false,baseRun:null,done:false},
+           acct:null, runs:[], extra:0, reqSent:false, pv:null, view:'main', hatOpen:false, showLogin:false, loginZalo:'', confirmDel:false, sid:newSid(), closing:false, scratched:false, flash:false, g:null,
            get unlocked(){ return !!this.acct; }};
-  const newG=()=>({stage:'market',stop:0,scratched:false,baseRun:null,done:false});
+  const newG=()=>({stage:'market',i:0,phase:'choose',picks:SITS.map(()=>null),order:[],scratched:false});
+  S.g=newG();
   const step=()=>STEPS[S.pos];
   const meta=()=>{ let src=''; try{ src=new URLSearchParams(location.search).get('utm_source')||''; }catch(_){} return {ts:new Date().toISOString(), src:src, viewedRes:S.showRes, sid:S.sid, luot:S.runs.length||1, acc:S.acct?S.acct.id:''}; };
   const devView = ()=>{ try{ return location.hash==='#xem-sale'; }catch(_){ return false; } };
@@ -1101,10 +1282,10 @@ function mount(){
       '<h1 id="t" class="hero-title" tabindex="-1" data-focus>Tiệm hạt giống của con</h1>'+
       '<p class="lead">Trò chơi có hai phần.</p>'+
       '<ol class="parts"><li class="s-m"><b>Phần 1 · Quizz</b><span>Một ngày mở tiệm từ 8 giờ đến 18 giờ: nhập hạt ở chợ sỉ, đón các vị khách ở quầy (mỗi vị là một khoảnh khắc quen của con ở nhà), cân nhịp nhà ở quầy cân, rồi xem sổ cuối ngày và cào thẻ thưởng. Ba mẹ nhận ra khí chất và thói quen học của con. Mỗi khách phục vụ xong, ba mẹ nhận 1 hạt thưởng.</span></li>'+
-      '<li class="s-c"><b>Phần 2 · Game</b><span>Ba mẹ thử đổi môi trường và thói quen đồng hành của nhà mình trong số ô giờ có hạn, rồi tua nhanh 6 tháng để xem hai chậu cây, một chậu giữ nguyên và một chậu sau khi đổi, lớn khác nhau thế nào.</span></li></ol>'+
-      '<p style="margin-top:10px">Không có điểm số, không có cách chia đúng hay sai, và không dành cho bé chơi. Kết quả và chậu cây chỉ là gợi ý để ba mẹ quan sát thêm, không phải kết luận về con, và không dự đoán nghề nghiệp hay năng khiếu. Trò chơi do '+org+' soạn, chưa qua kiểm định chuyên môn.</p>'+
+      '<li class="s-c"><b>Phần 2 · Game</b><span>Trong 6 tháng có 12 lần một việc của bé ghé “phố nhà”: bé không muốn đọc sách, bé thua một ván chơi, bé bị bạn trêu... Ba mẹ chọn một trong ba cách đồng hành, khách đi vào phố, cây của bé phản ứng ngay rồi thời gian trôi sang tuần mới. Cuối mùa, ba mẹ xem sổ và so với mùa trước.</span></li></ol>'+
+      '<p style="margin-top:10px">Phần 1 không có điểm số và không có cách chia đúng hay sai. Phần 2 có “hạt hợp nhịp”, chỉ cho biết cách ba mẹ chọn gần với nhịp ba mẹ đã mô tả ở phần 1 tới đâu, không chấm ba mẹ hay con. Cả hai phần không dành cho bé chơi. Kết quả và chậu cây chỉ là gợi ý để ba mẹ quan sát thêm, không phải kết luận về con, và không dự đoán nghề nghiệp hay năng khiếu. Trò chơi do '+org+' soạn, chưa qua kiểm định chuyên môn.</p>'+
       '<h2 class="sec-title" style="margin-top:20px;font-size:20px">Tạo nhân vật và mở tiệm</h2>'+
-      '<div style="margin-top:8px">'+who('<p class="fine" style="margin:0">Phần 1 chơi trọn vẹn miễn phí. Ở phần 2, ba mẹ có '+CONFIG.FREE_RUNS+' lần tua nhanh miễn phí. Khi tạo tài khoản, thông tin liên hệ của ba mẹ được lưu về '+org+' ngay, để cô tư vấn chuẩn bị. Với bé, chỉ cần tên hoặc biệt danh và tuổi.</p>')+'</div>'+
+      '<div style="margin-top:8px">'+who('<p class="fine" style="margin:0">Phần 1 chơi trọn vẹn miễn phí. Ở phần 2, ba mẹ có '+CONFIG.FREE_RUNS+' mùa 6 tháng miễn phí. Khi tạo tài khoản, thông tin liên hệ của ba mẹ được lưu về '+org+' ngay, để cô tư vấn chuẩn bị. Với bé, chỉ cần tên hoặc biệt danh và tuổi.</p>')+'</div>'+
       '<div class="fgrid">'+
         '<div class="fld"><label for="f-name">Tên của ba mẹ</label><input id="f-name" type="text" maxlength="40" autocomplete="given-name" data-f="name" value="'+esc(f.name)+'">'+fe('name')+'</div>'+
         '<div class="fld"><label for="f-role">Ba mẹ là</label><select id="f-role" data-f="role"><option value="">Chọn</option>'+
@@ -1280,15 +1461,17 @@ function mount(){
   }
 
   function runsCard(){
-    const R=S.runs; if(R.length<2) return '';
-    const rows=R.map(r=>'<tr><td>'+r.n+'</td><td>'+esc(r.goalLabel)+'</td><td>'+r.ev.met+'/'+r.ev.total+'</td><td>'+esc(LOAD_NAME[r.load.lvl])+'</td></tr>').join('');
-    const a=R[R.length-2], b=R[R.length-1], d=runDiff(a,b), same=a.goalKey===b.goalKey;
-    const diff='<div class="diff"><h4>Lượt '+b.n+' so với lượt '+a.n+'</h4>'+
-      (d.changes.length?'<p class="fine">Đã đổi</p><ul>'+d.changes.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'<p class="fine">Không đổi gì.</p>')+
-      (d.effects.length?'<p class="fine" style="margin-top:8px">Điều kiện thay đổi theo</p><ul>'+d.effects.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>'
-        :'<p class="fine" style="margin-top:8px">'+(same?'Các mốc và độ nặng của lịch giữ nguyên.':'Hai điều mong thấy khác nhau nên các mốc không so sánh trực tiếp được.')+'</p>')+'</div>';
-    return '<section class="card" id="runs" tabindex="-1" aria-labelledby="rn"><h3 id="rn">So sánh các lượt đã chơi</h3>'+
-      '<div class="tbl"><table aria-label="So sánh các lượt"><thead><tr><th scope="col">Lượt</th><th scope="col">Điều mong thấy</th><th scope="col">Điều kiện đủ</th><th scope="col">Lịch</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+diff+'</section>';
+    const G=S.runs.filter(r=>r.game); if(!G.length) return '';
+    const rows=G.map((r,k)=>'<tr><td>'+(k+1)+'</td><td>'+r.game.score+'/'+GAME_MAX+'</td><td>'+esc(STAGE_NAME[gameStage(r.game.score)])+'</td><td>'+['E','N','C'].map(d=>r.game.byDim[d]).join(' · ')+'</td></tr>').join('');
+    let diff='';
+    if(G.length>=2){
+      const a=G[G.length-2].game, b=G[G.length-1].game;
+      const ch=['E','N','C'].filter(d=>a.byDim[d]!==b.byDim[d]).map(d=>DIMS[d].name+': '+a.byDim[d]+'/'+DIM_MAX+' → '+b.byDim[d]+'/'+DIM_MAX);
+      diff='<div class="diff"><h4>Mùa '+G.length+' so với mùa '+(G.length-1)+'</h4>'+(ch.length?'<ul>'+ch.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'<p class="fine">Hạt ở ba nét không đổi.</p>')+'</div>';
+    }
+    return '<section class="card" id="runs" tabindex="-1" aria-labelledby="rn"><h3 id="rn">Các mùa đã chơi ở phần 2</h3>'+
+      '<div class="tbl"><table aria-label="Các mùa đã chơi"><thead><tr><th scope="col">Mùa</th><th scope="col">Hạt hợp nhịp</th><th scope="col">Cây</th><th scope="col">Ba nét</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+      '<p class="fine" style="margin-top:8px">Ba nét theo thứ tự: nhịp năng lượng, độ nhạy cảm xúc, tự điều khiển, mỗi nét tối đa '+DIM_MAX+' hạt.</p>'+diff+'</section>';
   }
 
   function acctCard(){
@@ -1306,19 +1489,19 @@ function mount(){
     const stamps=TRAIL.map(t=>'<span class="dot s-'+t.cls+'" aria-hidden="true">'+ICON[t.ic]+'</span>').join('');
     const prominent=(A.needsSupport||seg.role==='delegate'||seg.role==='seek')&&!S.showRes;
     const gtxt = n<=1
-      ? 'Phần 1 xong rồi. Thầy gợi ý vài điều để ý ở con, không phải lời đoán về tương lai. Sẵn sàng thì sang phần 2: thử đổi cách đồng hành, xem hướng đi đổi thế nào.'
+      ? 'Phần 1 xong rồi. Thầy gợi ý vài điều để ý ở con, không phải lời đoán về tương lai. Sẵn sàng thì sang phần 2: ba mẹ chọn cách đồng hành trong 12 tình huống, xem cây của bé phản ứng thế nào.'
       : 'Đây là lượt '+n+'. Thầy so với lượt trước ở phần so sánh bên dưới. Đây vẫn là gợi ý để quan sát, không phải lời đoán về con.';
-    const replay='<article class="card s-c" aria-labelledby="tr0">'+who('<h3 id="tr0" style="margin:0">Phần 2 · Game: thử đổi, xem hướng đi</h3>')+
-      '<p class="fine" style="margin-top:4px">Ba mẹ chọn thêm thói quen và cách đồng hành trong '+SLOTS+' ô giờ, rồi thầy tua nhanh 6 tháng để ba mẹ so hai chậu cây: một chậu giữ nguyên, một chậu sau khi đổi. Ba mẹ có '+CONFIG.FREE_RUNS+' lần tua nhanh miễn phí'+(S.extra?' và '+S.extra+' lần được mở thêm':'')+', đã dùng '+Math.max(0,n-1)+'.</p>'+
+    const replay='<article class="card s-c" aria-labelledby="tr0">'+who('<h3 id="tr0" style="margin:0">Phần 2 · Game: phố nhà bé, 6 tháng</h3>')+
+      '<p class="fine" style="margin-top:4px">Trong 6 tháng có 12 lần một việc của bé ghé phố nhà. Ba mẹ chọn cách đồng hành, cây của bé phản ứng ngay và lớn dần. Ba mẹ có '+CONFIG.FREE_RUNS+' mùa miễn phí'+(S.extra?' và '+S.extra+' mùa được mở thêm':'')+', đã dùng '+Math.max(0,n-1)+'.</p>'+
       (left>0
-        ? '<div class="actions"><button class="btn" data-act="try">Vào game: nhập thói quen ở chợ sỉ</button><span class="fine">Còn '+left+' lần miễn phí</span></div>'
-        : '<p style="margin-top:10px">Ba mẹ đã dùng hết các lần tua nhanh miễn phí.</p><div class="actions"><button class="btn" data-act="more">Xin thêm lượt</button></div>')+'</article>';
+        ? '<div class="actions"><button class="btn" data-act="try">Vào game: mở mùa 6 tháng</button><span class="fine">Còn '+left+' mùa miễn phí</span></div>'
+        : '<p style="margin-top:10px">Ba mẹ đã dùng hết các mùa miễn phí.</p><div class="actions"><button class="btn" data-act="more">Xin thêm lượt</button></div>')+'</article>';
     return '<section class="card s-c" aria-labelledby="r">'+
         '<p class="kicker"><span class="chip">Lượt '+n+'</span><span>Phần 1 hoàn thành</span></p>'+
         guide2('book',gtxt)+
         '<h2 id="r" class="hero-title" tabindex="-1" data-focus>Khu vườn của '+(nick||'con')+'</h2>'+
         '<p class="lead">Đây là bức tranh ở thời điểm này, dựa trên những gì ba mẹ quan sát. Con vẫn đang lớn và thay đổi, nên đây không phải nhãn cố định.</p>'+
-        '<div class="stamps">'+stamps+'</div>'+(left>0?'<div class="actions"><button class="btn" data-act="try">Vào phần 2: game thử đổi</button><span class="fine">Còn '+left+' lần tua nhanh miễn phí</span></div>':'')+'</section>'+
+        '<div class="stamps">'+stamps+'</div>'+(left>0?'<div class="actions"><button class="btn" data-act="try">Vào phần 2: game phố nhà bé</button><span class="fine">Còn '+left+' mùa miễn phí</span></div>':'')+'</section>'+
       notebook(P)+
       '<h2 class="sec-title">Ba nét khí chất</h2>'+
       ['E','N','C'].map(k=>dimCard(k,P,true)).join('')+
@@ -1338,17 +1521,19 @@ function mount(){
       '<section class="card about"><h3>Về trò chơi này</h3>'+
         '<p>Nghiên cứu cho thấy trẻ phản ứng khác nhau với cùng một cách nuôi dạy tuỳ khí chất, và các chương trình giúp cha mẹ hiểu khí chất của con cho kết quả đáng khích lệ, dù số thử nghiệm còn ít. Tính khí ở tuổi nhỏ còn thay đổi nhiều, và những tài liệu chúng tôi tra được chưa cho thấy bài trắc nghiệm nào dự đoán chắc chắn nghề nghiệp hay năng khiếu của một đứa trẻ. Vì vậy trò chơi này chỉ gợi ý cách đồng hành, không đoán tương lai.</p>'+
         '<p>Ba nét khí chất (nhịp năng lượng, độ nhạy cảm xúc, tự điều khiển) lấy cảm hứng từ ba nhóm khí chất lớn trong thang CBQ của Rothbart cho trẻ 3 đến 7 tuổi. Ý nuôi dạy dựa trên khái niệm “goodness of fit”: trẻ thường phát triển thuận lợi hơn khi cách nuôi dạy khớp với khí chất của con.</p>'+
-        '<p>Câu hỏi, cách chia nhóm, hình mẫu, các mốc 1, 3, 6 tháng, danh sách thói quen ở phần 2, số ô giờ của từng thói quen, hình chậu cây và mọi gợi ý do người soạn tự viết. Mốc, điều kiện, việc thói quen nào giúp đủ điều kiện nào và việc chậu cây lớn tới đâu chỉ là ví dụ minh hoạ, chưa được chuẩn hóa hay kiểm định cho trẻ Việt Nam, và không thay thế đánh giá của chuyên gia. Nếu ba mẹ lo về sự phát triển, sự tập trung hoặc cảm xúc của con, hãy gặp bác sĩ nhi khoa hoặc chuyên gia tâm lý trẻ em.</p>'+
+        '<p>Câu hỏi, cách chia nhóm, hình mẫu, các mốc 1, 3, 6 tháng, 12 tình huống và ba cách đồng hành ở phần 2, cách chấm “hợp nhịp”, hình chậu cây và mọi gợi ý do người soạn tự viết. Việc cách đồng hành nào hợp với mức khí chất nào và việc chậu cây lớn tới đâu chỉ là ví dụ minh hoạ, chưa được chuẩn hóa hay kiểm định cho trẻ Việt Nam, và không thay thế đánh giá của chuyên gia. Nếu ba mẹ lo về sự phát triển, sự tập trung hoặc cảm xúc của con, hãy gặp bác sĩ nhi khoa hoặc chuyên gia tâm lý trẻ em.</p>'+
         '<p>Trò chơi do '+esc(CONFIG.ORG)+' soạn và có thể dùng kết quả để gợi ý chương trình của '+esc(CONFIG.ORG)+'. Đó chỉ là một lựa chọn trong nhiều lựa chọn, không cam kết kết quả học tập của con, và mức phí chỉ là dự kiến. Việc tự làm ở nhà cũng đưa con đến điều mong thấy. Xin đừng dùng kết quả để xếp lớp hay loại trừ trẻ.</p>'+
         '<details><summary>Nguồn nghiên cứu</summary><p>Roberts &amp; DelVecchio, 2000, Psychological Bulletin (tính ổn định của nét tính cách từ nhỏ đến già).<br>Robson và cộng sự, 2020, Psychological Bulletin (tự điều chỉnh ở tuổi nhỏ và kết quả sau này).<br>Slagt và cộng sự, 2016, Psychological Bulletin (trẻ nhạy cảm khác nhau với cách nuôi dạy tuỳ khí chất).<br>Iverson và cộng sự, 2017, Early Education and Development (các chương trình cho người chăm sóc dựa trên khí chất).<br>Barth và cộng sự, 2023, Sports Medicine (thành tích lúc nhỏ và lúc trưởng thành trong thể thao).<br>Hattie và cộng sự, 2025, Educational Psychology Review (dạy theo “phong cách học”).<br>Rothbart và cộng sự, 2001, thang CBQ cho trẻ 3 đến 7 tuổi.</p></details></section>';
   }
 
   /* ======= Xem trước: mọi màn hình bằng dữ liệu mẫu, không đăng nhập, không lưu, không gửi ======= */
-  const PV_PLAN=['read10','talkbed','dinner5','restday'];
-  const PV_TOUR=(()=>{ const t=['intro','login','alloc_money','alloc_time','links']; QUESTIONS.forEach((q,i)=>t.push('q'+i)); FAMILY.forEach((f,i)=>t.push('f'+i)); return t.concat(['close','result','market','season','ledger','more']); })();
+  const PV_NOW=(s_,i,l)=>i%4===3?(l===2?0:2):l;
+  const PV_PREV=(s_,i,l)=>i%3===0?l:(l===0?2:0);
+  function pvRun(f){ const lv=computeProfile(S).levels, picks=SITS.map((q,i)=>f(q,i,lv[q.dim])), r=scoreGame(picks,lv), run=snap(); run.game={score:r.total,byDim:r.byDim,fits:r.fits,picks:picks}; return run; }
+  const PV_TOUR=(()=>{ const t=['intro','login','alloc_money','alloc_time','links']; QUESTIONS.forEach((q,i)=>t.push('q'+i)); FAMILY.forEach((f,i)=>t.push('f'+i)); return t.concat(['close','result','market','season','season_react','ledger','more']); })();
   const pvHash=()=>{ try{ return location.hash==='#xem-truoc'; }catch(_){ return false; } };
   function pvKey(){
-    if(S.view==='game') return S.g.stage==='season'?'season':S.g.stage==='ledger'?'ledger':'market';
+    if(S.view==='game') return S.g.stage==='season'?(S.g.phase==='react'?'season_react':'season'):S.g.stage==='ledger'?'ledger':'market';
     if(S.view==='more') return 'more';
     const st=step();
     if(st.v==='intro') return S.showLogin?'login':'intro';
@@ -1358,7 +1543,7 @@ function mount(){
     if(st.v==='f') return 'f'+st.i;
     return S.closing?'close':'result';
   }
-  const PV_LAB={intro:'Mở đầu và đăng ký',login:'Đăng nhập',alloc_money:'Chợ sỉ · chia tiền',alloc_time:'Chợ sỉ · chia giờ',links:'Chợ sỉ · kết nối quanh con',close:'Sổ cuối ngày',result:'Kết quả phần 1 · khu vườn của con',market:'Phần 2 · chợ sỉ chọn thói quen',season:'Phần 2 · tua nhanh 6 tháng',ledger:'Phần 2 · sổ cuối mùa',more:'Hết lượt, xin thêm'};
+  const PV_LAB={intro:'Mở đầu và đăng ký',login:'Đăng nhập',alloc_money:'Chợ sỉ · chia tiền',alloc_time:'Chợ sỉ · chia giờ',links:'Chợ sỉ · kết nối quanh con',close:'Sổ cuối ngày',result:'Kết quả phần 1 · khu vườn của con',market:'Phần 2 · mở mùa',season:'Phần 2 · một tình huống',season_react:'Phần 2 · cây phản ứng',ledger:'Phần 2 · sổ cuối mùa',more:'Hết lượt, xin thêm'};
   function pvLabel(k){
     if(PV_LAB[k]) return PV_LAB[k];
     const n=+k.slice(1)+1;
@@ -1386,7 +1571,7 @@ function mount(){
     if(!S.pv) return;
     S.pv.hub=false;
     const base=S.runs[0]; S.runs=[base]; applyRun(base);
-    S.showLogin=false; S.closing=false; S.view='main'; S.errs={}; S.scratched=false; S.confirmDel=false; S.hatOpen=false; S.reqSent=false; S.showRes=false; S.g=newG();
+    S.showLogin=false; S.closing=false; S.view='main'; S.errs={}; S.scratched=false; S.confirmDel=false; S.hatOpen=false; S.reqSent=false; S.showRes=false; S.extra=0; S.g=newG();
     const last=STEPS.length-1; let m;
     if(k==='intro') S.pos=0;
     else if(k==='login'){ S.pos=0; S.showLogin=true; }
@@ -1400,10 +1585,12 @@ function mount(){
       if(k==='close') S.closing=true;
       else if(k==='result_res') S.showRes=true;
       else if(k==='market') S.view='game';
-      else if(k==='season'||k==='ledger'){
-        S.view='game'; S.factors=PV_PLAN.slice(); S.g.baseRun=base; S.runs.push(snap()); S.g.stage=k;
-        if(k==='ledger'){ S.g.stop=3; S.g.done=true; }
+      else if(k==='season'||k==='season_react'){
+        const lv=computeProfile(S).levels, at=3, react=k==='season_react';
+        S.view='game';
+        S.g={stage:'season',i:at,phase:react?'react':'choose',picks:SITS.map((q,i)=>i<at||(react&&i===at)?PV_NOW(q,i,lv[q.dim]):null),order:SITS.map(()=>[0,1,2]),scratched:false};
       }
+      else if(k==='ledger'){ S.view='game'; S.runs.push(pvRun(PV_PREV)); S.runs.push(pvRun(PV_NOW)); S.extra=1; S.g.stage='ledger'; }
       else if(k==='more'){ S.view='more'; S.runs=[base,base,base]; }
     }
     render(true);
@@ -1423,9 +1610,9 @@ function mount(){
         '<div class="hubgrp"><h4>Quầy thu ngân: '+QUESTIONS.length+' khách</h4><div class="pills">'+nums('q',QUESTIONS.length)+'</div></div>'+
         '<div class="hubgrp"><h4>Quầy cân: '+FAMILY.length+' câu về nhà mình</h4><div class="pills">'+nums('f',FAMILY.length)+'</div></div>'+
         '<div class="hubgrp"><h4>Kết quả</h4><div class="pills">'+go('close','Sổ cuối ngày và thẻ thưởng')+go('result','Khu vườn của con')+go('result_res','Kèm tài nguyên của '+esc(CONFIG.ORG))+'</div></div></section>'+
-      '<section class="card s-c" aria-labelledby="hp2"><h2 id="hp2" class="sec-title" style="margin:0;font-size:22px">Phần 2 · Game thử đổi</h2>'+
-        '<div class="hubgrp"><div class="pills">'+go('market','Chợ sỉ: chọn thói quen')+go('season','Tua nhanh 6 tháng')+go('ledger','Sổ cuối mùa')+go('more','Hết lượt, xin thêm')+'</div></div>'+
-        '<p class="fine" style="margin-top:12px">Màn tua nhanh và sổ cuối mùa dùng một kế hoạch mẫu: đọc sách 10 phút, nghe con kể trước khi ngủ, ăn tối cùng nhau, một ngày nghỉ hẳn. Ba mẹ vào chợ sỉ để tự đổi.</p></section>';
+      '<section class="card s-c" aria-labelledby="hp2"><h2 id="hp2" class="sec-title" style="margin:0;font-size:22px">Phần 2 · Game phố nhà bé</h2>'+
+        '<div class="hubgrp"><div class="pills">'+go('market','Mở mùa: nhịp của bé')+go('season','Một tình huống')+go('season_react','Cây phản ứng')+go('ledger','Sổ cuối mùa')+go('more','Hết lượt, xin thêm')+'</div></div>'+
+        '<p class="fine" style="margin-top:12px">Màn tình huống và sổ cuối mùa dùng các lựa chọn mẫu cho bé Nấm (hăng hái, cảm xúc ở mức giữa, cần hỗ trợ để giữ nhịp). Ba mẹ vào “Mở mùa” rồi bấm bắt đầu để tự chơi cả 12 tình huống.</p></section>';
   }
   function pvBar(){
     const k=S.pv.hub?'hub':pvKey(), i=PV_TOUR.indexOf(k), hub=S.pv.hub;
@@ -1434,16 +1621,14 @@ function mount(){
   }
 
 const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide g2"');
-  /* ======= Phần 2 · Game: thử đổi, tua nhanh 6 tháng ======= */
+  /* ======= Phần 2 · Game: phố nhà bé, 6 tháng, 12 tình huống ======= */
   const STAGE_NAME=['Mầm mới nhú','Cây non','Cây có nụ','Cây nở hoa'];
-  const STOPS=['Tuần 1','1 tháng','3 tháng','6 tháng'];
-  const lastRun=()=>S.runs[S.runs.length-1]||null;
-  function baseSt(){
-    const r=(S.g.stage==='market'?lastRun():S.g.baseRun)||lastRun();
-    return r?Object.assign({},S,{alloc:r.alloc, links:r.links, factors:r.factors||[]}):S;
-  }
-  function trend(st){ const P=computeProfile(st), ev=evalGoal(st,P); return {P:P, ev:ev, zones:zonesOf(st,P)}; }
-
+  const gameRuns=()=>S.runs.filter(r=>r.game);
+  const $id=id=>document.getElementById(id);
+  const zoneIdx=id=>ZONES.findIndex(z=>z.id===id);
+  const zx=i=>i*20+10;
+  const prog=w=>Math.max(0,Math.min(1,(w-1)/23));
+  const N_COL={E:'e',N:'n',C:'c'};
   const CLOUD='<path d="M9 21h14a4.5 4.5 0 0 0 .4-9A7 7 0 0 0 10 10.8 5.1 5.1 0 0 0 9 21z" fill="var(--card)" stroke="var(--line)" stroke-width="2.3" stroke-linejoin="round"/>';
   const WXA='viewBox="0 0 32 32" class="wx" role="img"';
   const WX={
@@ -1468,172 +1653,215 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
       '<g class="L3"><g fill="var(--e)" '+PL+'><circle cx="50" cy="26" r="7"/><circle cx="59" cy="33" r="7"/><circle cx="55.5" cy="44" r="7"/><circle cx="44.5" cy="44" r="7"/><circle cx="41" cy="33" r="7"/></g><circle cx="50" cy="36" r="5.5" fill="var(--n)" '+PL+'/></g>'+
       '</svg>';
   }
-  function stalls(nz,oz,lit){
-    return '<ul class="street" aria-label="Năm góc trong nhà">'+ZONES.map((z,i)=>{
-      const on=nz[i], isLit=lit?lit[i]:on;
-      return '<li class="stall'+(on?' want':'')+(isLit?' lit':'')+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+ZI[z.id]+'</svg><span>'+z.t+'</span>'+(on&&!oz[i]?'<em class="new">mới</em>':'')+'<span class="sr">'+(on?': có người đồng hành':': chưa có')+'</span></li>';
-    }).join('')+'</ul>';
-  }
-  const tl=k=>'<ol class="tl" aria-label="Tua nhanh 6 tháng">'+STOPS.map((t,i)=>'<li class="'+(i<k?'done':i===k?'now':'')+'"'+(i===k?' aria-current="step"':'')+'><i></i><span>'+t+'</span></li>').join('')+'</ol>';
-  function pots(a,b,k){
-    const fig=(cap,t,cls)=>{ const s=stageAt(t.ev,k); return '<figure class="potcol '+cls+'"><figcaption>'+cap+'</figcaption>'+WX[t.ev.load.lvl]+plantSvg(s,t.ev.load.lvl)+'<span class="potnote">'+STAGE_NAME[s]+'</span></figure>'; };
-    return '<div class="pots">'+fig('Giữ nguyên',a,'old')+fig('Sau khi đổi',b,'new')+'</div>';
-  }
-  function saysHtml(k,tr){
-    if(k===0) return '<p class="at">Tuần 1</p><p>Ba mẹ bắt đầu nếp mới. Góc nào trong nhà có người đồng hành thì sáng lên.</p>';
-    const row=(cap,m)=>'<p><b>'+cap+'</b> '+stChip(m.ok)+' '+esc(m.t)+(m.ok?'':' <span class="miss">Còn thiếu: '+m.miss.map(esc).join('; ')+'.</span>')+'</p>';
-    return '<p class="at">Sau '+esc(tr.a.ev.miles[k-1].at)+', có thể thấy</p>'+row('Giữ nguyên',tr.a.ev.miles[k-1])+row('Sau khi đổi',tr.b.ev.miles[k-1]);
-  }
-  function sceneCard(a,b,k,lit){
-    return tl(k)+stalls(b.zones,a.zones,lit)+pots(a,b,k)+'<div class="says" aria-live="polite">'+saysHtml(k,{a:a,b:b})+'</div>';
-  }
-  const GAME_NOTE='Chậu cây chỉ minh hoạ: cây lớn tới mốc nào nghĩa là mốc đó đủ điều kiện theo luật do '+esc(CONFIG.ORG)+' soạn, chưa kiểm định. Đây không phải dự đoán về con.';
+  const WXG={nhe:'Trời nắng',vua:'Trời có mây',nang:'Trời mưa'};
+  const wxIcon=k=>WX[k].replace(/aria-label="[^"]*"/,'aria-label="'+WXG[k]+'"');
+  const MOOD={
+    E:'<path d="M13 2 4 14h7l-1 8 9-12h-7z"/>',
+    N:'<path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/>',
+    C:'<circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3 2"/>'
+  };
+  const walkerSvg=dim=>'<svg viewBox="0 0 40 48" aria-hidden="true"><g class="lg lg1"><rect x="11" y="34" width="7" height="12" rx="3.5"/></g><g class="lg lg2"><rect x="22" y="34" width="7" height="12" rx="3.5"/></g><circle class="wb" cx="20" cy="18" r="16" style="fill:var(--'+N_COL[dim]+')"/><g class="wi" transform="translate(8 6)">'+MOOD[dim]+'</g></svg>';
 
-  function gameTop(){
-    if(S.g.stage!=='market') return '';
-    const a=trend(baseSt()), b=trend(S), used=slotsUsed(S.factors), sa=stageAt(a.ev,3), sb=stageAt(b.ev,3);
-    return '<div class="ghud" role="group" aria-label="Xem trước sau 6 tháng">'+
-      '<div class="gp"><span class="cap">Giữ nguyên</span>'+plantSvg(sa,a.ev.load.lvl)+'</div>'+
-      '<span class="arr" aria-hidden="true">→</span>'+
-      '<div class="gp'+(sb!==sa?' up':'')+'"><span class="cap">Sau khi đổi</span>'+plantSvg(sb,b.ev.load.lvl)+'</div>'+
-      '<div class="gtx"><b>'+sa+'/3 → '+sb+'/3 mốc</b><span>Lịch '+LOAD_NAME[a.ev.load.lvl]+' → '+LOAD_NAME[b.ev.load.lvl]+'</span></div>'+
-      '<div class="gb"><span>Ô giờ</span><b>'+used+'/'+SLOTS+'</b></div></div>';
+  const levelsNow=()=>computeProfile(S).levels;
+  const fitsSoFar=()=>{ const lv=levelsNow(); return S.g.picks.map((p,i)=>p==null?null:fitOf(p,lv[SITS[i].dim])); };
+  const curScore=()=>fitsSoFar().reduce((a,f)=>a+(f==null?0:f),0);
+  const wxNow=()=>{ const p=S.g.picks[S.g.i]; if(S.g.phase!=='react'||p==null) return 'nhe'; return ['nang','vua','nhe'][fitOf(p,levelsNow()[SITS[S.g.i].dim])]; };
+  const nickOf=()=>esc(S.acct?S.acct.nick:S.nick||'con');
+  const GAME_NOTE='Cây chỉ minh hoạ. Cây lớn tới đâu tuỳ cách ba mẹ chọn có gần với nhịp ba mẹ đã mô tả ở phần 1 hay không, theo luật do '+esc(CONFIG.ORG)+' tự soạn, chưa kiểm định. Đây không phải dự đoán về con.';
+
+  /* ----- thanh trạng thái dính phía trên: cây của bé, tuần, chấm 12 tình huống, hạt ----- */
+  function dotsHtml(){
+    const f=fitsSoFar();
+    return '<ol class="gdots" id="gdots" aria-label="12 tình huống">'+SITS.map((s,i)=>'<li class="'+(f[i]!=null?'f'+f[i]:i===S.g.i?'now':'')+'"'+(i===S.g.i?' aria-current="step"':'')+'><span class="sr">Tình huống '+(i+1)+(f[i]!=null?': '+FIT_NAME[f[i]]:'')+'</span></li>').join('')+'</ol>';
   }
-  function gamePanel(){
-    const left=SLOTS-slotsUsed(S.factors), was=(lastRun()||{}).factors||[];
-    return FACTOR_GROUPS.map(g=>{
-      const items=FACTORS.filter(f=>f.g===g.k).map(f=>{
-        const on=S.factors.indexOf(f.id)>=0, cost=FACTOR_COST[f.id], dis=!on && cost>left;
-        const helps=f.prov.map(id=>CND_SHORT[id]).join('; ');
-        return '<label class="chk fx'+(dis?' dis':'')+'" for="fx-'+f.id+'"><input id="fx-'+f.id+'" type="checkbox" data-f="fx" data-id="'+f.id+'"'+(on?' checked':'')+(dis?' disabled':'')+'><span><b>'+esc(f.t)+'</b>'+
-          '<em>'+cost+' ô giờ'+(f.cost?' · '+esc(f.cost):'')+(was.indexOf(f.id)>=0?' · đã chọn lần trước':'')+'</em>'+
-          '<small>Giúp đủ: '+esc(helps||'không có')+(f.load>0?'. Thêm việc vào lịch của bé.':f.load<0?'. Bớt việc trong lịch của bé.':'')+(dis?' Không đủ ô giờ.':'')+'</small></span></label>';
-      }).join('');
-      return '<fieldset class="fxset"><legend>'+esc(g.t)+'</legend>'+items+'</fieldset>';
+  const monthText=w=>'Tháng '+monthOf(w)+'/6 · '+(S.g.i+1)+'/'+SIT_N;
+  function seasonHud(){
+    const sc=curScore(), stg=gameStage(sc), w=weekOf(S.g.i), wx=wxNow();
+    return '<div class="gh2" id="gh2" role="group" aria-label="Tiến độ mùa 6 tháng">'+
+      '<div class="gp" id="gp">'+plantSvg(stg,wx)+'<span class="cap" id="gcap">'+STAGE_NAME[stg]+'</span><span class="drops" aria-hidden="true"><i></i><i></i><i></i></span></div>'+
+      '<div class="gt"><b id="gwk">Tuần '+w+'</b><span id="gmo">'+monthText(w)+'</span>'+dotsHtml()+'</div>'+
+      '<div class="gr"><span id="gwx">'+wxIcon(wx)+'</span><div class="gb"><b id="gsd">'+sc+'</b><span>hạt</span></div></div></div>';
+  }
+  const gameTop=()=>S.g.stage==='season'?seasonHud():'';
+
+  /* ----- phố: trời, năm góc nhà, đường có khách đi vào ----- */
+  function streetHtml(act){
+    return '<ul class="street" aria-label="Năm góc trong nhà">'+ZONES.map((z,i)=>'<li class="stall'+(i===act?' lit':'')+'"><svg viewBox="0 0 24 24" aria-hidden="true">'+ZI[z.id]+'</svg><span>'+z.t+'</span></li>').join('')+'</ul>';
+  }
+  function stageHtml(){
+    const s=SITS[S.g.i], z=zoneIdx(s.zone);
+    return '<div class="stage" id="stage" style="--p:'+prog(weekOf(S.g.i))+'" aria-hidden="true">'+
+      '<div class="sky"><i class="sun"></i><i class="cl c1"></i><i class="cl c2"></i></div>'+streetHtml(z)+
+      '<div class="road"><div class="walker" id="walker" style="left:'+zx(z)+'%">'+walkerSvg(s.dim)+'</div></div></div>';
+  }
+
+  /* ----- tình huống và phản ứng ----- */
+  function reactHtml(s,pick,lvl){
+    const f=fitOf(pick,lvl), last=S.g.i>=SIT_N-1;
+    return '<div class="react f'+f+'" id="react"><p><span class="st f'+f+'">'+FIT_NAME[f]+' · +'+f+' hạt</span> '+esc(reactText(s,pick,lvl))+'</p>'+
+      '<div class="actions"><button class="btn" id="gnext" data-act="gnext">'+(last?'Xem sổ cuối mùa':'Sang tuần '+weekOf(S.g.i+1)+' →')+'</button></div></div>';
+  }
+  function sitHtml(){
+    const g=S.g, s=SITS[g.i], lvl=levelsNow()[s.dim], pick=g.picks[g.i], answered=pick!=null;
+    const opts=(g.order[g.i]||[0,1,2]).map((orig,p)=>{
+      const o=s.o[orig], on=answered&&orig===pick;
+      return '<button class="opt'+(on?' sel':answered?' off':'')+'" data-act="gpick" data-p="'+p+'" data-o="'+orig+'" aria-pressed="'+on+'"'+(answered?' disabled':'')+'><span class="key" aria-hidden="true">'+'ABC'[p]+'</span><span><b>'+esc(o.t)+'</b><small>'+esc(o.d)+'</small></span></button>';
     }).join('');
+    return '<p class="kicker"><span class="chip s-'+N_COL[s.dim]+'">'+esc(DIMS[s.dim].name)+'</span><span>Tuần '+weekOf(g.i)+' · '+esc(ZONES[zoneIdx(s.zone)].t)+'</span></p>'+
+      '<h3 id="sith" class="sit-t" tabindex="-1" data-focus>'+esc(s.t)+'</h3><p class="sit-s">'+esc(s.s)+'</p>'+
+      '<div class="opts" role="group" aria-label="Ba cách đồng hành">'+opts+'</div>'+(answered?reactHtml(s,pick,lvl):'');
   }
-  const gameWhy=()=> sameAsLast() ? 'Ba mẹ chưa đổi gì so với lần trước. Chọn thêm hoặc bỏ bớt một thói quen, hoặc đổi điều mong thấy.' : '';
-
-  function viewMarket(){
-    const nick=esc(S.acct?S.acct.nick:S.nick||'con'), n=S.runs.length, left=leftRuns();
-    const goalIdx=k=>FAMILY[4].opts.findIndex(o=>o.v===k), cur=famVal(S,4).v;
-    const pills=Object.keys(GOALS).map(k=>'<button class="pill" data-act="goal" data-p="'+goalIdx(k)+'" aria-pressed="'+(cur===k)+'">'+esc(GOALS[k].name)+'</button>').join('');
-    const a=trend(baseSt()), b=trend(S), why=gameWhy();
-    return '<section class="card s-m" aria-labelledby="gm">'+
-        '<p class="kicker"><span class="chip">Phần 2 · Game</span><span>Lần tua nhanh '+n+' · còn '+left+' lần miễn phí</span></p>'+
-        guide2('point','Ba mẹ thử đổi cách đồng hành, thầy tua nhanh 6 tháng để so hai chậu cây: giữ nguyên và sau khi đổi. Mỗi ô giờ là nửa giờ thêm mỗi tuần, nên không chọn được hết.')+
-        '<h2 id="gm" class="prompt" tabindex="-1" data-focus>Chợ sỉ: nhập thói quen mới cho '+nick+'</h2>'+
-        '<p class="fine">Điều ba mẹ mong thấy sau 3 đến 12 tháng:</p>'+
-        '<div class="pills" style="margin-top:10px" role="group" aria-label="Điều mong thấy">'+pills+'</div></section>'+
-      '<section class="card s-e" aria-labelledby="nz"><h3 id="nz">Năm góc trong nhà</h3><p class="fine" style="margin:4px 0 12px">Góc nào có người đồng hành thì sáng lên. Chữ “mới” là góc sáng nhờ thói quen vừa chọn.</p>'+stalls(b.zones,a.zones)+'</section>'+
-      '<section class="card s-c" aria-labelledby="tf"><h3 id="tf">Chọn thói quen trong '+SLOTS+' ô giờ</h3>'+
-        '<p class="fine" style="margin-top:4px">Thói quen nào cũng tốn ô giờ và thêm việc vào lịch của bé, nên chọn nhiều không có nghĩa là tốt hơn. Việc tự làm ở nhà và tài nguyên của '+esc(CONFIG.ORG)+' được tính như nhau khi xem điều kiện.</p>'+gamePanel()+'</section>'+
-      '<section class="card s-m"><div class="actions" style="margin-top:0"><button id="commitbtn" class="btn" data-act="gocommit"'+(why?' disabled':'')+'>Tua nhanh 6 tháng</button><button class="btn ghost" data-act="tryback">Về kết quả quizz</button></div>'+
-        '<p id="commitwhy" class="fine" style="margin-top:8px">'+why+'</p><p class="fine" style="margin-top:8px">'+GAME_NOTE+'</p>'+sentNote()+'</section>';
-  }
-
   function viewSeason(){
-    const a=trend(baseSt()), b=trend(S), nick=esc(S.acct?S.acct.nick:S.nick||'con'), n=S.runs.length-1;
-    return '<section class="card s-c" id="season" data-stop="0" aria-labelledby="sn">'+
-      '<p class="kicker"><span class="chip">Phần 2 · Game</span><span>Lần tua nhanh '+n+'</span></p>'+
-      '<h2 id="sn" class="prompt" tabindex="-1" data-focus style="margin-bottom:14px">Tua nhanh 6 tháng cho '+nick+'</h2>'+
-      sceneCard(a,b,0,[false,false,false,false,false])+
-      '<p class="fine" style="margin-top:12px">'+GAME_NOTE+'</p>'+
-      '<div class="actions"><button id="skipbtn" class="btn ghost" data-act="ledger">Bỏ qua, xem sổ cuối mùa</button></div></section>';
+    return '<section class="card s-c" id="season" aria-labelledby="sn">'+
+      '<p class="kicker"><span class="chip">Phần 2 · Game</span><span>Mùa '+(gameRuns().length+1)+'</span></p>'+
+      '<h2 id="sn" class="prompt" style="margin:6px 0 12px">Phố nhà '+nickOf()+'</h2>'+
+      stageHtml()+'<div class="sitbox" id="sitbox">'+sitHtml()+'</div><p id="gsay" class="sr" role="status"></p>'+
+      '<p class="fine" style="margin-top:14px">'+GAME_NOTE+'</p>'+
+      '<div class="actions" style="margin-top:8px"><button class="link" data-act="tryback">Dừng và về kết quả quizz</button></div>'+
+      '<p class="fine">Dừng giữa chừng thì mùa này không được lưu và không bị tính là một lần chơi.</p></section>';
   }
 
+  /* ----- chạy trên DOM đang có, để các hiệu ứng (khách đi, cây phản ứng, trời đổi) không bị dựng lại ----- */
   let seasonTimers=[];
   function clearSeason(){ seasonTimers.forEach(clearTimeout); seasonTimers=[]; }
-  function setStop(k,tr){
-    const el=document.getElementById('season'); if(!el) return;
-    el.dataset.stop=k;
-    el.querySelectorAll('.tl li').forEach((li,i)=>{ li.className=i<k?'done':i===k?'now':''; if(i===k) li.setAttribute('aria-current','step'); else li.removeAttribute('aria-current'); });
-    [['old',tr.a],['new',tr.b]].forEach(p=>{
-      const col=el.querySelector('.potcol.'+p[0]); if(!col) return;
-      const s=stageAt(p[1].ev,k);
-      col.querySelector('.plant').setAttribute('class','plant s'+s+' w-'+p[1].ev.load.lvl);
-      col.querySelector('.potnote').textContent=STAGE_NAME[s];
-    });
-    el.querySelector('.says').innerHTML=saysHtml(k,tr);
+  function setWeek(w){
+    const a=$id('gwk'), b=$id('gmo'), st=$id('stage');
+    if(a){ a.textContent='Tuần '+w; if(!reduce){ a.classList.remove('tick'); void a.offsetWidth; a.classList.add('tick'); } }
+    if(b) b.textContent=monthText(w);
+    if(st) st.style.setProperty('--p',prog(w));
   }
-  function finishSeason(){
-    const b=document.getElementById('skipbtn'); if(b){ b.textContent='Xem sổ cuối mùa'; b.classList.remove('ghost'); }
-    S.g.done=true;
+  function paintHud(react){
+    const gp=$id('gp'); if(!gp) return;
+    const sc=curScore(), stg=gameStage(sc), wx=wxNow(), pl=gp.querySelector('.plant');
+    pl.setAttribute('class','plant s'+stg+' w-'+wx); pl.setAttribute('aria-label',STAGE_NAME[stg]);
+    $id('gcap').textContent=STAGE_NAME[stg]; $id('gsd').textContent=sc; $id('gwx').innerHTML=wxIcon(wx);
+    const d=$id('gdots'); if(d) d.outerHTML=dotsHtml();
+    gp.classList.remove('r0','r1','r2');
+    if(react!=null){ void gp.offsetWidth; gp.classList.add('r'+react); }
+  }
+  function scrollToStage(){
+    const st=$id('stage'), h=$id('gh2'); if(!st) return;
+    const y=st.getBoundingClientRect().top+window.scrollY-(h?h.offsetHeight:0)-16;
+    if(Math.abs(window.scrollY-y)>8) window.scrollTo({top:Math.max(0,y),behavior:reduce?'auto':'smooth'});
+  }
+  function arrive(){
+    const g=S.g, s=SITS[g.i], z=zoneIdx(s.zone), wk=$id('walker'), st=$id('stage'); if(!wk||!st) return;
+    setWeek(weekOf(g.i));
+    st.querySelectorAll('.stall').forEach((li,i)=>li.classList.toggle('lit',i===z));
+    const lit=st.querySelector('.stall.lit'); if(lit&&!reduce){ lit.classList.remove('now'); void lit.offsetWidth; lit.classList.add('now'); }
+    wk.innerHTML=walkerSvg(s.dim); wk.classList.remove('hop','sad','go');
+    if(!reduce){ wk.style.transition='none'; wk.style.left='-12%'; void wk.offsetWidth; wk.style.transition=''; wk.classList.add('go'); seasonTimers.push(setTimeout(()=>wk.classList.remove('go'),1150)); }
+    wk.style.left=zx(z)+'%';
+    $id('sitbox').innerHTML=sitHtml();
+    paintHud(null);
+    const say=$id('gsay'); if(say) say.textContent='';
+    scrollToStage();
+    const h=$id('sith'); if(h) h.focus({preventScroll:true});
   }
   function startSeason(){
     clearSeason();
-    const el=document.getElementById('season'); if(!el) return;
-    const tr={a:trend(baseSt()), b:trend(S)}, step_=2300;
-    setStop(0,tr);
-    el.querySelectorAll('.stall.want').forEach((li,i)=>{
-      seasonTimers.push(setTimeout(()=>{
-        li.classList.add('lit');
-        if(!reduce){ const t=document.createElement('span'); t.className='tipfloat'; t.setAttribute('aria-hidden','true'); t.textContent='+1 hạt'; li.appendChild(t); seasonTimers.push(setTimeout(()=>t.remove(),900)); }
-      }, reduce?0:300+i*220));
-    });
-    if(reduce){ [1,2,3].forEach(k=>setStop(k,tr)); finishSeason(); return; }
-    [1,2,3].forEach(k=>seasonTimers.push(setTimeout(()=>setStop(k,tr), step_*k)));
-    seasonTimers.push(setTimeout(finishSeason, step_*3+900));
-  }
-
-  function seasonTip(b){
-    const ev=b.ev;
-    if(ev.load.lvl==='nang') return {t:'Lịch của bé đang nặng', b:ev.load.text};
-    const miss=ev.conds.filter(c=>!c.ok);
-    if(miss.length){
-      const fx=fixesFor(S,miss[0].id).filter(f=>f.g==='free').slice(0,2);
-      return {t:'Còn thiếu: '+miss[0].t, b:fx.length?'Ba mẹ có thể thử trước: '+fx.map(f=>f.t).join('; ')+'.':'Ba mẹ thử đổi điều mong thấy, hoặc bớt một việc khác để có chỗ cho điều này.'};
+    const wk=$id('walker'), g=S.g; if(!wk||g.stage!=='season') return;
+    if(g.phase==='choose' && !reduce){
+      wk.style.transition='none'; wk.style.left='-12%'; void wk.offsetWidth; wk.style.transition='';
+      wk.classList.add('go'); wk.style.left=zx(zoneIdx(SITS[g.i].zone))+'%';
+      seasonTimers.push(setTimeout(()=>wk.classList.remove('go'),1150));
     }
-    return {t:'Đủ điều kiện rồi, giữ nhịp thôi', b:ev.first+' Thêm việc nữa chỉ làm lịch của bé nặng hơn.'};
   }
-  function habitBook(){
-    const cnt={}; S.runs.forEach(r=>(r.factors||[]).forEach(id=>{ cnt[id]=(cnt[id]||0)+1; }));
-    const ids=FACTORS.map(f=>f.id).filter(id=>cnt[id]); if(!ids.length) return '';
-    const NM={1:'Mới chọn',2:'Chọn lại',3:'Chọn đều'}, CLS={free:'c',ces_free:'e',ces_paid:'h'};
-    return '<section class="card s-h" aria-labelledby="hb"><h3 id="hb">Sổ thói quen</h3>'+
-      '<p class="fine" style="margin-top:4px">Mỗi thói quen có ba mức theo số lần ba mẹ chọn trong game: một lần là “Mới chọn”, hai lần là “Chọn lại”, từ ba lần là “Chọn đều”. Đây là số lần chọn trong game, không phải nhật ký ba mẹ làm ở nhà.</p>'+
-      '<ul class="nb">'+ids.map(id=>{ const f=FACTOR_MAP[id], st=Math.min(3,cnt[id]);
-        return '<li class="s-'+CLS[f.g]+'"><div class="nb-t"><b>'+esc(f.t)+'</b><span>'+(S.factors.indexOf(id)>=0?'Đang chọn':'Đã bỏ')+'</span></div><div class="nb-s" aria-label="'+NM[st]+'"><span class="dots" aria-hidden="true">'+[1,2,3].map(k=>'<i'+(k<=st?' class="on"':'')+'></i>').join('')+'</span><span>'+NM[st]+'</span></div></li>'; }).join('')+'</ul></section>';
+  function gpick(btn){
+    const g=S.g; if(g.stage!=='season'||g.phase!=='choose') return;
+    const s=SITS[g.i], o=+btn.dataset.o, lvl=levelsNow()[s.dim], f=fitOf(o,lvl);
+    g.picks[g.i]=o; g.phase='react';
+    $id('sitbox').innerHTML=sitHtml();
+    paintHud(f);
+    const wk=$id('walker');
+    if(wk){ wk.classList.remove('go','hop','sad'); void wk.offsetWidth; wk.classList.add(f>0?'hop':'sad'); }
+    if(!reduce && f>0){ const t=document.createElement('span'); t.className='tipfloat'; t.setAttribute('aria-hidden','true'); t.textContent='+'+f+' hạt'; const gp=$id('gp'); if(gp){ gp.appendChild(t); seasonTimers.push(setTimeout(()=>t.remove(),900)); } }
+    const say=$id('gsay'); if(say) say.textContent=FIT_NAME[f]+'. '+reactText(s,o,lvl);
+    const nb=$id('gnext'); if(nb) nb.focus();
   }
-  function viewLedger(){
-    const a=trend(baseSt()), b=trend(S), nick=esc(S.acct?S.acct.nick:S.nick||'con'), k=S.runs.length-1, left=leftRuns();
-    const R=S.runs, rb=R[R.length-1], ra=S.g.baseRun||R[R.length-2], d=(ra&&rb)?runDiff(ra,rb):{changes:[]};
-    const tip=seasonTip(b), row=(x,v)=>'<div><dt>'+x+'</dt><dd>'+v+'</dd></div>';
-    return '<section class="card s-c" aria-labelledby="lg">'+
-      '<p class="kicker"><span class="chip">Phần 2 · Game</span><span>Lần tua nhanh '+k+' · hết mùa</span></p>'+
-      guide2('wave','Hết mùa 6 tháng. Thầy ghi sổ: chậu cũ so với chậu mới của '+nick+'. Chậu chỉ minh hoạ điều kiện, thầy không đoán về con.')+
-      '<h2 id="lg" class="hero-title" tabindex="-1" data-focus style="font-size:28px">Sổ cuối mùa 6 tháng</h2>'+
-      '<div style="margin-top:14px">'+sceneCard(a,b,3)+'</div>'+
-      '<dl class="ledger">'+row('Điều kiện đủ',a.ev.met+'/'+a.ev.total+' → '+b.ev.met+'/'+b.ev.total)+row('Mốc đã đủ điều kiện',stageAt(a.ev,3)+'/3 → '+stageAt(b.ev,3)+'/3')+
-        row('Lịch của bé',LOAD_NAME[a.ev.load.lvl]+' → '+LOAD_NAME[b.ev.load.lvl])+row('Ô giờ đã dùng',slotsUsed(S.factors)+'/'+SLOTS)+'</dl>'+
-      (d.changes.length?'<div class="diff"><h4>Ba mẹ đã đổi</h4><ul>'+d.changes.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul></div>':'')+
-      '<p class="fine" style="margin-top:12px">'+GAME_NOTE+'</p></section>'+
-      '<section class="card s-e" aria-labelledby="sc"><h3 id="sc">Thẻ thưởng cuối mùa</h3>'+
-        '<p class="fine" style="margin-top:4px">Một gợi ý nhỏ theo cách ba mẹ vừa đổi. Đây là gợi ý để quan sát, không phải lời đoán về con.</p>'+
-        '<div class="scratch'+(S.g.scratched?' open':'')+'"><div class="scratch-body" aria-live="polite"><b>'+esc(tip.t)+'</b><p>'+esc(tip.b)+'</p></div>'+
-        (S.g.scratched?'':'<button class="cover" data-act="gscratch">Chạm để cào thẻ</button>')+'</div></section>'+
-      habitBook()+
-      '<section class="card s-m"><div class="actions" style="margin-top:0">'+
-        (left>0?'<button class="btn" data-act="again">Thử đổi lại</button>':'<button class="btn" data-act="more">Xin thêm lượt</button>')+
-        '<button class="btn ghost" data-act="tryback">Về kết quả quizz</button></div>'+
-        '<p class="fine" style="margin-top:8px">'+(left>0?'Còn '+left+' lần tua nhanh miễn phí.':'Ba mẹ đã dùng hết các lần tua nhanh miễn phí.')+'</p>'+sentNote()+'</section>';
+  function gnext(){
+    const g=S.g; if(g.stage!=='season'||g.phase!=='react') return;
+    if(g.i>=SIT_N-1){ endSeason(); return; }
+    clearSeason();
+    const w0=weekOf(g.i), w1=weekOf(g.i+1);
+    g.i++; g.phase='choose';
+    if(reduce){ setWeek(w1); arrive(); return; }
+    const wk=$id('walker'); if(wk){ wk.classList.remove('hop','sad'); wk.classList.add('go'); wk.style.left='112%'; }
+    const rc=$id('react'); if(rc){ rc.style.transition='opacity .25s'; rc.style.opacity='0'; }
+    let k=0;
+    for(let w=w0+1; w<=w1; w++){ k++; const ww=w; seasonTimers.push(setTimeout(()=>setWeek(ww),k*380)); }
+    seasonTimers.push(setTimeout(arrive,k*380+250));
   }
-  function viewGame(){ return S.g.stage==='season'?viewSeason():S.g.stage==='ledger'?viewLedger():viewMarket(); }
-
-  function commitGame(){
+  function beginSeason(){
     if(leftRuns()<=0){ S.view='more'; render(true); return; }
-    if(gameWhy()) return;
-    S.g.baseRun=lastRun();
-    const run=snap(); S.runs.push(run);
-    S.g.stage='season'; S.g.scratched=false; S.g.done=false;
+    S.g={stage:'season', i:0, phase:'choose', picks:SITS.map(()=>null), order:SITS.map(()=>shuffle([0,1,2])), scratched:false};
+    render(true);
+  }
+  function endSeason(){
+    clearSeason();
+    const r=scoreGame(S.g.picks,levelsNow()), run=snap();
+    run.game={score:r.total, byDim:r.byDim, fits:r.fits, picks:S.g.picks.slice()};
+    S.runs.push(run);
+    S.g={stage:'ledger', i:0, phase:'done', picks:[], order:[], scratched:false};
     saveSess(); render(true);
     post(rowFor('game',run));
   }
 
+  /* ----- mở mùa ----- */
+  function viewMarket(){
+    const nick=nickOf(), n=gameRuns().length+1, left=leftRuns(), P=computeProfile(S);
+    const pro=['E','N','C'].map(k=>'<li class="s-'+N_COL[k]+'"><b>'+esc(DIMS[k].name)+'</b><span>Bé '+esc(levelWord(k,P.levels[k]))+'</span></li>').join('');
+    const grow=[0,1,2,3].map(i=>'<figure>'+plantSvg(i,'nhe')+'<figcaption>'+STAGE_NAME[i]+'</figcaption></figure>').join('');
+    return '<section class="card s-m" aria-labelledby="gm">'+
+        '<p class="kicker"><span class="chip">Phần 2 · Game</span><span>Mùa '+n+' · còn '+left+' mùa miễn phí</span></p>'+
+        guide2('point','Mỗi mùa là 6 tháng. Trong đó có 12 lần một việc của bé ghé phố nhà. Ba mẹ chọn cách đồng hành, cây của bé phản ứng ngay.')+
+        '<h2 id="gm" class="prompt" tabindex="-1" data-focus>Phố nhà '+nick+': 6 tháng, 12 tình huống</h2>'+
+        '<ol class="how"><li>Một việc của bé ghé phố, đến đúng góc nhà của nó.</li><li>Ba mẹ chọn một trong ba cách đồng hành.</li><li>Cây của bé phản ứng, rồi thời gian trôi sang tuần mới.</li></ol>'+
+        '<div class="growrow" role="group" aria-label="Cây lớn qua bốn chặng">'+grow+'</div></section>'+
+      '<section class="card s-c" aria-labelledby="pr"><h3 id="pr">Nhịp của bé, theo phần 1</h3>'+
+        '<ul class="pro">'+pro+'</ul>'+
+        '<p class="fine" style="margin-top:12px">Cây lớn hơn khi cách ba mẹ chọn gần với nhịp này. Không có một cách đúng cho mọi bé, và thầy chỉ biết bé qua những gì ba mẹ đã mô tả.</p></section>'+
+      '<section class="card s-m"><div class="actions" style="margin-top:0"><button class="btn" data-act="gobegin">Bắt đầu mùa 6 tháng</button><button class="btn ghost" data-act="tryback">Về kết quả quizz</button></div>'+
+        '<p class="fine" style="margin-top:8px">Mùa chỉ được tính là một lần chơi khi ba mẹ đi hết 12 tình huống.</p><p class="fine" style="margin-top:8px">'+GAME_NOTE+'</p>'+sentNote()+'</section>';
+  }
+
+  /* ----- sổ cuối mùa ----- */
+  const potHtml=(cap,sc,cls)=>{ const st=gameStage(sc); return '<figure class="potcol '+cls+'"><figcaption>'+cap+'</figcaption>'+plantSvg(st,'nhe')+'<span class="potnote">'+STAGE_NAME[st]+' · '+sc+'/'+GAME_MAX+' hạt</span></figure>'; };
+  function viewLedger(){
+    const R=gameRuns(), run=R[R.length-1];
+    if(!run) return viewMarket();
+    const gm=run.game, prev=R.length>1?R[R.length-2].game:null, left=leftRuns(), P=computeProfile(S), nick=nickOf(), k=R.length;
+    const tip=endTip(gm,P.levels), row=(x,v)=>'<div><dt>'+x+'</dt><dd>'+v+'</dd></div>';
+    const pots=prev ? '<div class="pots">'+potHtml('Mùa trước',prev.score,'old')+potHtml('Mùa này',gm.score,'new')+'</div>' : '<div class="pots one">'+potHtml('Mùa này',gm.score,'new')+'</div>';
+    const dim=d=>'<div class="dimrow '+N_COL[d]+'"><b>'+esc(DIMS[d].name)+'</b><span>'+(prev?prev.byDim[d]+' → ':'')+gm.byDim[d]+'/'+DIM_MAX+'</span><div class="meter" role="img" aria-label="'+gm.byDim[d]+' trên '+DIM_MAX+' hạt"><i style="width:'+Math.round(gm.byDim[d]/DIM_MAX*100)+'%"></i></div></div>';
+    const list=SITS.map((s,i)=>{ const f=gm.fits[i];
+      return '<li><span class="wk">Tuần '+weekOf(i)+'</span><span class="row"><b>'+esc(s.t)+'</b><span class="st f'+f+'">'+FIT_NAME[f]+'</span></span>'+(f<2?'<small>Hợp hơn: '+esc(s.o[P.levels[s.dim]].t)+'</small>':'')+'</li>'; }).join('');
+    return '<section class="card s-c" aria-labelledby="lg">'+
+        '<p class="kicker"><span class="chip">Phần 2 · Game</span><span>Mùa '+k+' · hết 6 tháng</span></p>'+
+        guide2('wave','Hết 6 tháng. Thầy ghi sổ: cây của '+nick+' lớn tới đâu nhờ cách ba mẹ đồng hành. Cây chỉ minh hoạ, thầy không đoán về con.')+
+        '<h2 id="lg" class="hero-title" tabindex="-1" data-focus style="font-size:28px">Sổ cuối mùa 6 tháng</h2>'+
+        pots+
+        '<dl class="ledger">'+row('Hạt hợp nhịp',(prev?prev.score+' → ':'')+gm.score+'/'+GAME_MAX)+row('Cây',(prev?STAGE_NAME[gameStage(prev.score)]+' → ':'')+STAGE_NAME[gameStage(gm.score)])+'</dl>'+
+        '<div class="dimrows">'+['E','N','C'].map(dim).join('')+'</div>'+
+        '<p class="fine" style="margin-top:12px">'+GAME_NOTE+'</p></section>'+
+      '<section class="card s-h" aria-labelledby="sl"><h3 id="sl">12 tình huống trong mùa</h3>'+
+        '<p class="fine" style="margin-top:4px">“Hợp nhịp” nghĩa là cách ba mẹ chọn gần với nhịp ba mẹ đã mô tả ở phần 1. Đây không phải điểm chấm ba mẹ hay con.</p>'+
+        '<ol class="sitlist">'+list+'</ol></section>'+
+      '<section class="card s-e" aria-labelledby="sc"><h3 id="sc">Thẻ thưởng cuối mùa</h3>'+
+        '<p class="fine" style="margin-top:4px">Một gợi ý nhỏ theo cách ba mẹ vừa chọn. Đây là gợi ý để quan sát, không phải lời đoán về con.</p>'+
+        '<div class="scratch'+(S.g.scratched?' open':'')+'"><div class="scratch-body" aria-live="polite"><b>'+esc(tip.t)+'</b><p>'+esc(tip.b)+'</p></div>'+
+        (S.g.scratched?'':'<button class="cover" data-act="gscratch">Chạm để cào thẻ</button>')+'</div></section>'+
+      '<section class="card s-m"><div class="actions" style="margin-top:0">'+
+        (left>0?'<button class="btn" data-act="again">Chơi mùa mới</button>':'<button class="btn" data-act="more">Xin thêm lượt</button>')+
+        '<button class="btn ghost" data-act="tryback">Về kết quả quizz</button></div>'+
+        '<p class="fine" style="margin-top:8px">'+(left>0?'Còn '+left+' mùa miễn phí. Mỗi mùa, thứ tự ba cách được xáo lại.':'Ba mẹ đã dùng hết các mùa miễn phí.')+'</p>'+sentNote()+'</section>';
+  }
+  function viewGame(){ return S.g.stage==='season'?viewSeason():S.g.stage==='ledger'?viewLedger():viewMarket(); }
+
   function viewMore(){
     const n=S.runs.length, fee=CONFIG.EXTRA_RUN_FEE, org=esc(CONFIG.ORG);
     return '<section class="card s-h" aria-labelledby="mt">'+
-      guide2('book','Ba mẹ đã dùng hết '+(CONFIG.FREE_RUNS+S.extra)+' lần tua nhanh miễn phí. Muốn chơi thêm thì xin '+org+' mở thêm lượt.')+
+      guide2('book','Ba mẹ đã dùng hết '+(CONFIG.FREE_RUNS+S.extra)+' mùa 6 tháng miễn phí. Muốn chơi thêm thì xin '+org+' mở thêm lượt.')+
       '<h2 id="mt" class="prompt" tabindex="-1" data-focus>Hết bản thử, xin thêm lượt chơi</h2>'+
       '<p>Các lượt đã chơi vẫn được giữ trong tài khoản. '+(fee?'Phí dự kiến để mở thêm lượt: '+esc(fee)+'. ':'Bản này chưa thu tiền. ')+org+' sẽ nhắn Zalo hướng dẫn cách mở thêm lượt.</p>'+
       (S.reqSent
@@ -1677,7 +1905,7 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
   function applyRun(r){ S.alloc=clone(r.alloc); S.links=r.links.slice(); S.fam=r.fam.slice(); S.factors=(r.factors||[]).slice(); }
   function rowFor(event,run){
     const st=run?Object.assign({}, S, {alloc:run.alloc, links:run.links, fam:run.fam, factors:run.factors||[]}):S;
-    return buildRow(st, computeProfile(st), formOf(), Object.assign(meta(), {event:event, luot:run?run.n:(S.runs.length||1)}));
+    return buildRow(st, computeProfile(st), formOf(), Object.assign(meta(), {event:event, luot:run?run.n:(S.runs.length||1), game:run&&run.game?run.game:null}));
   }
   function saveSess(){
     if(!S.acct||S.pv) return;
@@ -1792,10 +2020,10 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
     else if(a==='try'){ if(leftRuns()>0){ S.view='game'; S.g=newG(); } else S.view='more'; render(true); }
     else if(a==='more'){ S.view='more'; render(true); }
     else if(a==='tryback'){ if(S.runs.length) applyRun(S.runs[S.runs.length-1]); S.view='main'; S.hatOpen=false; S.g=newG(); render(true); }
-    else if(a==='goal'){ S.fam[4]=+b.dataset.p; render(false,'[data-act="goal"][data-p="'+b.dataset.p+'"]'); }
     else if(a==='hat'){ S.hatOpen=!S.hatOpen; render(false,'[data-act="hat"]'); }
-    else if(a==='gocommit') commitGame();
-    else if(a==='ledger'){ S.g.stage='ledger'; render(true); }
+    else if(a==='gobegin') beginSeason();
+    else if(a==='gpick') gpick(b);
+    else if(a==='gnext') gnext();
     else if(a==='gscratch'){ S.g.scratched=true; render(false,'[data-act="again"]'); }
     else if(a==='again'){ S.g=newG(); render(true); }
     else if(a==='sendmore') sendMore();
@@ -1807,18 +2035,13 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
     else if(a==='copyrow') copyRow(b);
   });
   app.addEventListener('input',e=>{
-    const k=e.target.dataset&&e.target.dataset.f; if(!k||k==='fx') return;
+    const k=e.target.dataset&&e.target.dataset.f; if(!k) return;
     if(k==='login') S.loginZalo=e.target.value;
     else if(k==='c1'||k==='c2') S.form[k]=e.target.checked;
     else S.form[k]=e.target.value;
   });
   app.addEventListener('change',e=>{
     const k=e.target.dataset&&e.target.dataset.f; if(!k) return;
-    if(k==='fx'){
-      const id=e.target.dataset.id, i=S.factors.indexOf(id);
-      if(e.target.checked && i<0) S.factors.push(id); else if(!e.target.checked && i>=0) S.factors.splice(i,1);
-      render(false,'#fx-'+id); return;
-    }
     if(k==='c1'||k==='c2') S.form[k]=e.target.checked; else if(k==='login') S.loginZalo=e.target.value; else S.form[k]=e.target.value;
   });
   document.addEventListener('keydown',e=>{
@@ -1828,6 +2051,10 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
       const k=e.key.toLowerCase(), n=(v==='q'?4:FAMILY[step().i].opts.length);
       let p='abcdefg'.indexOf(k); if(p<0) p='1234567'.indexOf(k);
       if(p>=0 && p<n){ const btn=app.querySelector('.opt[data-p="'+p+'"]'); if(btn) pick(p,btn); }
+    }
+    if(S.view==='game' && S.g.stage==='season' && S.g.phase==='choose'){
+      const k=e.key.toLowerCase(); let p='abc'.indexOf(k); if(p<0) p='123'.indexOf(k);
+      if(p>=0){ const btn=app.querySelector('.opt[data-p="'+p+'"]:not(:disabled)'); if(btn) gpick(btn); }
     }
   });
   window.addEventListener('hashchange',()=>{ if(pvHash()&&!S.pv){ pvStart(); return; } if(step().v==='result') render(false); });
