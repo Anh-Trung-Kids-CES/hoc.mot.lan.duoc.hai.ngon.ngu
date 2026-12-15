@@ -383,6 +383,10 @@ body.pvon .shell{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
 .st.f2{background:var(--c-tint)}
 .st.f1{background:var(--e-tint)}
 .st.f0{background:var(--n-tint)}
+.react .st,.sitlist .st{white-space:normal;border-radius:14px}
+.pause{margin-top:14px;padding:12px 14px;border:2.5px solid var(--line);border-radius:14px;background:var(--n-tint)}
+.pause b{display:block;font-size:15px;line-height:1.4}
+.pause p{margin:6px 0 0;font-size:14px;line-height:1.5}
 
 .how{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px;counter-reset:how}
 .how li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:center;font-size:15.5px}
@@ -928,7 +932,7 @@ function stageAt(ev,k){ let s=0; for(let i=0;i<k && i<ev.miles.length;i++){ if(e
 
 /* ======================= Phần 2 · Game: phố nhà bé, 6 tháng, 12 tình huống =======================
    Mỗi tình huống có 3 cách đồng hành, đánh số 0, 1, 2. Cách số k hợp nhất với bé ở mức k của đúng nét khí chất đó
-   (mức tính từ câu trả lời của ba mẹ ở phần 1). Hợp nhịp được 2 hạt, lệch một bậc được 1 hạt, lệch hai bậc được 0 hạt.
+   (mức tính từ câu trả lời của ba mẹ ở phần 1). Rất phù hợp với bé được 2 hạt, lệch một bậc (Cần thử và quan sát thêm) được 1 hạt, lệch hai bậc (Cần cân nhắc) được 0 hạt.
    Luật này do người soạn tự viết, chưa kiểm định. Cây chỉ minh hoạ, không dự đoán về con. */
 const lcFirst = s => s.charAt(0).toLowerCase()+s.slice(1);
 const levelWord = (dim,lvl) => lvl===0 ? lcFirst(DIMS[dim].ends[0]) : lvl===2 ? lcFirst(DIMS[dim].ends[1]) : 'ở giữa hai đầu, khá cân bằng';
@@ -985,7 +989,7 @@ const SITS = [
 const SIT_N = SITS.length;
 const GAME_MAX = SIT_N*2;
 const DIM_MAX = SITS.filter(s=>s.dim==='E').length*2;
-const FIT_NAME = ['Chưa sát','Gần hợp','Hợp nhịp'];
+const FIT_NAME = ['Cần cân nhắc','Cần thử và quan sát thêm','Rất phù hợp với bé'];
 const weekOf = i => 1+2*i;                         /* tình huống thứ i rơi vào tuần 1, 3, 5, ... 23 trong 24 tuần */
 const monthOf = w => Math.min(6,Math.ceil(w/4));
 const fitOf = (opt,lvl) => 2-Math.abs(opt-lvl);
@@ -994,12 +998,17 @@ function scoreGame(picks,levels){
   SITS.forEach((s,i)=>{ const f = picks[i]==null ? 0 : fitOf(picks[i],levels[s.dim]); fits.push(f); total+=f; byDim[s.dim]+=f; });
   return {total:total, byDim:byDim, fits:fits};
 }
+/* Từ PAUSE_MIN tình huống cùng một nét ở mức "Cần cân nhắc" thì sổ cuối mùa ghi: quan sát kĩ xem có cần tạm dừng cách đang làm không. */
+const PAUSE_MIN = 2;
+function pauseDims(fits){
+  return ['E','N','C'].filter(d=>SITS.reduce((n,s,i)=>n+(s.dim===d && fits[i]===0 ? 1 : 0),0)>=PAUSE_MIN);
+}
 const gameStage = sc => sc>=20?3 : sc>=15?2 : sc>=9?1 : 0;
 function reactText(s,pick,lvl){
   const f=fitOf(pick,lvl), w=levelWord(s.dim,lvl), best='«'+s.o[lvl].t+'»';
-  if(f===2) return 'Theo phần 1, bé '+w+'. Cách này đi đúng nhịp đó.';
-  if(f===1) return 'Theo phần 1, bé '+w+'. Cách này dùng được. Hợp hơn là '+best+'.';
-  return 'Theo phần 1, bé '+w+', nên cách này dễ làm con thêm khó. Hợp hơn là '+best+'.';
+  if(f===2) return 'Theo phần 1, bé '+w+'. Cách này rất phù hợp với bé.';
+  if(f===1) return 'Theo phần 1, bé '+w+'. Cách này dùng được, ba mẹ thử và quan sát thêm. Phù hợp hơn là '+best+'.';
+  return 'Theo phần 1, bé '+w+', nên cách này dễ làm con thêm khó. Ba mẹ cần cân nhắc. Phù hợp hơn là '+best+'.';
 }
 const DIM_TIP = {
   E:['Với bé khởi động chậm, cho con thời gian quan sát và đi cùng con vào chỗ mới thường nhẹ nhàng hơn là đẩy con ra ngay.',
@@ -1014,8 +1023,8 @@ const DIM_TIP = {
 };
 function endTip(g,levels){
   const low=['E','N','C'].slice().sort((a,b)=>g.byDim[a]-g.byDim[b])[0];
-  if(g.byDim[low]>=DIM_MAX*0.75) return {t:'Ba mẹ bắt nhịp khá khớp', b:'Cả ba nét đều khớp với cách ba mẹ đã mô tả bé. Ba mẹ giữ nhịp này và quan sát xem con có đổi theo tuổi không.'};
-  return {t:'Nhịp còn lệch: '+DIMS[low].name, b:DIM_TIP[low][levels[low]]+' Nếu chơi lại, ba mẹ thử đổi cách ở các tình huống thuộc nét này.'};
+  if(g.byDim[low]>=DIM_MAX*0.75) return {t:'Cách ba mẹ chọn khá khớp với bé', b:'Cả ba nét đều khớp với cách ba mẹ đã mô tả bé. Ba mẹ giữ nhịp này và quan sát xem con có đổi theo tuổi không.'};
+  return {t:'Nét cần quan sát thêm: '+DIMS[low].name, b:DIM_TIP[low][levels[low]]+' Nếu chơi lại, ba mẹ thử đổi cách ở các tình huống thuộc nét này.'};
 }
 
 function newSid(){ return Math.random().toString(36).slice(2,10); }
@@ -1120,7 +1129,7 @@ if(typeof document==='undefined'){
     levelOf,shuffle,computeProfile,segments,advice,openerFor,normPhone,validateForm,buildRow,rowToText,famVal,sumObj,
     GOALS,CND,PACE,LOAD_NAME,loadOf,evalGoal,runDiff,linkText,
     FACTORS,FACTOR_GROUPS,FACTOR_MAP,CND_SHORT,fixesFor,ageGroup,buildContactRow,buildDeleteRow,newSid,SLOTS,FACTOR_COST,slotsUsed,ZONES,condOk,zonesOf,stageAt,
-    SITS,SIT_N,GAME_MAX,DIM_MAX,FIT_NAME,weekOf,monthOf,fitOf,scoreGame,gameStage,reactText,levelWord,lcFirst,DIM_TIP,endTip};
+    SITS,SIT_N,GAME_MAX,DIM_MAX,FIT_NAME,PAUSE_MIN,pauseDims,weekOf,monthOf,fitOf,scoreGame,gameStage,reactText,levelWord,lcFirst,DIM_TIP,endTip};
 }
 
 /* ======================= Giao diện ======================= */
@@ -1283,7 +1292,7 @@ function mount(){
       '<p class="lead">Trò chơi có hai phần.</p>'+
       '<ol class="parts"><li class="s-m"><b>Phần 1 · Quizz</b><span>Một ngày mở tiệm từ 8 giờ đến 18 giờ: nhập hạt ở chợ sỉ, đón các vị khách ở quầy (mỗi vị là một khoảnh khắc quen của con ở nhà), cân nhịp nhà ở quầy cân, rồi xem sổ cuối ngày và cào thẻ thưởng. Ba mẹ nhận ra khí chất và thói quen học của con. Mỗi khách phục vụ xong, ba mẹ nhận 1 hạt thưởng.</span></li>'+
       '<li class="s-c"><b>Phần 2 · Game</b><span>Trong 6 tháng có 12 lần một việc của bé ghé “phố nhà”: bé không muốn đọc sách, bé thua một ván chơi, bé bị bạn trêu... Ba mẹ chọn một trong ba cách đồng hành, khách đi vào phố, cây của bé phản ứng ngay rồi thời gian trôi sang tuần mới. Cuối mùa, ba mẹ xem sổ và so với mùa trước.</span></li></ol>'+
-      '<p style="margin-top:10px">Phần 1 không có điểm số và không có cách chia đúng hay sai. Phần 2 có “hạt hợp nhịp”, chỉ cho biết cách ba mẹ chọn gần với nhịp ba mẹ đã mô tả ở phần 1 tới đâu, không chấm ba mẹ hay con. Cả hai phần không dành cho bé chơi. Kết quả và chậu cây chỉ là gợi ý để ba mẹ quan sát thêm, không phải kết luận về con, và không dự đoán nghề nghiệp hay năng khiếu. Trò chơi do '+org+' soạn, chưa qua kiểm định chuyên môn.</p>'+
+      '<p style="margin-top:10px">Phần 1 không có điểm số và không có cách chia đúng hay sai. Phần 2 có “hạt hợp với bé”, chỉ cho biết cách ba mẹ chọn gần với con người bé ba mẹ đã mô tả ở phần 1 tới đâu, không chấm ba mẹ hay con. Cả hai phần không dành cho bé chơi. Kết quả và chậu cây chỉ là gợi ý để ba mẹ quan sát thêm, không phải kết luận về con, và không dự đoán nghề nghiệp hay năng khiếu. Trò chơi do '+org+' soạn, chưa qua kiểm định chuyên môn.</p>'+
       '<h2 class="sec-title" style="margin-top:20px;font-size:20px">Tạo nhân vật và mở tiệm</h2>'+
       '<div style="margin-top:8px">'+who('<p class="fine" style="margin:0">Phần 1 chơi trọn vẹn miễn phí. Ở phần 2, ba mẹ có '+CONFIG.FREE_RUNS+' mùa 6 tháng miễn phí. Khi tạo tài khoản, thông tin liên hệ của ba mẹ được lưu về '+org+' ngay, để cô tư vấn chuẩn bị. Với bé, chỉ cần tên hoặc biệt danh và tuổi.</p>')+'</div>'+
       '<div class="fgrid">'+
@@ -1470,7 +1479,7 @@ function mount(){
       diff='<div class="diff"><h4>Mùa '+G.length+' so với mùa '+(G.length-1)+'</h4>'+(ch.length?'<ul>'+ch.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>':'<p class="fine">Hạt ở ba nét không đổi.</p>')+'</div>';
     }
     return '<section class="card" id="runs" tabindex="-1" aria-labelledby="rn"><h3 id="rn">Các mùa đã chơi ở phần 2</h3>'+
-      '<div class="tbl"><table aria-label="Các mùa đã chơi"><thead><tr><th scope="col">Mùa</th><th scope="col">Hạt hợp nhịp</th><th scope="col">Cây</th><th scope="col">Ba nét</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
+      '<div class="tbl"><table aria-label="Các mùa đã chơi"><thead><tr><th scope="col">Mùa</th><th scope="col">Hạt hợp với bé</th><th scope="col">Cây</th><th scope="col">Ba nét</th></tr></thead><tbody>'+rows+'</tbody></table></div>'+
       '<p class="fine" style="margin-top:8px">Ba nét theo thứ tự: nhịp năng lượng, độ nhạy cảm xúc, tự điều khiển, mỗi nét tối đa '+DIM_MAX+' hạt.</p>'+diff+'</section>';
   }
 
@@ -1521,13 +1530,13 @@ function mount(){
       '<section class="card about"><h3>Về trò chơi này</h3>'+
         '<p>Nghiên cứu cho thấy trẻ phản ứng khác nhau với cùng một cách nuôi dạy tuỳ khí chất, và các chương trình giúp cha mẹ hiểu khí chất của con cho kết quả đáng khích lệ, dù số thử nghiệm còn ít. Tính khí ở tuổi nhỏ còn thay đổi nhiều, và những tài liệu chúng tôi tra được chưa cho thấy bài trắc nghiệm nào dự đoán chắc chắn nghề nghiệp hay năng khiếu của một đứa trẻ. Vì vậy trò chơi này chỉ gợi ý cách đồng hành, không đoán tương lai.</p>'+
         '<p>Ba nét khí chất (nhịp năng lượng, độ nhạy cảm xúc, tự điều khiển) lấy cảm hứng từ ba nhóm khí chất lớn trong thang CBQ của Rothbart cho trẻ 3 đến 7 tuổi. Ý nuôi dạy dựa trên khái niệm “goodness of fit”: trẻ thường phát triển thuận lợi hơn khi cách nuôi dạy khớp với khí chất của con.</p>'+
-        '<p>Câu hỏi, cách chia nhóm, hình mẫu, các mốc 1, 3, 6 tháng, 12 tình huống và ba cách đồng hành ở phần 2, cách chấm “hợp nhịp”, hình chậu cây và mọi gợi ý do người soạn tự viết. Việc cách đồng hành nào hợp với mức khí chất nào và việc chậu cây lớn tới đâu chỉ là ví dụ minh hoạ, chưa được chuẩn hóa hay kiểm định cho trẻ Việt Nam, và không thay thế đánh giá của chuyên gia. Nếu ba mẹ lo về sự phát triển, sự tập trung hoặc cảm xúc của con, hãy gặp bác sĩ nhi khoa hoặc chuyên gia tâm lý trẻ em.</p>'+
+        '<p>Câu hỏi, cách chia nhóm, hình mẫu, các mốc 1, 3, 6 tháng, 12 tình huống và ba cách đồng hành ở phần 2, cách chấm mức “hợp với bé”, hình chậu cây và mọi gợi ý do người soạn tự viết. Việc cách đồng hành nào hợp với mức khí chất nào và việc chậu cây lớn tới đâu chỉ là ví dụ minh hoạ, chưa được chuẩn hóa hay kiểm định cho trẻ Việt Nam, và không thay thế đánh giá của chuyên gia. Nếu ba mẹ lo về sự phát triển, sự tập trung hoặc cảm xúc của con, hãy gặp bác sĩ nhi khoa hoặc chuyên gia tâm lý trẻ em.</p>'+
         '<p>Trò chơi do '+esc(CONFIG.ORG)+' soạn và có thể dùng kết quả để gợi ý chương trình của '+esc(CONFIG.ORG)+'. Đó chỉ là một lựa chọn trong nhiều lựa chọn, không cam kết kết quả học tập của con, và mức phí chỉ là dự kiến. Việc tự làm ở nhà cũng đưa con đến điều mong thấy. Xin đừng dùng kết quả để xếp lớp hay loại trừ trẻ.</p>'+
         '<details><summary>Nguồn nghiên cứu</summary><p>Roberts &amp; DelVecchio, 2000, Psychological Bulletin (tính ổn định của nét tính cách từ nhỏ đến già).<br>Robson và cộng sự, 2020, Psychological Bulletin (tự điều chỉnh ở tuổi nhỏ và kết quả sau này).<br>Slagt và cộng sự, 2016, Psychological Bulletin (trẻ nhạy cảm khác nhau với cách nuôi dạy tuỳ khí chất).<br>Iverson và cộng sự, 2017, Early Education and Development (các chương trình cho người chăm sóc dựa trên khí chất).<br>Barth và cộng sự, 2023, Sports Medicine (thành tích lúc nhỏ và lúc trưởng thành trong thể thao).<br>Hattie và cộng sự, 2025, Educational Psychology Review (dạy theo “phong cách học”).<br>Rothbart và cộng sự, 2001, thang CBQ cho trẻ 3 đến 7 tuổi.</p></details></section>';
   }
 
   /* ======= Xem trước: mọi màn hình bằng dữ liệu mẫu, không đăng nhập, không lưu, không gửi ======= */
-  const PV_NOW=(s_,i,l)=>i%4===3?(l===2?0:2):l;
+  const PV_NOW=(s_,i,l)=>(i%4===3||i===9)?(l===2?0:2):l;
   const PV_PREV=(s_,i,l)=>i%3===0?l:(l===0?2:0);
   function pvRun(f){ const lv=computeProfile(S).levels, picks=SITS.map((q,i)=>f(q,i,lv[q.dim])), r=scoreGame(picks,lv), run=snap(); run.game={score:r.total,byDim:r.byDim,fits:r.fits,picks:picks}; return run; }
   const PV_TOUR=(()=>{ const t=['intro','login','alloc_money','alloc_time','links']; QUESTIONS.forEach((q,i)=>t.push('q'+i)); FAMILY.forEach((f,i)=>t.push('f'+i)); return t.concat(['close','result','market','season','season_react','ledger','more']); })();
@@ -1667,7 +1676,7 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
   const curScore=()=>fitsSoFar().reduce((a,f)=>a+(f==null?0:f),0);
   const wxNow=()=>{ const p=S.g.picks[S.g.i]; if(S.g.phase!=='react'||p==null) return 'nhe'; return ['nang','vua','nhe'][fitOf(p,levelsNow()[SITS[S.g.i].dim])]; };
   const nickOf=()=>esc(S.acct?S.acct.nick:S.nick||'con');
-  const GAME_NOTE='Cây chỉ minh hoạ. Cây lớn tới đâu tuỳ cách ba mẹ chọn có gần với nhịp ba mẹ đã mô tả ở phần 1 hay không, theo luật do '+esc(CONFIG.ORG)+' tự soạn, chưa kiểm định. Đây không phải dự đoán về con.';
+  const GAME_NOTE='Cây chỉ minh hoạ. Cây lớn tới đâu tuỳ cách ba mẹ chọn có phù hợp với bé như ba mẹ đã mô tả ở phần 1 hay không, theo luật do '+esc(CONFIG.ORG)+' tự soạn, chưa kiểm định. Đây không phải dự đoán về con.';
 
   /* ----- thanh trạng thái dính phía trên: cây của bé, tuần, chấm 12 tình huống, hạt ----- */
   function dotsHtml(){
@@ -1820,7 +1829,7 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
         '<div class="growrow" role="group" aria-label="Cây lớn qua bốn chặng">'+grow+'</div></section>'+
       '<section class="card s-c" aria-labelledby="pr"><h3 id="pr">Nhịp của bé, theo phần 1</h3>'+
         '<ul class="pro">'+pro+'</ul>'+
-        '<p class="fine" style="margin-top:12px">Cây lớn hơn khi cách ba mẹ chọn gần với nhịp này. Không có một cách đúng cho mọi bé, và thầy chỉ biết bé qua những gì ba mẹ đã mô tả.</p></section>'+
+        '<p class="fine" style="margin-top:12px">Cây lớn hơn khi cách ba mẹ chọn phù hợp với bé như mô tả ở trên. Không có một cách đúng cho mọi bé, và thầy chỉ biết bé qua những gì ba mẹ đã mô tả.</p></section>'+
       '<section class="card s-m"><div class="actions" style="margin-top:0"><button class="btn" data-act="gobegin">Bắt đầu mùa 6 tháng</button><button class="btn ghost" data-act="tryback">Về kết quả quizz</button></div>'+
         '<p class="fine" style="margin-top:8px">Mùa chỉ được tính là một lần chơi khi ba mẹ đi hết 12 tình huống.</p><p class="fine" style="margin-top:8px">'+GAME_NOTE+'</p>'+sentNote()+'</section>';
   }
@@ -1834,18 +1843,20 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
     const tip=endTip(gm,P.levels), row=(x,v)=>'<div><dt>'+x+'</dt><dd>'+v+'</dd></div>';
     const pots=prev ? '<div class="pots">'+potHtml('Mùa trước',prev.score,'old')+potHtml('Mùa này',gm.score,'new')+'</div>' : '<div class="pots one">'+potHtml('Mùa này',gm.score,'new')+'</div>';
     const dim=d=>'<div class="dimrow '+N_COL[d]+'"><b>'+esc(DIMS[d].name)+'</b><span>'+(prev?prev.byDim[d]+' → ':'')+gm.byDim[d]+'/'+DIM_MAX+'</span><div class="meter" role="img" aria-label="'+gm.byDim[d]+' trên '+DIM_MAX+' hạt"><i style="width:'+Math.round(gm.byDim[d]/DIM_MAX*100)+'%"></i></div></div>';
+    const pz=pauseDims(gm.fits);
+    const pauseHtml=pz.length?'<div class="pause" role="note"><b>Quan sát kĩ xem có cần tạm dừng không</b><p>'+pz.map(d=>esc(DIMS[d].name)).join('; ')+': từ '+PAUSE_MIN+' tình huống trở lên, cách ba mẹ chọn lệch hẳn với bé. Ba mẹ thử nhìn lại cách đang làm ở nét này và quan sát con thêm. Đây là gợi ý để quan sát, không phải kết luận.</p></div>':'';
     const list=SITS.map((s,i)=>{ const f=gm.fits[i];
-      return '<li><span class="wk">Tuần '+weekOf(i)+'</span><span class="row"><b>'+esc(s.t)+'</b><span class="st f'+f+'">'+FIT_NAME[f]+'</span></span>'+(f<2?'<small>Hợp hơn: '+esc(s.o[P.levels[s.dim]].t)+'</small>':'')+'</li>'; }).join('');
+      return '<li><span class="wk">Tuần '+weekOf(i)+'</span><span class="row"><b>'+esc(s.t)+'</b><span class="st f'+f+'">'+FIT_NAME[f]+'</span></span>'+(f<2?'<small>Phù hợp hơn: '+esc(s.o[P.levels[s.dim]].t)+'</small>':'')+'</li>'; }).join('');
     return '<section class="card s-c" aria-labelledby="lg">'+
         '<p class="kicker"><span class="chip">Phần 2 · Game</span><span>Mùa '+k+' · hết 6 tháng</span></p>'+
         guide2('wave','Hết 6 tháng. Thầy ghi sổ: cây của '+nick+' lớn tới đâu nhờ cách ba mẹ đồng hành. Cây chỉ minh hoạ, thầy không đoán về con.')+
         '<h2 id="lg" class="hero-title" tabindex="-1" data-focus style="font-size:28px">Sổ cuối mùa 6 tháng</h2>'+
         pots+
-        '<dl class="ledger">'+row('Hạt hợp nhịp',(prev?prev.score+' → ':'')+gm.score+'/'+GAME_MAX)+row('Cây',(prev?STAGE_NAME[gameStage(prev.score)]+' → ':'')+STAGE_NAME[gameStage(gm.score)])+'</dl>'+
-        '<div class="dimrows">'+['E','N','C'].map(dim).join('')+'</div>'+
+        '<dl class="ledger">'+row('Hạt hợp với bé',(prev?prev.score+' → ':'')+gm.score+'/'+GAME_MAX)+row('Cây',(prev?STAGE_NAME[gameStage(prev.score)]+' → ':'')+STAGE_NAME[gameStage(gm.score)])+'</dl>'+
+        '<div class="dimrows">'+['E','N','C'].map(dim).join('')+'</div>'+pauseHtml+
         '<p class="fine" style="margin-top:12px">'+GAME_NOTE+'</p></section>'+
       '<section class="card s-h" aria-labelledby="sl"><h3 id="sl">12 tình huống trong mùa</h3>'+
-        '<p class="fine" style="margin-top:4px">“Hợp nhịp” nghĩa là cách ba mẹ chọn gần với nhịp ba mẹ đã mô tả ở phần 1. Đây không phải điểm chấm ba mẹ hay con.</p>'+
+        '<p class="fine" style="margin-top:4px">Ba mức: Rất phù hợp với bé (2 hạt), Cần thử và quan sát thêm (1 hạt), Cần cân nhắc (0 hạt). Mức này so với những gì ba mẹ đã mô tả bé ở phần 1. Đây không phải điểm chấm ba mẹ hay con.</p>'+
         '<ol class="sitlist">'+list+'</ol></section>'+
       '<section class="card s-e" aria-labelledby="sc"><h3 id="sc">Thẻ thưởng cuối mùa</h3>'+
         '<p class="fine" style="margin-top:4px">Một gợi ý nhỏ theo cách ba mẹ vừa chọn. Đây là gợi ý để quan sát, không phải lời đoán về con.</p>'+
