@@ -327,6 +327,7 @@ body.pvon .shell{padding-bottom:calc(132px + env(safe-area-inset-bottom,0px))}
 .hubgrp .pills{margin-top:0}
 .hubgrp .pill.num{min-width:46px;padding:8px 0;text-align:center}
 .banner .link{padding:2px 0;font-size:13.5px}
+.need{flex:1 1 200px;min-width:0;font:700 15px/1.45 var(--f-body);color:var(--ink)}
 </style>
 
 <main class="shell">
@@ -1143,7 +1144,7 @@ function mount(){
       '<h2 id="a" class="prompt" tabindex="-1" data-focus>'+cfg.title+'</h2><p>'+cfg.lead+'</p>'+
       '<p style="margin-top:12px"><span class="remain" aria-live="polite">Còn <b>'+left+'</b> hạt</span></p>'+
       '<div class="arows">'+rows+'</div>'+
-      '<div class="actions"><button class="btn" data-act="next"'+(left>0?' disabled':'')+'>Tiếp tục</button>'+(left>0?'<span class="fine">Gieo hết '+cfg.total+' hạt để đi tiếp</span>':'')+'</div></section>'+(S.pos>1?backBtn():'');
+      '<div class="actions"><button class="btn" data-act="next"'+(left>0?' disabled':'')+'>Tiếp tục</button>'+(left>0?'<span class="need" role="status">Mới gieo '+used+'/'+cfg.total+' hạt, còn '+left+' hạt nữa mới đi tiếp được.'+(key==='money'?' Nếu chưa muốn chi thêm, ba mẹ gieo vào “Chưa cần chi thêm”.':'')+'</span>':'')+'</div></section>'+(S.pos>1?backBtn():'');
   }
 
   const linksPills=()=>LINKS.map(l=>'<button class="pill" data-act="link" data-id="'+l.id+'" aria-pressed="'+(S.links.indexOf(l.id)>=0)+'">'+l.t+'</button>').join('');
