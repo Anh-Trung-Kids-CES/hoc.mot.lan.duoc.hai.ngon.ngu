@@ -1540,7 +1540,8 @@ function mount(){
   const PV_PREV=(s_,i,l)=>i%3===0?l:(l===0?2:0);
   function pvRun(f){ const lv=computeProfile(S).levels, picks=SITS.map((q,i)=>f(q,i,lv[q.dim])), r=scoreGame(picks,lv), run=snap(); run.game={score:r.total,byDim:r.byDim,fits:r.fits,picks:picks}; return run; }
   const PV_TOUR=(()=>{ const t=['intro','login','alloc_money','alloc_time','links']; QUESTIONS.forEach((q,i)=>t.push('q'+i)); FAMILY.forEach((f,i)=>t.push('f'+i)); return t.concat(['close','result','market','season','season_react','ledger','more']); })();
-  const pvHash=()=>{ try{ return location.hash==='#xem-truoc'; }catch(_){ return false; } };
+  const pvHash=()=>{ try{ return location.hash==='#xem-truoc'||location.hash==='#phan-2'; }catch(_){ return false; } };
+  const p2Hash=()=>{ try{ return location.hash==='#phan-2'; }catch(_){ return false; } };
   function pvKey(){
     if(S.view==='game') return S.g.stage==='season'?(S.g.phase==='react'?'season_react':'season'):S.g.stage==='ledger'?'ledger':'market';
     if(S.view==='more') return 'more';
@@ -2068,8 +2069,8 @@ const guide2=(pose,html)=>guide(pose,html).replace('class="guide"','class="guide
       if(p>=0){ const btn=app.querySelector('.opt[data-p="'+p+'"]:not(:disabled)'); if(btn) gpick(btn); }
     }
   });
-  window.addEventListener('hashchange',()=>{ if(pvHash()&&!S.pv){ pvStart(); return; } if(step().v==='result') render(false); });
-  if(pvHash()) pvStart(); else render(false);
+  window.addEventListener('hashchange',()=>{ if(pvHash()&&!S.pv){ pvStart(); if(p2Hash()) pvGo('market'); return; } if(step().v==='result') render(false); });
+  if(pvHash()){ pvStart(); if(p2Hash()) pvGo('market'); } else render(false);
 }
 
 if(typeof document!=='undefined'){ mount(); }
